@@ -3,7 +3,7 @@
 - **SSH**'ed in to each machine through the **management ** VM
 - Updated the passwords for the **management**, **app**, **database** and **backup** machines using the `passwd` command
 
-- Created a ticket for the issue on our group channel on **Slack**
+- Created a ticket for the issue of creating a **password manager** on our group channel on **Slack**
 
 
 
