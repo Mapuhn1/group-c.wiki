@@ -1,4 +1,4 @@
-- Changed the password for the management machine `passwd`
+- Changed the passwords for the machines `passwd`
 
 
 
