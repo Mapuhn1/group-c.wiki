@@ -1,3 +1,4 @@
+**24 February 2026**
 - Changed the passwords for the machines `passwd`
 
 - **SSH**'ed in to each machine through the **management** VM
@@ -5,6 +6,7 @@
 
 - Created a ticket for the issue of creating a **password manager** on our group channel on **Slack**
 
+**25 February 2026**
 
 
 
