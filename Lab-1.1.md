@@ -8,5 +8,7 @@
 
 **25 February 2026**
 
+- Successfully updated the password of the **management** VM once again using the `passwd` command and followed the prompts.
+
 
 
