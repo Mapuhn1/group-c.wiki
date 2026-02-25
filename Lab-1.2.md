@@ -47,4 +47,15 @@ Created VM renaming script
 <img width="1191" height="396" alt="image" src="https://github.com/user-attachments/assets/1367151f-cb92-4f92-813f-7aa2978e6720" />
 
 Transferred the script from my local machine to the 4 remote VMs via ****SCP****
+
 <img width="643" height="565" alt="image" src="https://github.com/user-attachments/assets/d420f956-29db-4fee-b0f2-915bdd2836c6" />
+<img width="537" height="66" alt="image" src="https://github.com/user-attachments/assets/105b3f3c-2f12-4984-be93-9477b03c7c9f" />
+
+Verified the script worked on the management VM
+
+<img width="487" height="197" alt="image" src="https://github.com/user-attachments/assets/85ed0ead-743b-481c-9a95-f25766397625" />
+
+Verified the script worked on the app VM
+
+<img width="512" height="255" alt="image" src="https://github.com/user-attachments/assets/13f5b871-adda-41b6-a9bb-89f59ea67828" />
+
