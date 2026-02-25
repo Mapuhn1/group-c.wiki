@@ -37,5 +37,8 @@ Verified **self-resolution** on the Management VM
 <img width="491" height="142" alt="image" src="https://github.com/user-attachments/assets/be94ac8d-2bc2-4a3f-af34-0f99ba5d6985" />
 
 Added local DNS entry for App VM
+
 <img width="528" height="195" alt="image" src="https://github.com/user-attachments/assets/22d0d2aa-ed5c-472e-b79b-d11d81f4b16e" />
 
+Set hostname for the App VM to `app-c` and tested the resolution of the hostname
+<img width="519" height="387" alt="image" src="https://github.com/user-attachments/assets/171ac2d0-21d3-43fe-b87b-b041a7bb6e54" />
