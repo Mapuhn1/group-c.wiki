@@ -14,3 +14,12 @@ Successfully **SSH**ed in to the **Database** and **Backup** VM's via Putty
 Manually renamed the Management VM (VM1) to `mgmt-c` using the `hostnamectl` command
 
 <img width="504" height="515" alt="image" src="https://github.com/user-attachments/assets/0a1f4285-1b91-44d7-a475-b8c4adbfe77c" />
+
+Backed up the hosts file:
+
+<img width="430" height="35" alt="image" src="https://github.com/user-attachments/assets/e800879e-d5e0-44bb-b35f-9e9f9aa85210" />
+
+Added new hostname entry to hosts file:
+
+<img width="481" height="180" alt="image" src="https://github.com/user-attachments/assets/75fcadae-df58-403d-8822-9c4288bf1ba7" />
+
