@@ -66,6 +66,5 @@ Verified the script worked on the database VM
 
 
 Verified the script worked on the backup VM
-<img width="642" height="201" alt="image" src="https://github.com/user-attachments/assets/758bce1c-df61-497d-b771-6781c1bbffb7" />
-
+<img width="491" height="194" alt="image" src="https://github.com/user-attachments/assets/e4055d00-5a57-4587-930a-84529409da2d" />
 
