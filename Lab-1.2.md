@@ -59,3 +59,7 @@ Verified the script worked on the app VM
 
 <img width="512" height="255" alt="image" src="https://github.com/user-attachments/assets/13f5b871-adda-41b6-a9bb-89f59ea67828" />
 
+Verified the script worked on the backup VM
+<img width="642" height="201" alt="image" src="https://github.com/user-attachments/assets/758bce1c-df61-497d-b771-6781c1bbffb7" />
+
+
