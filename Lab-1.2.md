@@ -61,6 +61,7 @@ Verified the script worked on the app VM
 
 
 Verified the script worked on the database VM
+
 <img width="442" height="197" alt="image" src="https://github.com/user-attachments/assets/f14d6506-b9f4-4081-a010-42d814f98325" />
 
 
