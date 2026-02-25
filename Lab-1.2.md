@@ -9,3 +9,8 @@ Successfully **SSH**ed in to the **Management** and **App** VM's via Putty
 Successfully **SSH**ed in to the **Database** and **Backup** VM's via Putty
 <img width="1205" height="434" alt="image" src="https://github.com/user-attachments/assets/ed78a0e6-8cb1-4c3e-9e58-5a4d9288f020" />
 
+**Samuel:**
+
+Manually renamed the Management VM (VM1) to `mgmt-c` using the `hostnamectl` command
+
+<img width="504" height="515" alt="image" src="https://github.com/user-attachments/assets/0a1f4285-1b91-44d7-a475-b8c4adbfe77c" />
