@@ -30,3 +30,9 @@ Added new hostname entry to hosts file:
 
 <img width="481" height="180" alt="image" src="https://github.com/user-attachments/assets/75fcadae-df58-403d-8822-9c4288bf1ba7" />
 
+**Samuel:**
+
+Verified **self-resolution** on the Management VM
+
+<img width="491" height="142" alt="image" src="https://github.com/user-attachments/assets/be94ac8d-2bc2-4a3f-af34-0f99ba5d6985" />
+
