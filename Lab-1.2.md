@@ -36,3 +36,6 @@ Verified **self-resolution** on the Management VM
 
 <img width="491" height="142" alt="image" src="https://github.com/user-attachments/assets/be94ac8d-2bc2-4a3f-af34-0f99ba5d6985" />
 
+Added local DNS entry for App VM
+<img width="528" height="195" alt="image" src="https://github.com/user-attachments/assets/22d0d2aa-ed5c-472e-b79b-d11d81f4b16e" />
+
