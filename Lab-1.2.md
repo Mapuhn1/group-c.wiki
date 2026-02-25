@@ -15,6 +15,13 @@ Manually renamed the Management VM (VM1) to `mgmt-c` using the `hostnamectl` com
 
 <img width="504" height="515" alt="image" src="https://github.com/user-attachments/assets/0a1f4285-1b91-44d7-a475-b8c4adbfe77c" />
 
+**Hazel:**
+
+Manually renamed the Backup and Database VM (VM1) to `backup-c` and `db-c` using the `hostnamectl` command
+
+<img width="1165" height="118" alt="image" src="https://github.com/user-attachments/assets/1965cf88-076f-4a9d-94bf-b457bbe6ac66" />
+
+
 Backed up the hosts file:
 
 <img width="430" height="35" alt="image" src="https://github.com/user-attachments/assets/e800879e-d5e0-44bb-b35f-9e9f9aa85210" />
