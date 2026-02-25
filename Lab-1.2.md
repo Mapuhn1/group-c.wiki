@@ -42,3 +42,9 @@ Added local DNS entry for App VM
 
 Set hostname for the App VM to `app-c` and tested the resolution of the hostname
 <img width="519" height="387" alt="image" src="https://github.com/user-attachments/assets/171ac2d0-21d3-43fe-b87b-b041a7bb6e54" />
+
+Created VM renaming script
+<img width="1191" height="396" alt="image" src="https://github.com/user-attachments/assets/1367151f-cb92-4f92-813f-7aa2978e6720" />
+
+Transferred the script from my local machine to the 4 remote VMs via ****SCP****
+<img width="643" height="565" alt="image" src="https://github.com/user-attachments/assets/d420f956-29db-4fee-b0f2-915bdd2836c6" />
