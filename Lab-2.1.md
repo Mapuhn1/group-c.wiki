@@ -109,6 +109,8 @@ Having `Restart` set to `on-faliure` is ideal for occasional, non-fatal errors
 
 While having `Restart` set to `always` is recommended more for critical services that run indefinitely, such as web servers, databases etc.
 
+The purpose of `RestartSec` being set to 10 seconds, is to setup a 10-second delay between the time a service fails and the time a restart is attempted
+
 --- 
 
 
