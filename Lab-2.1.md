@@ -74,6 +74,14 @@ Created dedicated system user for running the `diskmon` script
 
 <img width="551" height="162" alt="image" src="https://github.com/user-attachments/assets/9303b4cf-6257-4f7e-b56b-8cc51043e66f" />
 
+Added the `diskmon` env file
+
+<img width="212" height="43" alt="image" src="https://github.com/user-attachments/assets/ec39e2b3-cc64-48af-8082-9bd55e4c43f7" />
+
+Modified `.env` file permissions
+
+<img width="395" height="41" alt="image" src="https://github.com/user-attachments/assets/5e7c3253-f81f-4aa4-ac42-cc65059fff32" />
+
 
 ---
 
