@@ -74,6 +74,8 @@ Verified the script worked on the backup VM
 
 **Samuel:**
 
+**Reflection Questions:**
+
 **Q1.1:** What is a **hostname*?
 A hostname is the name of a PC, and it is important to have unique hostnames on different machines to mitigate naming conflicts.
 
