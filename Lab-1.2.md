@@ -72,3 +72,24 @@ Verified the script worked on the backup VM
 
 <img width="491" height="194" alt="image" src="https://github.com/user-attachments/assets/e4055d00-5a57-4587-930a-84529409da2d" />
 
+**Samuel:**
+
+**Q1.1:** What is a **hostname*?
+A hostname is the name of a PC, and it is important to have unique hostnames on different machines to mitigate naming conflicts.
+
+**Q1.2:** 
+* A **static** hostname is the persistently stored hostname on the system of a machine
+* A **transient** hostname is a dynamically stored hostname, making it suitable for services such as DHCP and DNS
+
+**Q1.3:**
+* The `hostname` file is stored in the `/etc` directory. (`/etc/hostname`)
+* The `hostname` command can be used to display the hostname
+
+**Q1.4:**
+* To diagnose and resolve problems with SSH connectivity, steps can be:
+  * Check if the SSH service has been stopped and start the service
+  * Inspect if the default SSH port, 22 is open
+
+
+
+
