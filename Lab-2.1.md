@@ -52,3 +52,63 @@ Registering, Starting and Inspecting `hello.service`
 <img width="938" height="418" alt="image" src="https://github.com/user-attachments/assets/8e91ba2f-d628-4aff-8bea-1e0cac3ccc83" />
 
 ## Hazel
+
+
+## Task 1
+listing processes on backup 
+
+<img width="511" height="507" alt="image" src="https://github.com/user-attachments/assets/7fafb971-d702-4671-a6c4-d236281691a3" />
+<img width="511" height="507" alt="image" src="https://github.com/user-attachments/assets/7fafb971-d702-4671-a6c4-d236281691a3" />
+
+Three services direct to systemd:
+- systemd-journal
+- systemd-login
+- systemd-network
+
+
+### Confirming systemd is PID1
+
+<img width="330" height="62" alt="image" src="https://github.com/user-attachments/assets/17164d95-3f47-4c29-94ee-c6c3c2317ba2" />
+<img width="330" height="62" alt="image" src="https://github.com/user-attachments/assets/17164d95-3f47-4c29-94ee-c6c3c2317ba2" />
+
+
+##Task 2
+
+Filtering unit files by service 
+
+<img width="580" height="265" alt="image" src="https://github.com/user-attachments/assets/e42f5f5a-1909-486f-a628-72cf45e350c2" />
+<img width="580" height="265" alt="image" src="https://github.com/user-attachments/assets/e42f5f5a-1909-486f-a628-72cf45e350c2" />
+
+Listing type service units that are active 
+
+<img width="773" height="240" alt="image" src="https://github.com/user-attachments/assets/7282b3ec-f525-4a18-92a6-1e36def8627d" />
+<img width="773" height="240" alt="image" src="https://github.com/user-attachments/assets/7282b3ec-f525-4a18-92a6-1e36def8627d" />
+
+Looking at the ssh.service file using `systemctl cat ssh.service`
+
+<img width="348" height="352" alt="image" src="https://github.com/user-attachments/assets/8f53299d-f50e-4b00-a770-e96e0a074f07" />
+<img width="348" height="352" alt="image" src="https://github.com/user-attachments/assets/8f53299d-f50e-4b00-a770-e96e0a074f07" />
+
+
+(a). There are 73 service unit files installed on my server
+(b). the *After=* directive starts after the listed units are active 
+
+<img width="252" height="19" alt="image" src="https://github.com/user-attachments/assets/d6a498c6-8626-49a3-a721-3eaac1dab8e3" />
+<img width="252" height="19" alt="image" src="https://github.com/user-attachments/assets/d6a498c6-8626-49a3-a721-3eaac1dab8e3" />
+
+ SSH depends on the target and service units
+
+(c). The difference between enables, disables and static in the unit file is that :
+
+
+## Task 4
+Wrote up unit file `hello.service` 
+
+<img width="498" height="245" alt="image" src="https://github.com/user-attachments/assets/3ba846e4-39a5-40e5-9ed4-8715af9e9080" />
+ 
+And SCP'd it 
+
+
+<img width="560" height="75" alt="image" src="https://github.com/user-attachments/assets/50944f8f-726d-4bfa-a2c7-ecf57b496a34" />
+
+
