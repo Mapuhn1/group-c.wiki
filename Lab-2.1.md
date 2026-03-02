@@ -51,7 +51,7 @@ Registering, Starting and Inspecting `hello.service`
 
 <img width="938" height="418" alt="image" src="https://github.com/user-attachments/assets/8e91ba2f-d628-4aff-8bea-1e0cac3ccc83" />
 
-Time Entry: 3rd March 2026, **10:23am** - **am**
+Time Entry: 3rd March 2026, **10:23am** - **12:17pm**
 ### Task B:
 
 Created Monitoring script in the `/opt/diskmon` directory
