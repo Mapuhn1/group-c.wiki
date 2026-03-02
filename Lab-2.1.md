@@ -47,4 +47,8 @@ Ran the script then killed it
 
 Pushed [`hello.sh`](https://github.com/Mapuhn1/group-c/blob/main/Lab2.1/hello.sh) to the folder for this lab on this repo
 
+Registering, Starting and Inspecting `hello.service`
+
+<img width="938" height="418" alt="image" src="https://github.com/user-attachments/assets/8e91ba2f-d628-4aff-8bea-1e0cac3ccc83" />
+
 ## Hazel
