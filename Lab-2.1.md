@@ -87,10 +87,27 @@ Added contents to `diskmon.service` file
 <img width="697" height="625" alt="image" src="https://github.com/user-attachments/assets/d55da249-b117-4290-b8dc-8d2ff4edd17d" />
 
 Enabled, started and verified the `diskmon` service
+Fixed typo of `dev/null` in the monitoring script and restarted the `diskmon` service
 
 <img width="1091" height="743" alt="image" src="https://github.com/user-attachments/assets/2ee9a31a-b3cc-46be-8db4-e34157cc5022" />
 
-Fixed typo of `dev/null` in the monitoring script and restarted the `diskmon` service
+Viewing logs of the `diskmon` service via `journalctl`
+
+<img width="1108" height="253" alt="image" src="https://github.com/user-attachments/assets/5fdd62f2-747c-40f0-b1a2-3f3e8ed8851e" />
+
+Output of `systemctl status diskmon.service`:
+
+<img width="826" height="213" alt="image" src="https://github.com/user-attachments/assets/e2c6a721-e658-4dc4-a6ae-a6920627b291" />
+
+Tested the restart policy
+
+<img width="1087" height="516" alt="image" src="https://github.com/user-attachments/assets/214e7af3-7683-45a0-b363-b3a1ff0751e2" />
+
+It took 10 seconds for the `diskmon` service to start
+
+Having `Restart` set to `on-faliure` is ideal for occasional, non-fatal errors
+
+While having `Restart` set to `always` is recommended more for critical services that run indefinitely, such as web servers, databases etc.
 
 --- 
 
