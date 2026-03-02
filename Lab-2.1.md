@@ -82,8 +82,17 @@ Modified `.env` file permissions
 
 <img width="395" height="41" alt="image" src="https://github.com/user-attachments/assets/5e7c3253-f81f-4aa4-ac42-cc65059fff32" />
 
+Added contents to `diskmon.service` file
 
----
+<img width="697" height="625" alt="image" src="https://github.com/user-attachments/assets/d55da249-b117-4290-b8dc-8d2ff4edd17d" />
+
+Enabled, started and verified the `diskmon` service
+
+<img width="1091" height="743" alt="image" src="https://github.com/user-attachments/assets/2ee9a31a-b3cc-46be-8db4-e34157cc5022" />
+
+Fixed typo of `dev/null` in the monitoring script and restarted the `diskmon` service
+
+--- 
 
 
 ## Hazel
