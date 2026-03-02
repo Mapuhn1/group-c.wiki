@@ -2,9 +2,9 @@
 **26 February 2026**
 
 **Samuel:** 
+
 Successfully **SSH**ed in to the **Management** and **App** VM's via Putty
 <img width="1205" height="434" alt="image" src="https://github.com/user-attachments/assets/c983773d-4da3-40a3-96f6-64455a4dfb43" />
-
 
 **Hazel:** 
 Successfully **SSH**ed in to the **Database** and **Backup** VM's via Putty
@@ -42,9 +42,11 @@ Added local DNS entry for App VM
 <img width="528" height="195" alt="image" src="https://github.com/user-attachments/assets/22d0d2aa-ed5c-472e-b79b-d11d81f4b16e" />
 
 Set hostname for the App VM to `app-c` and tested the resolution of the hostname
+
 <img width="519" height="387" alt="image" src="https://github.com/user-attachments/assets/171ac2d0-21d3-43fe-b87b-b041a7bb6e54" />
 
 Created VM renaming script
+
 <img width="1191" height="396" alt="image" src="https://github.com/user-attachments/assets/1367151f-cb92-4f92-813f-7aa2978e6720" />
 
 Transferred the script from my local machine to the 4 remote VMs via ****SCP****
