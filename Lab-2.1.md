@@ -51,6 +51,33 @@ Registering, Starting and Inspecting `hello.service`
 
 <img width="938" height="418" alt="image" src="https://github.com/user-attachments/assets/8e91ba2f-d628-4aff-8bea-1e0cac3ccc83" />
 
+Time Entry: 3rd March 2026, **10:23am** - **am**
+### Task B:
+
+Created Monitoring script in the `/opt/diskmon` directory
+
+<img width="683" height="125" alt="image" src="https://github.com/user-attachments/assets/6f9e27e1-86ff-4eea-93e5-2929a0671a10" />
+
+Added the code to the `diskmon.sh` script:
+
+<img width="772" height="397" alt="image" src="https://github.com/user-attachments/assets/8be913cc-77b6-42fe-837f-b2431baa1891" />
+
+Ran the `bash -n` command to scan the script for syntax errors
+
+<img width="657" height="147" alt="image" src="https://github.com/user-attachments/assets/c387170d-6e63-452f-a174-929dccf0dc59" />
+ 
+Made the `diskmon` script executable and ran it
+
+<img width="582" height="326" alt="image" src="https://github.com/user-attachments/assets/1d7857b4-29cc-4357-a113-d34f9155a0dc" />
+
+Created dedicated system user for running the `diskmon` script
+
+<img width="551" height="162" alt="image" src="https://github.com/user-attachments/assets/9303b4cf-6257-4f7e-b56b-8cc51043e66f" />
+
+
+---
+
+
 ## Hazel
 
 
