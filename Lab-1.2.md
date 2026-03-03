@@ -95,5 +95,49 @@ A hostname is the name of a PC, and it is important to have unique hostnames on 
   * Inspect if the default SSH port, 22 is open
 
 
+**Hazel** 
+
+**Q1.5:** Why is it necessary to also update /etc/hosts after renaming a host? What could break if you skip this step?
+
+- Updating the /etc/hosts is necessary to reflect the new name. 
+
+
+- It also ensures the system can resolve hostnames correctly and manage DNS settings properly.
+
+
+**Q1.6:** Verification of VMs showing the expected hostnames
+
+Management:
+
+<img width="308" height="53" alt="image" src="https://github.com/user-attachments/assets/937d1297-a32b-418d-aabb-285e92f71335" />
+
+
+Backup:
+
+<img width="308" height="49" alt="image" src="https://github.com/user-attachments/assets/03dbe691-1808-4e99-bd19-2d61ffea0ece" />
+
+
+
+App:
+
+<img width="314" height="51" alt="image" src="https://github.com/user-attachments/assets/099a0c6c-92bf-45fa-b8fa-56daa63eece7" />
+
+Database:
+ 
+<img width="303" height="53" alt="image" src="https://github.com/user-attachments/assets/43de7b9e-0d06-4a4b-bcd1-b8481642ac43" />
+
+
+**Q1.7:** Explaining the `set -euo pipefail` command at the top of script
+
+* `-e` To stop the script immediately given any command fails
+* `-u` Treats unset variables as errors to prevent mistakes
+* `-o pipefail` makes the whole pipeline fail if any part of it fails
+
+**Q1.8:** Storing a plaintext password in a script is insecure because anyone who reads the file can see the password.
+
+Two safer alternatives are:
+- Using SSH keys
+- Storing the password in a secure password manager instead of hardcoding it. e.g.( we're using PassBolt)
+
 
 
