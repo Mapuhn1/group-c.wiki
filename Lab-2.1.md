@@ -209,6 +209,24 @@ And SCP'd it
 
 <img width="692" height="46" alt="image" src="https://github.com/user-attachments/assets/c8a116f4-bfb8-499e-950c-25c899c2a6cf" />
 
+## Task D Questions
+
+(a) How many error-level entries occurred in the last hour on your server? What services generated them?
+- There were no error level entries in the last hour, so no services generated errors
+
+(b) Examine the JSON output for one diskmon entry. List five metadata fields besides the message text that the journal captures automatically.
+- _GID
+- _SYSTEMD_CGROUP
+- _HOSTNAME
+- _SYSTEMD_UNIT
+- _MACHINE_ID
+- __MONOTONIC_TIMESTAMP
+
+(c) How many boots does your server’s journal have recorded? How much disk space is the journal using?
+- The server journal has 2 boots recorded `sudo journalctl --list-boots | wc -l`
+
+## Lab Teardown
+
 
 
 
