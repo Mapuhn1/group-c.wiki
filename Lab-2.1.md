@@ -128,8 +128,7 @@ Three services direct to systemd:
 - systemd-login
 - systemd-network
 
-
-### Confirming systemd is PID1
+Confirming systemd is PID1
 
 <img width="330" height="62" alt="image" src="https://github.com/user-attachments/assets/17164d95-3f47-4c29-94ee-c6c3c2317ba2" />
 <img width="330" height="62" alt="image" src="https://github.com/user-attachments/assets/17164d95-3f47-4c29-94ee-c6c3c2317ba2" />
@@ -173,5 +172,50 @@ And SCP'd it
 
 
 <img width="560" height="75" alt="image" src="https://github.com/user-attachments/assets/50944f8f-726d-4bfa-a2c7-ecf57b496a34" />
+
+## Task D: Mastering journalctl
+
+1. Showing all logs from diskmon since it started using the `sudo journalctl--since "1 hour ago"-p err--no-pager | wc-l` command : 
+
+<img width="1440" height="883" alt="image" src="https://github.com/user-attachments/assets/41e22905-7ce7-4c78-a2c4-d6aebf3382c2" />
+
+
+2. Warning entries from any service in the last boot using the  `sudo journalctl -b -p warning -e` 
+ 
+<img width="958" height="543" alt="image" src="https://github.com/user-attachments/assets/9faaccd9-cd89-4634-8945-37f3780ade98" />
+
+
+3.Counting how many error-level entries occurred in the last hour
+
+<img width="1016" height="68" alt="image" src="https://github.com/user-attachments/assets/8536607b-cd76-464c-8038-23d2aa0abec4" />
+
+
+4. Showing kernel messages from the current boot using `sudo journalctl -b -k -e`
+
+<img width="1896" height="1091" alt="image" src="https://github.com/user-attachments/assets/9d0a75ca-b78b-4db8-b075-b5ab2c166fa2" />
+
+
+5. Viewing journal entries in JSON format for a single diskmon entry using `sudo journalctl -u diskmon.service -n 1 -o json-pretty`
+
+<img width="1632" height="644" alt="image" src="https://github.com/user-attachments/assets/bb02b7df-1a3a-432e-bd0e-5b90847cccc1" />
+
+
+6. Showing all boots recorded in the journal
+
+<img width="1026" height="90" alt="image" src="https://github.com/user-attachments/assets/e26fde1f-91ff-437b-8d44-2bd47a0c7ca7" />
+
+
+7. Checking how much disk space the journal is using `sudo journalctl --disk-usage`
+
+<img width="692" height="46" alt="image" src="https://github.com/user-attachments/assets/c8a116f4-bfb8-499e-950c-25c899c2a6cf" />
+
+
+
+
+
+
+
+
+
 
 
