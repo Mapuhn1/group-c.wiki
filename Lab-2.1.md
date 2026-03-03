@@ -247,8 +247,23 @@ then
 
 <img width="821" height="128" alt="image" src="https://github.com/user-attachments/assets/12ba8602-5d6f-446c-9b8f-5b47e0a1c022" />
 
-**Step 3 — Remove the boot symlinks**
+**Step 3 — Removing the boot symlinks**
 `ls /etc/systemd/system/multi-user.target.wants/ | grep -E "diskmon|hello"` -  no output as expcted
+
+**Step 4 — Removing scripts, directories, and config files**
+
+<img width="498" height="76" alt="image" src="https://github.com/user-attachments/assets/af87cd47-4b67-4505-b2aa-8c2c65f2571f" />
+
+<img width="518" height="67" alt="image" src="https://github.com/user-attachments/assets/98b93227-c175-42e8-bc70-1e95e9da7463" />
+
+
+**Step 5 - Removing the service user**
+
+<img width="695" height="139" alt="image" src="https://github.com/user-attachments/assets/95353951-b0e5-4ac0-9748-ed9ac5cc97d6" />
+
+**Step 6 - Final verification**
+
+<img width="1035" height="109" alt="image" src="https://github.com/user-attachments/assets/6f874ad6-0d63-44ca-8d21-1485f777ee1e" />
 
 
 
