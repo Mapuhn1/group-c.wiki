@@ -227,6 +227,34 @@ And SCP'd it
 
 ## Lab Teardown
 
+**Step 1:** Stopping the running service first, then disabling it so it cannot restart at the next boot using `sudo systemctl disable --now diskmon.service`
+
+<img width="789" height="39" alt="image" src="https://github.com/user-attachments/assets/037530d2-ae3f-430f-9cf0-70e672d7c114" />
+
+Verifying its dead `sudo systemctl status diskmon.service``
+
+<img width="1457" height="326" alt="image" src="https://github.com/user-attachments/assets/5edff8ac-3a44-4848-b90b-e3a038e2f9df" />
+
+**Step2: Removed the unit files and reloaded systemd** 
+
+`sudo rm -f /etc/systemd/system/diskmon.service`
+`sudo rm -f /etc/systemd/system/hello.service`
+ 
+then 
+
+`sudo systemctl daemon-reload`
+`sudo systemctl reset-failed`
+
+<img width="821" height="128" alt="image" src="https://github.com/user-attachments/assets/12ba8602-5d6f-446c-9b8f-5b47e0a1c022" />
+
+**Step 3 — Remove the boot symlinks**
+`ls /etc/systemd/system/multi-user.target.wants/ | grep -E "diskmon|hello"` -  no output as expcted
+
+
+
+ 
+
+
 
 
 
