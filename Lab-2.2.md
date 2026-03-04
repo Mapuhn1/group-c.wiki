@@ -61,6 +61,11 @@ Added appropriate entries to Puppet server config file
 
 <img width="687" height="367" alt="image" src="https://github.com/user-attachments/assets/c1bdc025-cb34-428d-84af-1880261bca56" />
 
+Checked amount of free RAM on management VM
+
+<img width="697" height="50" alt="image" src="https://github.com/user-attachments/assets/d8c6afb4-c016-4777-bc0e-31cd0482bf32" />
+
+
 Added RAM arguments to the JVM (Java Virtual Machine)
 
 <img width="531" height="91" alt="image" src="https://github.com/user-attachments/assets/e1eeb70c-ea92-4334-a633-65215707a607" />
