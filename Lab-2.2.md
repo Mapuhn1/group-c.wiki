@@ -24,6 +24,15 @@ Renamed the backup and app hostnames
 
 <img width="1182" height="792" alt="image" src="https://github.com/user-attachments/assets/f5e46845-4b2f-470c-9b5d-33852aa19012" />
 
+Local IP addresses for each VM
+
+```
+10.2.0.4 backup-c.oe2.org.nz
+10.2.0.5 mgmt-c.oe2.org.nz
+10.2.0.6 db-c.oe2.org.nz
+10.2.0.7 app-c.oe2.org.nz
+```
+
 ## Hazel
 
 **Updated new management VM password**
