@@ -81,6 +81,11 @@ Tested the local Puppet agent
 
 <img width="565" height="147" alt="image" src="https://github.com/user-attachments/assets/9c1684d4-56f9-4473-9c40-c934de6437c5" />
 
+Signed the agent certificate from the database server on the management server
+
+<img width="967" height="242" alt="image" src="https://github.com/user-attachments/assets/bc5471eb-c992-4c72-a101-d2466ce1c7f6" />
+
+
 ## Hazel
 
 **Updated new management VM password**
