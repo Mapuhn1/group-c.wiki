@@ -74,6 +74,8 @@ Task 8: Created the initial Manifest file
 
 <img width="641" height="200" alt="image" src="https://github.com/user-attachments/assets/8af2ee88-f8ce-434a-8d83-36a9c6ed72c7" />
 
+Task 9: Started and Enabled the Puppet Server
+<img width="967" height="440" alt="image" src="https://github.com/user-attachments/assets/62ece3ca-a325-49c4-a8e8-e0139cd3b6ef" />
 
 
 ## Hazel
