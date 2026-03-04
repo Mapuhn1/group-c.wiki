@@ -2,6 +2,10 @@
 
 ## Samuel
 
+Downloaded the VM renaming script to the new management machine and changed the hostname via the script
+
+<img width="1040" height="455" alt="image" src="https://github.com/user-attachments/assets/67706f00-7c64-428e-ac46-bab3b45cd96d" />
+
 ## Hazel
 
 **Updated new management VM password**
