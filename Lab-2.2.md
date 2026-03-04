@@ -37,6 +37,9 @@ Renamed backup and app VMs to have old hostnames
 
 <img width="1167" height="732" alt="image" src="https://github.com/user-attachments/assets/d1e55ac6-97a1-4e1c-a3a4-191f991fcf51" />
 
+Edited host files for app and backup VMs
+
+<img width="1177" height="352" alt="image" src="https://github.com/user-attachments/assets/dd979528-3800-43e3-beb0-d74718138415" />
 
 ## Hazel
 
