@@ -50,8 +50,59 @@ Added the Puppet repository, Puppet server and dependencies
 <img width="538" height="330" alt="image" src="https://github.com/user-attachments/assets/abca636e-b9c2-4dce-a6dc-7c7196ee416e" />
 
 
+
 ## Hazel
 
 **Updated new management VM password**
 
 <img width="276" height="98" alt="image" src="https://github.com/user-attachments/assets/4ffe0700-e703-4d46-85d3-e53674916fe8" />
+
+### Backup Server 
+
+Verifying the ubuntu version => shows as `noble 24.04`
+
+<img width="245" height="82" alt="image" src="https://github.com/user-attachments/assets/764ddd4a-1576-4733-bf4b-ecde392c7913" />
+
+**Task2: Renamed the db server using the correct naming convention** 
+
+<img width="622" height="209" alt="image" src="https://github.com/user-attachments/assets/cb67af6a-9b5b-4c12-9b8f-4e8650c22fa0" />
+
+**Task3: Configuring /etc/hosts on DB server**
+
+<img width="533" height="264" alt="image" src="https://github.com/user-attachments/assets/867e74dc-e28d-43fe-b546-5893348f9be2" />
+
+**Configuring /etc/hosts on Management server**
+
+<img width="426" height="255" alt="image" src="https://github.com/user-attachments/assets/b1b93063-04ac-4bdd-84b1-4d8538e0fc7e" />
+
+**Pinging the other servers from management**
+
+<img width="520" height="431" alt="image" src="https://github.com/user-attachments/assets/58dbc491-b0ab-4147-bf54-43b2406558c0" />
+
+**Task4: Updated Management and Backup servers**
+
+<img width="937" height="366" alt="image" src="https://github.com/user-attachments/assets/b6803685-aa2b-435b-b2eb-344f8d8341f7" />
+
+
+**Testing bi-directional name resolution from DB server**
+
+<img width="537" height="147" alt="image" src="https://github.com/user-attachments/assets/ca5b8b9c-f749-4c88-96a3-e43fe0fbc115" />
+
+**Why Puppet uses FQDNs rather than short hostnames for its TLS certificates**
+-
+ 
+- The problems short names cause:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
