@@ -57,6 +57,9 @@ Added Puppet binaries to **PATH**
 
 <img width="466" height="35" alt="image" src="https://github.com/user-attachments/assets/5df01377-9eb9-46d0-adb4-c3aae7a95761" />
 
+Added appropriate entries to Puppet server config file
+
+<img width="687" height="367" alt="image" src="https://github.com/user-attachments/assets/c1bdc025-cb34-428d-84af-1880261bca56" />
 
 ## Hazel
 
