@@ -12,6 +12,9 @@ Downloaded the VM renaming script to the new management machine and changed the 
 
 <img width="1166" height="676" alt="image" src="https://github.com/user-attachments/assets/e8655fb7-5b00-4d5a-a96f-998335b65522" />
 
+Verified Ubuntu Versions on app and backup machines
+<img width="1172" height="777" alt="image" src="https://github.com/user-attachments/assets/71491dcd-2606-49ff-b565-0b087a6aa958" />
+
 
 ## Hazel
 
