@@ -4,6 +4,8 @@ March 5 2026 10:30AM -
 
 ## Samuel
 
+## Section 1
+
 Downloaded the VM renaming script to the new management machine and changed the hostname via the script
 
 used the command: 
@@ -41,6 +43,8 @@ Edited host files for app and backup VMs
 
 <img width="1177" height="352" alt="image" src="https://github.com/user-attachments/assets/dd979528-3800-43e3-beb0-d74718138415" />
 
+## Section 2
+
 Updated repositories for app and backup VMs
 
 <img width="1170" height="790" alt="image" src="https://github.com/user-attachments/assets/030fec50-b190-4a42-9d30-802a472a77db" />
@@ -49,6 +53,9 @@ Added the Puppet repository, Puppet server and dependencies
 
 <img width="538" height="330" alt="image" src="https://github.com/user-attachments/assets/abca636e-b9c2-4dce-a6dc-7c7196ee416e" />
 
+Added Puppet binaries to **PATH**
+
+<img width="466" height="35" alt="image" src="https://github.com/user-attachments/assets/5df01377-9eb9-46d0-adb4-c3aae7a95761" />
 
 
 ## Hazel
