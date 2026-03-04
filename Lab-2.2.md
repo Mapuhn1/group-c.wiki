@@ -173,6 +173,48 @@ Starting and enabling the agent daemon so it runs automatically every 30 min
 **What happens between agent generating a private key and the first successful catalog application? what is the role of the Puppet CA?**
 - TBD
 
+**Task16: Connecting Remaining Agents**
+
+Connected the App Agent
+
+<img width="939" height="1027" alt="image" src="https://github.com/user-attachments/assets/a1e63959-2cad-4f5c-b7ac-30866e67f07e" />
+
+Signing the certificate from the management agent for the App agent
+
+<img width="520" height="40" alt="image" src="https://github.com/user-attachments/assets/f8a048e1-b5f2-489b-a923-f5f8a0560ec6" />
+
+
+Re-running agent on App
+
+<img width="941" height="229" alt="image" src="https://github.com/user-attachments/assets/d937ec3f-525c-4170-86f0-7bb0980455ee" />
+
+**Installing Puppet Agent on the Backup**
+
+<img width="948" height="1030" alt="image" src="https://github.com/user-attachments/assets/9bd42ec9-e50b-41e1-8297-4b22e6a07268" />
+
+**Updating the Puppet Conf file for the Backup agent**
+
+<img width="640" height="230" alt="image" src="https://github.com/user-attachments/assets/4e961a4b-0575-43d1-9c16-fac6deebd84b" />
+
+**Trigger the First Agent Run and Generate the Certificate Signing Request on Backup**
+
+<img width="943" height="114" alt="image" src="https://github.com/user-attachments/assets/1e1bb1b6-1c6f-40b8-8025-f0f2f999093b" />
+
+**Signing the certificate request for backup on the management server**
+
+<img width="940" height="106" alt="image" src="https://github.com/user-attachments/assets/1caae495-6f70-4002-aa2e-1be487c051a5" />
+
+**Verifying all three agents are now signed and trusted**
+
+<img width="941" height="157" alt="image" src="https://github.com/user-attachments/assets/b907307c-6857-458c-895d-a57eed7bf5cb" />
+
+
+
+
+
+
+
+
 
 
 
