@@ -33,6 +33,11 @@ Local IP addresses for each VM
 10.2.0.7 app-c.oe2.org.nz
 ```
 
+Renamed backup and app VMs to have old hostnames
+
+<img width="1167" height="732" alt="image" src="https://github.com/user-attachments/assets/d1e55ac6-97a1-4e1c-a3a4-191f991fcf51" />
+
+
 ## Hazel
 
 **Updated new management VM password**
