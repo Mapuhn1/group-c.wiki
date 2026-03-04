@@ -129,6 +129,61 @@ Verifying the ubuntu version => shows as `noble 24.04`
 - The problems short names cause:
 
 
+## Task4 (Section3) Installing agents and managing the PKI Trust Chains
+
+**Task11: Installing Puppet Agent on the DB server**
+
+Adding the Puppet 8 repository
+
+<img width="911" height="191" alt="image" src="https://github.com/user-attachments/assets/5f90a29a-b842-4b02-862d-c05444ebc05c" />
+
+<img width="520" height="122" alt="image" src="https://github.com/user-attachments/assets/4953f274-5aa2-46c0-b069-5d92a024f4b5" />
+
+Updating 
+
+<img width="714" height="343" alt="image" src="https://github.com/user-attachments/assets/861aac1f-bf90-44c8-a87d-e28848a7cfcc" />
+
+Installing the agent package
+
+<img width="867" height="783" alt="image" src="https://github.com/user-attachments/assets/5659dca7-f0b6-41f3-9337-46be1f71a77d" />
+
+**Task12: Configuring the DB agent**
+
+<img width="663" height="227" alt="image" src="https://github.com/user-attachments/assets/8f2342b3-d126-44d7-8fa7-2717df16266c" />
+
+
+**Task 13: Triggering the DB agent and generating the certificate signing request**
+
+Created symlink to be able to run puppet command instead of having to specify full binary path
+
+<img width="535" height="18" alt="image" src="https://github.com/user-attachments/assets/0dffab6f-763f-4c92-be7e-3e14c946d325" />
+
+ Output:
+
+<img width="944" height="177" alt="image" src="https://github.com/user-attachments/assets/c8b01888-c172-4b2b-aa11-eb8f133ae732" />
+
+**Task15: Verifying the Agent connects successfully**
+
+<img width="958" height="226" alt="image" src="https://github.com/user-attachments/assets/620ef7e6-4c8a-4c2e-9a3c-baa4f3c9eeb1" />
+
+Starting and enabling the agent daemon so it runs automatically every 30 min 
+
+<img width="941" height="328" alt="image" src="https://github.com/user-attachments/assets/71ea7b8e-48a3-4aae-842b-0b9feb6f5fdd" />
+
+**What happens between agent generating a private key and the first successful catalog application? what is the role of the Puppet CA?**
+- TBD
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
