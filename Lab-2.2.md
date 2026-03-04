@@ -92,7 +92,7 @@ Signed the agent certificate from the database server on the management server
 
 <img width="276" height="98" alt="image" src="https://github.com/user-attachments/assets/4ffe0700-e703-4d46-85d3-e53674916fe8" />
 
-### Backup Server 
+Backup Server 
 
 Verifying the ubuntu version => shows as `noble 24.04`
 
