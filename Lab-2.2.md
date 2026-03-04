@@ -27,10 +27,10 @@ Renamed the backup and app hostnames
 Local IP addresses for each VM
 
 ```
-10.2.0.4 backup-c.oe2.org.nz
-10.2.0.5 mgmt-c.oe2.org.nz
-10.2.0.6 db-c.oe2.org.nz
-10.2.0.7 app-c.oe2.org.nz
+10.2.0.4 backup-c.oe2.org.nz backup-c
+10.2.0.5 mgmt-c.oe2.org.nz mgmt-c
+10.2.0.6 db-c.oe2.org.nz db-c
+10.2.0.7 app-c.oe2.org.nz app-c
 ```
 
 Renamed backup and app VMs to have old hostnames
