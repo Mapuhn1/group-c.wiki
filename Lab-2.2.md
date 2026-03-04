@@ -70,6 +70,11 @@ Added RAM arguments to the JVM (Java Virtual Machine)
 
 <img width="531" height="91" alt="image" src="https://github.com/user-attachments/assets/e1eeb70c-ea92-4334-a633-65215707a607" />
 
+Task 8: Created the initial Manifest file
+
+<img width="641" height="200" alt="image" src="https://github.com/user-attachments/assets/8af2ee88-f8ce-434a-8d83-36a9c6ed72c7" />
+
+
 
 ## Hazel
 
