@@ -6,6 +6,11 @@ March 5 2026 10:30AM -
 
 Downloaded the VM renaming script to the new management machine and changed the hostname via the script
 
+used the command: 
+```bash
+curl -O https://raw.githubusercontent.com/Mapuhn1/group-c/main/Lab1.2/rename_vms.sh
+```
+
 <img width="1040" height="455" alt="image" src="https://github.com/user-attachments/assets/67706f00-7c64-428e-ac46-bab3b45cd96d" />
 
 **SSHed** into the app and backup VMs
