@@ -41,6 +41,10 @@ Edited host files for app and backup VMs
 
 <img width="1177" height="352" alt="image" src="https://github.com/user-attachments/assets/dd979528-3800-43e3-beb0-d74718138415" />
 
+Updated repositories for app and backup VMs
+
+<img width="1170" height="790" alt="image" src="https://github.com/user-attachments/assets/030fec50-b190-4a42-9d30-802a472a77db" />
+
 ## Hazel
 
 **Updated new management VM password**
