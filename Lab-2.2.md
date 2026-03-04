@@ -20,6 +20,9 @@ curl -O https://raw.githubusercontent.com/Mapuhn1/group-c/main/Lab1.2/rename_vms
 Verified Ubuntu Versions on app and backup machines
 <img width="1172" height="777" alt="image" src="https://github.com/user-attachments/assets/71491dcd-2606-49ff-b565-0b087a6aa958" />
 
+Renamed the backup and app hostnames
+
+<img width="1182" height="792" alt="image" src="https://github.com/user-attachments/assets/f5e46845-4b2f-470c-9b5d-33852aa19012" />
 
 ## Hazel
 
