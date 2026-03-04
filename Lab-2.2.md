@@ -129,7 +129,7 @@ Verifying the ubuntu version => shows as `noble 24.04`
 - The problems short names cause:
 
 
-## Task4 (Section3) Installing agents and managing the PKI Trust Chains
+## Section3
 
 **Task11: Installing Puppet Agent on the DB server**
 
