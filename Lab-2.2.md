@@ -8,6 +8,11 @@ Downloaded the VM renaming script to the new management machine and changed the 
 
 <img width="1040" height="455" alt="image" src="https://github.com/user-attachments/assets/67706f00-7c64-428e-ac46-bab3b45cd96d" />
 
+**SSHed** into the app and backup VMs
+
+<img width="1166" height="676" alt="image" src="https://github.com/user-attachments/assets/e8655fb7-5b00-4d5a-a96f-998335b65522" />
+
+
 ## Hazel
 
 **Updated new management VM password**
