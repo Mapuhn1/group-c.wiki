@@ -85,6 +85,14 @@ Signed the agent certificate from the database server on the management server
 
 <img width="967" height="242" alt="image" src="https://github.com/user-attachments/assets/bc5471eb-c992-4c72-a101-d2466ce1c7f6" />
 
+## Section 3
+
+Uninstalled `vim` from `db-c`
+
+<img width="551" height="502" alt="image" src="https://github.com/user-attachments/assets/e98d0711-8d9a-43f7-a1a3-1816a292dffa" />
+
+Added code block for inside the Puppet Manifest file on the management machine
+<img width="552" height="117" alt="image" src="https://github.com/user-attachments/assets/7848e1f6-e0de-4ad6-b76d-65fc20dd831a" />
 
 ## Hazel
 
