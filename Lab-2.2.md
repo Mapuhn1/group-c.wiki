@@ -85,14 +85,31 @@ Signed the agent certificate from the database server on the management server
 
 <img width="967" height="242" alt="image" src="https://github.com/user-attachments/assets/bc5471eb-c992-4c72-a101-d2466ce1c7f6" />
 
-## Section 3
+## Section 4
 
 Uninstalled `vim` from `db-c`
 
 <img width="551" height="502" alt="image" src="https://github.com/user-attachments/assets/e98d0711-8d9a-43f7-a1a3-1816a292dffa" />
 
-Added code block for inside the Puppet Manifest file on the management machine
-<img width="552" height="117" alt="image" src="https://github.com/user-attachments/assets/7848e1f6-e0de-4ad6-b76d-65fc20dd831a" />
+Added code block for inside the Puppet Manifest file on the management VM
+
+<img width="377" height="91" alt="image" src="https://github.com/user-attachments/assets/7c72b6cd-e356-4a17-8d55-bf20c8650645" />
+
+Reinstalled `vim` on the database VM by running the manifest file stored on the management VM.
+Verified `vim` was installed
+
+<img width="546" height="256" alt="image" src="https://github.com/user-attachments/assets/59f7de6a-52e8-4f21-8196-cc5fb909ff7a" />
+
+Ran the agent a second time on the database VM, without removing `vim`
+
+<img width="557" height="163" alt="image" src="https://github.com/user-attachments/assets/b69ccc62-f6d9-4287-8fe8-f078cf1ef9c7" />
+
+**a)** Zero resources were changed when running the Puppet agent a second time, without uninstalling `vim`. This shows that idempotency in Puppet means no matter how many times a configuration is run, the system state remains the same with no unintended changes. Basically the Puppet manifest will only need to run and install `vim` only when it is uninstalled.
+
+**b)** Removed `vim` from the database VM again, to then run the manifest to install `vim` again
+
+<img width="557" height="533" alt="image" src="https://github.com/user-attachments/assets/2a220cc6-6dcb-4f47-8443-8876c55030b2" />
+
 
 ## Hazel
 
