@@ -70,6 +70,17 @@ Added `$MODPTAH` as a **persistent** environment variable, by adding the variabl
 
 Ran `source .bashrc` to set the new changes
 
+Set the Puppet server as `mgmt-c` on the database machine
+
+<img width="543" height="195" alt="image" src="https://github.com/user-attachments/assets/c347e2d7-3c75-487d-a85c-03210aed47e3" />
+
+Registered database machine as a Puppet Agent, and generated certificate for the management machine to sign
+
+<img width="1142" height="452" alt="image" src="https://github.com/user-attachments/assets/f499038d-f2d0-479d-8944-a5f990a40b21" />
+
+Manually ran the agent on the database server
+
+<img width="547" height="203" alt="image" src="https://github.com/user-attachments/assets/8a7a6ed9-2306-435d-8365-0fd1052e75eb" />
 
 
 ## Hazel
