@@ -90,6 +90,10 @@ Manually ran the agent on every node that didn't have the `sudoers` file previou
 
 <img width="577" height="853" alt="image" src="https://github.com/user-attachments/assets/1b9970a3-5e88-4f75-8879-1ab07e51caa4" />
 
+Proof of idempotency on the database machine
+
+<img width="548" height="245" alt="image" src="https://github.com/user-attachments/assets/5801fa92-e190-427a-9ad0-b5276ede62c4" />
+
 
 ## Hazel
 Ran the sudo module within the DB server
