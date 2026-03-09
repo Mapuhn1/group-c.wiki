@@ -42,3 +42,47 @@ Ran the sudo module within the DB server
 
 <img width="939" height="237" alt="image" src="https://github.com/user-attachments/assets/de2719fe-e512-43f6-961d-4e6ce02d573b" />
 
+Ran `Facter` on DB to see what information Puppet had about the machine
+
+<img width="936" height="989" alt="image" src="https://github.com/user-attachments/assets/76befb10-cdce-412e-a8d8-4dfa07c90360" />
+
+Value from fact list:
+
+`facter networking.hostname`
+
+<img width="329" height="49" alt="image" src="https://github.com/user-attachments/assets/54e09767-eff2-49c6-970e-42c67a2d6444" />
+
+`facter networking.fqdn`
+
+<img width="398" height="47" alt="image" src="https://github.com/user-attachments/assets/cc647712-8051-4d9f-838f-4fd7d33e146c" />
+
+`facter networking.ip`
+
+<img width="265" height="49" alt="image" src="https://github.com/user-attachments/assets/7bde99d0-6702-4ab7-bdc7-704ba3235866" />
+
+`facter os.distro.description`
+
+<img width="317" height="45" alt="image" src="https://github.com/user-attachments/assets/745e42a6-0872-43cd-84eb-64d20f866aff" />
+
+`facter processors.count` 
+
+<img width="284" height="46" alt="image" src="https://github.com/user-attachments/assets/15ae5cd8-ae3e-4800-8f13-ee82af05d612" />
+
+`facter memory.system.total`
+
+<img width="309" height="52" alt="image" src="https://github.com/user-attachments/assets/bf3b20a4-d9aa-401e-b33f-c2e3ec1e60ab" />
+
+Ran `facter` on App server node
+
+<img width="940" height="1028" alt="image" src="https://github.com/user-attachments/assets/b3801a23-43da-4e8e-bb9e-329017518894" />
+
+
+
+
+
+
+
+
+
+
+
