@@ -1,6 +1,6 @@
 ## Samuel
 
-**Timestamp**: 10 March 2026 8.22AM - 9.50AM
+**Timestamp**: 10 March 2026 8.22AM - 9.46AM
 
 Confirmed the Lab 2.2 environment was left intact
 
@@ -38,6 +38,30 @@ Added the `include sudo` directive to the `site.pp`
 Created the Embedded Puppet template
 
 <img width="716" height="280" alt="image" src="https://github.com/user-attachments/assets/6322a732-720c-4ed6-9525-2e25d6d944e3" />
+
+Created `init.pp` for the **motd** module
+
+<img width="801" height="268" alt="image" src="https://github.com/user-attachments/assets/6c4c9da5-3982-4841-9a65-a44c2b9949a8" />
+
+Applied and imported the **motd** module into every node definition block in `site.pp`
+
+<img width="928" height="347" alt="image" src="https://github.com/user-attachments/assets/14d629e1-61af-4be1-9798-e8971496c233" />
+
+Printed the contents of the `/etc/motd` files on the `db-c` and `app-c` machines
+
+<img width="1182" height="425" alt="image" src="https://github.com/user-attachments/assets/978b320b-3dc2-4d01-97b6-31ea8643597c" />
+
+> Note: The database machine contains an `motd` file, whereas the app machine doesn't contain a `motd` file as it hasn't had a Puppet Agent installed on it yet.
+
+Manually ommited the hostname line in the `motd` file on the database and manually re-ran the agent
+
+<img width="545" height="157" alt="image" src="https://github.com/user-attachments/assets/36cd49e0-1b62-420c-882e-254931cd6ba6" />
+
+<img width="545" height="221" alt="image" src="https://github.com/user-attachments/assets/6d64a6b5-caf3-4fe1-a681-7231bcc7e1a1" />
+
+_What does this tell us about how Puppet enforces the desired state?_
+
+It ensures the principle of idempotency, basically meaning no matter how many times the agent is run, the outcome is always the same. So if the system is in the desired state, Puppet will do nothing.
 
 ## Hazel
 Ran the sudo module within the DB server
