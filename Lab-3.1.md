@@ -33,4 +33,7 @@ Added the `include sudo` directive to the `site.pp`
 
 <img width="531" height="138" alt="image" src="https://github.com/user-attachments/assets/425073d1-eeb2-4c02-9e1c-273f0ed36903" />
 
+Ran the sudo module within the DB server
+
+<img width="939" height="237" alt="image" src="https://github.com/user-attachments/assets/de2719fe-e512-43f6-961d-4e6ce02d573b" />
 
