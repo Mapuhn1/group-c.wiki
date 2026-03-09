@@ -45,7 +45,7 @@ Created `init.pp` for the **motd** module
 
 Applied and imported the **motd** module into every node definition block in `site.pp`
 
-<img width="928" height="347" alt="image" src="https://github.com/user-attachments/assets/14d629e1-61af-4be1-9798-e8971496c233" />
+<img width="892" height="342" alt="image" src="https://github.com/user-attachments/assets/4767c1a6-cc40-4e1a-a37d-6a46cd3fc1d8" />
 
 Printed the contents of the `/etc/motd` files on the `db-c` and `app-c` machines
 
@@ -59,9 +59,18 @@ Manually ommited the hostname line in the `motd` file on the database and manual
 
 <img width="545" height="221" alt="image" src="https://github.com/user-attachments/assets/6d64a6b5-caf3-4fe1-a681-7231bcc7e1a1" />
 
+
 _What does this tell us about how Puppet enforces the desired state?_
 
 It ensures the principle of idempotency, basically meaning no matter how many times the agent is run, the outcome is always the same. So if the system is in the desired state, Puppet will do nothing.
+
+Added `$MODPTAH` as a **persistent** environment variable, by adding the variable to the `.bashrc` file
+
+<img width="450" height="42" alt="image" src="https://github.com/user-attachments/assets/013413d0-1df4-4533-92db-66bc6da3a21e" />
+
+Ran `source .bashrc` to set the new changes
+
+
 
 ## Hazel
 Ran the sudo module within the DB server
