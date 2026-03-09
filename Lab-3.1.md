@@ -82,6 +82,14 @@ Manually ran the agent on the database server
 
 <img width="547" height="203" alt="image" src="https://github.com/user-attachments/assets/8a7a6ed9-2306-435d-8365-0fd1052e75eb" />
 
+Imported the `sudo` module into the remaining nodes
+
+<img width="483" height="375" alt="image" src="https://github.com/user-attachments/assets/196ecfd3-94be-4788-b2f2-3759285dab31" />
+
+Manually ran the agent on every node that didn't have the `sudoers` file previously, (the backup and app machines)
+
+<img width="577" height="853" alt="image" src="https://github.com/user-attachments/assets/1b9970a3-5e88-4f75-8879-1ab07e51caa4" />
+
 
 ## Hazel
 Ran the sudo module within the DB server
