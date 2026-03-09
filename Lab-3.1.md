@@ -33,6 +33,9 @@ Added the `include sudo` directive to the `site.pp`
 
 <img width="531" height="138" alt="image" src="https://github.com/user-attachments/assets/425073d1-eeb2-4c02-9e1c-273f0ed36903" />
 
+Created the Embedded Puppet template
+
+<img width="716" height="280" alt="image" src="https://github.com/user-attachments/assets/6322a732-720c-4ed6-9525-2e25d6d944e3" />
 
 ## Hazel
 Ran the sudo module within the DB server
