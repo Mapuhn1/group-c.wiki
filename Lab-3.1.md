@@ -18,10 +18,17 @@ Created and wrote the code for the initial manifest file
 <img width="806" height="330" alt="image" src="https://github.com/user-attachments/assets/fc2f68e6-bd48-4328-9e76-cfee0f2c3a52" />
 
 Copied the sudoers file into the module folder
+
 <img width="918" height="958" alt="image" src="https://github.com/user-attachments/assets/f4b5433b-f334-4a0e-ab9b-e641a7075b66" />
 
-
 Set ownership of module files to belong the dedicated Puppet user
+
 <img width="656" height="183" alt="image" src="https://github.com/user-attachments/assets/fb0084c5-856d-4214-956a-db27f3f3fc39" />
 
+Listed contents of the sudo folder inside the module path
 
+<img width="502" height="137" alt="image" src="https://github.com/user-attachments/assets/0a4ba590-da74-409f-8267-f03c6b19d302" />
+
+Added the `include sudo` directive to the `site.pp`
+
+<img width="531" height="138" alt="image" src="https://github.com/user-attachments/assets/425073d1-eeb2-4c02-9e1c-273f0ed36903" />
