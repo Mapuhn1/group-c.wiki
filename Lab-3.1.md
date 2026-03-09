@@ -1,0 +1,27 @@
+## Samuel
+
+Confirmed the Lab 2.2 environment was left intact
+
+<img width="927" height="348" alt="image" src="https://github.com/user-attachments/assets/c4e5d508-f57e-4a3a-9460-6d05c57652b1" />
+
+The full path where modules should be stored is
+```
+/etc/puppetlabs/code/environments/production/modules:/etc/puppetlabs/code/modules:/opt/puppetlabs/puppet/modules
+```
+
+Created the module directory structure
+
+<img width="807" height="163" alt="image" src="https://github.com/user-attachments/assets/7261d8ef-6d2d-4634-b40f-19fa8b7c5c68" />
+
+Created and wrote the code for the initial manifest file
+
+<img width="806" height="330" alt="image" src="https://github.com/user-attachments/assets/fc2f68e6-bd48-4328-9e76-cfee0f2c3a52" />
+
+Copied the sudoers file into the module folder
+<img width="918" height="958" alt="image" src="https://github.com/user-attachments/assets/f4b5433b-f334-4a0e-ab9b-e641a7075b66" />
+
+
+Set ownership of module files to belong the dedicated Puppet user
+<img width="656" height="183" alt="image" src="https://github.com/user-attachments/assets/fb0084c5-856d-4214-956a-db27f3f3fc39" />
+
+
