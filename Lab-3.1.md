@@ -134,6 +134,17 @@ Ran `facter` on App server node
 
 <img width="940" height="1028" alt="image" src="https://github.com/user-attachments/assets/b3801a23-43da-4e8e-bb9e-329017518894" />
 
+**Task 11**: Created a common manifest that the other nodes can use 
+
+<img width="813" height="208" alt="image" src="https://github.com/user-attachments/assets/dde0710b-7edb-4244-a90c-b21bfda9e038" />
+
+
+Simplified site.pp to use `common`
+
+<img width="926" height="567" alt="image" src="https://github.com/user-attachments/assets/9e3821e0-4f03-494d-a823-6048cda4ffe3" />
+
+
+
 
 
 
