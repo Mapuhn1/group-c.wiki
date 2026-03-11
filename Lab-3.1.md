@@ -143,6 +143,21 @@ Simplified site.pp to use `common`
 
 <img width="926" height="567" alt="image" src="https://github.com/user-attachments/assets/9e3821e0-4f03-494d-a823-6048cda4ffe3" />
 
+---
+
+Reflection questions 
+
+1. If you needed to add a new module (e.g. include ntp) to every node, how many files do you need to edit with the refactored structure vs the original?
+- With the original structure, every node file would need to be edited, whereas with the refactored structure it would just be in the `common` manifest file so that  
+
+2. What is the purpose of node default in site.pp? Under what circumstances would a node match the default block?
+- To apply the `common` module to nay node not matched by a specific node block in the `site.pp`
+
+3. What potential risk exists in automatically applying the default node definition to every unknown node? How might you mitigate this in a production environment?
+
+- unknown machines could receive configuration they should not have such as user accounts or sudo rules. This can be mitigated in production by implementing certificate signing so that it only signs certificates for approved nodes
+
+
 
 
 
