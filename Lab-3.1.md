@@ -134,6 +134,32 @@ Ran `facter` on App server node
 
 <img width="940" height="1028" alt="image" src="https://github.com/user-attachments/assets/b3801a23-43da-4e8e-bb9e-329017518894" />
 
+---
+**Task10**
+
+Manually corrupted the sudoers file on `db-c`, then ran the Puppet agent
+
+<img width="485" height="113" alt="image" src="https://github.com/user-attachments/assets/61ecffbb-04c2-4638-bc48-1810d577b741" />
+ 
+1. What did Puppet do to the sudoers file permissions? Paste the relevant lines from
+the agent run output.
+
+- After changing the sudoers permissions, running the Puppet agent reapplies the original permissions which were `0440` instead of `0777`
+
+<img width="505" height="428" alt="image" src="https://github.com/user-attachments/assets/b050e46d-6f2a-492f-824b-7698d38421d9" />
+
+2. Tried a different break on **db-c** using `echo "student ALL=(ALL) NOPASSWD:ALL" | sudo tee -a /etc/sudoers`
+
+<img width="939" height="264" alt="image" src="https://github.com/user-attachments/assets/24772df1-6118-481a-a529-4b1ab047ebce" />
+
+- After running the agent, it corrected the changed content that was appended to the sudoers directory from running the command above.
+
+3. In a team environment, why is this behavior useful? When might it be problematic?
+
+- This is useful because given there are unintentional changes within a node, running the agent can ensure the node agent properties match the node catalog 
+
+---
+
 **Task 11**: Created a common manifest that the other nodes can use 
 
 <img width="813" height="208" alt="image" src="https://github.com/user-attachments/assets/dde0710b-7edb-4244-a90c-b21bfda9e038" />
