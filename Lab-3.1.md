@@ -5,6 +5,7 @@
 - 11 March 1.47PM - 2.04 PM
 - 12 March 2026 10.22AM - 11.04AM
 
+### Task 1
 Confirmed the Lab 2.2 environment was left intact
 
 <img width="927" height="348" alt="image" src="https://github.com/user-attachments/assets/c4e5d508-f57e-4a3a-9460-6d05c57652b1" />
@@ -14,13 +15,19 @@ The full path where modules should be stored is
 /etc/puppetlabs/code/environments/production/modules:/etc/puppetlabs/code/modules:/opt/puppetlabs/puppet/modules
 ```
 
+### Task 2
+
 Created the module directory structure
 
 <img width="807" height="163" alt="image" src="https://github.com/user-attachments/assets/7261d8ef-6d2d-4634-b40f-19fa8b7c5c68" />
 
+### Task 3
+
 Created and wrote the code for the initial manifest file
 
 <img width="806" height="330" alt="image" src="https://github.com/user-attachments/assets/fc2f68e6-bd48-4328-9e76-cfee0f2c3a52" />
+
+### Task 4
 
 Copied the sudoers file into the module folder
 
@@ -38,6 +45,8 @@ Added the `include sudo` directive to the `site.pp`
 
 <img width="531" height="138" alt="image" src="https://github.com/user-attachments/assets/425073d1-eeb2-4c02-9e1c-273f0ed36903" />
 
+### Task 6
+
 Created the Embedded Puppet template
 
 <img width="716" height="280" alt="image" src="https://github.com/user-attachments/assets/6322a732-720c-4ed6-9525-2e25d6d944e3" />
@@ -45,6 +54,8 @@ Created the Embedded Puppet template
 Created `init.pp` for the **motd** module
 
 <img width="801" height="268" alt="image" src="https://github.com/user-attachments/assets/6c4c9da5-3982-4841-9a65-a44c2b9949a8" />
+
+### Task 7
 
 Applied and imported the **motd** module into every node definition block in `site.pp`
 
@@ -56,12 +67,11 @@ Printed the contents of the `/etc/motd` files on the `db-c` and `app-c` machines
 
 > Note: The database machine contains an `motd` file, whereas the app machine doesn't contain a `motd` file as it hasn't had a Puppet Agent installed on it yet.
 
-Manually ommited the hostname line in the `motd` file on the database and manually re-ran the agent
+Manually omitted the hostname line in the `motd` file on the database and manually re-ran the agent
 
 <img width="545" height="157" alt="image" src="https://github.com/user-attachments/assets/36cd49e0-1b62-420c-882e-254931cd6ba6" />
 
 <img width="545" height="221" alt="image" src="https://github.com/user-attachments/assets/6d64a6b5-caf3-4fe1-a681-7231bcc7e1a1" />
-
 
 _What does this tell us about how Puppet enforces the desired state?_
 
@@ -77,6 +87,8 @@ Set the Puppet server as `mgmt-c` on the database machine
 
 <img width="543" height="195" alt="image" src="https://github.com/user-attachments/assets/c347e2d7-3c75-487d-a85c-03210aed47e3" />
 
+### Task 8
+
 Registered database machine as a Puppet Agent, and generated certificate for the management machine to sign
 
 <img width="1142" height="452" alt="image" src="https://github.com/user-attachments/assets/f499038d-f2d0-479d-8944-a5f990a40b21" />
@@ -84,6 +96,8 @@ Registered database machine as a Puppet Agent, and generated certificate for the
 Manually ran the agent on the database server
 
 <img width="547" height="203" alt="image" src="https://github.com/user-attachments/assets/8a7a6ed9-2306-435d-8365-0fd1052e75eb" />
+
+### Task 9
 
 Imported the `sudo` module into the remaining nodes
 
