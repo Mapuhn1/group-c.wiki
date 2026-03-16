@@ -1,3 +1,6 @@
+> [!NOTE]
+[Ticket 35](https://request.op-bit.nz/Ticket/Display.html?id=35)
+
 ## Task 1
 
 - Verified Puppet server was still online
