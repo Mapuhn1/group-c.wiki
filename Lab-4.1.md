@@ -8,11 +8,29 @@
 
 ## Task 2
 
+- Created the maria entry point file `init.pp`
+
+<img width="680" height="266" alt="image" src="https://github.com/user-attachments/assets/b12c29ed-2ae7-4371-adf1-50ff01118235" />
+
 ## Task 3
+
+- Wrote the `install.pp` that installs the mariaDB server package
+
+<img width="713" height="228" alt="image" src="https://github.com/user-attachments/assets/683ac4c0-258e-43a0-ab45-8db6595e8a47" />
 
 ## Task 4
 
+- Wrote the `config.pp` file that deploys the mariaDB server config file
+
+<img width="713" height="228" alt="image" src="https://github.com/user-attachments/assets/8a2aaa29-70d7-4071-b206-27f93a1cb1c6" />
+
+
 ## Task 5
+
+- Wrote the `service.pp` that ensures mariaDB is running and enabled at boot
+
+<img width="697" height="186" alt="image" src="https://github.com/user-attachments/assets/4c10834e-9951-46fb-a2da-774d530dd1da" />
+
 
 ## Task 6
 
@@ -35,7 +53,17 @@
 
 ## Task 7
 
+- Added the mariaDB module to the `db-c` in `site.pp` on the management server
+
+<img width="725" height="474" alt="image" src="https://github.com/user-attachments/assets/c562464c-d30b-4efc-94b1-37c78c3c553c" />
+
+
 ## Task 8
+
+- Ran the puppet agent on `db-c` using `sudo puppet agent --no-daemonize --verbose --onetime`
+
+<img width="942" height="253" alt="image" src="https://github.com/user-attachments/assets/52d5674c-88ca-4b75-af9f-e2180c13732b" />
+
 
 ## Task 9
 
