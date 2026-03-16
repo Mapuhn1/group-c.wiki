@@ -1,5 +1,5 @@
-> ****[!TICKET]****
-> [Ticket 30](https://request.op-bit.nz/Ticket/Display.html?id=30)
+> [!NOTE]
+[Ticket 30](https://request.op-bit.nz/Ticket/Display.html?id=30)
 
 ## Samuel
 
