@@ -134,3 +134,9 @@
 - Ran the puppet agent and verified the config was restored and the MariaDB service was restarted
 
 <img width="841" height="613" alt="image" src="https://github.com/user-attachments/assets/05ca3e0e-f3cf-4962-af13-3bab41379e0c" />
+
+- Proof of idempotency by running Puppet Agent a second time after updating MariaDB config on database server
+
+<img width="717" height="642" alt="image" src="https://github.com/user-attachments/assets/0215278e-e3d2-4d35-aeac-9d843125b079" />
+
+<img width="506" height="227" alt="image" src="https://github.com/user-attachments/assets/a8e94dcb-5f31-4a53-8755-bfcfd4bdd353" />
