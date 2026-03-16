@@ -115,3 +115,22 @@
 > Note: `unix_socket` authentication is more secure for the `root` user because it relies on the operating system's user credentials instead of password, which can easily be forgotten or stolen. This method limits database access by mitigating unauthorized access through password attacks.
 
 ## Task 11
+
+- Manually stopping the MariaDB service on the database machine and verified status
+<img width="742" height="172" alt="image" src="https://github.com/user-attachments/assets/9fc33d00-64a8-4d78-9e96-76c18c5b1dcb" />
+
+- Ran the Puppet agent on the database machine
+
+<img width="931" height="320" alt="image" src="https://github.com/user-attachments/assets/849bf252-d656-4ead-9905-8659aa48f788" />
+
+- Verified the MariaDB service was running again
+
+<img width="952" height="402" alt="image" src="https://github.com/user-attachments/assets/ea596775-aaac-46a4-9355-5589b8b78675" />
+
+- Modified the config file directly on the database machine and changed the max connections from 100 to 500
+
+<img width="905" height="302" alt="image" src="https://github.com/user-attachments/assets/c17aefbc-ad0e-40cd-bac4-56d1ae34a855" />
+
+- Ran the puppet agent and verified the config was restored and the MariaDB service was restarted
+
+<img width="841" height="613" alt="image" src="https://github.com/user-attachments/assets/05ca3e0e-f3cf-4962-af13-3bab41379e0c" />
