@@ -60,4 +60,30 @@
 
 ## Task 10
 
+- On the database machine I connected as the `root` user in MariaDB using `sudo`
+- Displayed MariaDB version and current time
+
+<img width="590" height="303" alt="image" src="https://github.com/user-attachments/assets/4aacef14-fc4a-45c4-9ef4-369689a95e86" />
+
+- Listed all databases
+
+<img width="362" height="172" alt="image" src="https://github.com/user-attachments/assets/e0288d01-739c-4bb8-9f4f-b096c7bb3b6c" />
+
+> System databases are:
+- `mysql`
+- `information_schema`
+- `performance_schema`
+
+- Displayed all users, and authentication plugins
+
+<img width="578" height="173" alt="image" src="https://github.com/user-attachments/assets/485a0299-2826-4456-8cc0-d6fd92947cf4" />
+
+> Number of users: 3, No anonymous users
+
+- Showed the current connect information and then exited MariaDB
+
+<img width="680" height="413" alt="image" src="https://github.com/user-attachments/assets/bc8b3b90-95b6-4c3a-a84a-81cec1f6c776" />
+
+> Note: `unix_socket` authentication is more secure for the `root` user because it relies on the operating system's user credentials instead of password, which can easily be forgotten or stolen. This method limits database access by mitigating unauthorized access through password attacks.
+
 ## Task 11
