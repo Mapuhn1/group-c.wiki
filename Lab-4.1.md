@@ -38,3 +38,25 @@
 ## Task 8
 
 ## Task 9
+
+- Checked the service status using the `sudo systemctl status mariadb --no-pager`
+
+<img width="941" height="475" alt="image" src="https://github.com/user-attachments/assets/508c5c2c-274f-4355-8a06-36a55778dbb1" />
+
+
+- Confirmed the installed version `mariadb --version`
+
+<img width="699" height="53" alt="image" src="https://github.com/user-attachments/assets/899283a2-16a9-4292-a9f0-67fec320abff" />
+
+
+- Confirmed the socket and port are listening using `sudo ss -tlnp | grep mariadb`
+
+<img width="670" height="44" alt="image" src="https://github.com/user-attachments/assets/e568a815-ef37-4131-bd3b-0f6edcd88c6c" />
+
+
+- Checked the MariaDB startup logs using `sudo journalctl -u mariadb -n 20`
+
+<img width="941" height="306" alt="image" src="https://github.com/user-attachments/assets/7bcaff08-b89e-413f-b307-d2805ffe19fb" />
+
+
+
