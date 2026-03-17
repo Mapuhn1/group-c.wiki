@@ -25,4 +25,7 @@
 - **1.2.2** | Procedures
   - Time management shall be performed on our Monday.com [work management platform](https://hazelnicole1905s-team.monday.com) setup by [Hazel](https://github.com/Mapuhn1)
   - Tasks shall be delegated and created on the `OE2-GROUP-C` management board on our work management platform
-  - When creating a task specify the task name, owner/assignee, status,
+  - When creating a task specify the task name, owner/assignee, status, due date and priority
+  - New tasks should be created under the `To Do` section of the team board
+  - Set task status to be `In Progress` if working on it, otherwise set to `Done` when completed.
+  - Move completed tasks to the `Completed` section of the team board
