@@ -32,3 +32,14 @@
   - Move completed tasks to the `Completed` group on the team board.
   - For Lab tasks specifically, create each lab task as a sub-task of the main lab task
   - When spliiting up tasks for an individual lab, ensure to divide them equally and effectively as possible.
+
+### **1.3** | Password Management
+
+- **1.3.1** | Policy Statement
+  - Passwords must be stored securely using a password manager to ensure the protection of all accounts and systems. All team members are responsible for maintaining strong, unique passwords and keep them updated. Passwords shall never be shared, written down, or stored in plain text. This policy helps establish solid security practices as well as mitigating the risks of unauthorized access.
+
+- **1.3.2** | Procedures
+  - Passwords will be stored on our dedicated password manager which uses [Passbolt](https://www.passbolt.com/)
+  - When copying a password ensure it is used only for its intended purpose and not saved or cached elsewhere.
+  - Use Passbolt’s built‑in sharing features when a password must be accessible to multiple team members.
+  - Remove old passwords that are no longer in use.
