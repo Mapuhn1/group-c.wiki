@@ -31,7 +31,7 @@
   - Move tasks that are actively being worked on to the `In Progress` group on the team board.
   - Move completed tasks to the `Completed` group on the team board.
   - For Lab tasks specifically, create each lab task as a sub-task of the main lab task
-  - When spliiting up tasks for an individual lab, ensure to divide them equally and effectively as possible.
+  - When splitting up tasks for an individual lab, ensure to divide them equally and effectively as possible.
 
 ### **1.3** | Password Management
 
