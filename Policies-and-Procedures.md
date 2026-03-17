@@ -16,3 +16,13 @@
   - Whatever team member owns a ticket is responsible for resolving it
   - Ticket owner should link appropriate [wiki](https://github.com/Mapuhn1/group-c/wiki) documentation for a lab that a ticket is attached to.
   - When resolving a ticket, the ticket owner should specify the **combined** amount of **minutes** worked on the ticket between themselves and the other team member.
+
+### **1.2** | Time Management
+
+- **1.2.1** | Policy Statement
+  - Tasks shall consist of each lab as an individual task and administrative tasks such as setting up a password manager. Each task should be properly assigned, and the task status shall be updated as work progresses. This workflow ensures efficient task delegation and clear visibility of who is responsible for each task.
+
+- **1.2.2** | Procedures
+  - Time management shall be performed on our Monday.com [work management platform](https://hazelnicole1905s-team.monday.com) setup by [Hazel](https://github.com/Mapuhn1)
+  - Tasks shall be delegated and created on the `OE2-GROUP-C` management board on our work management platform
+  - When creating a task specify the task name, owner/assignee, status,
