@@ -1,2 +1,2 @@
-# Group C Policies and Procedures
+# Policies and Procedures | Group C
 
