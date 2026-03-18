@@ -22,6 +22,13 @@
 
 <img width="642" height="472" alt="image" src="https://github.com/user-attachments/assets/62ec2441-12f7-4e08-a612-fe1585d30af7" />
 
+> NOTE:
+
+Changed to correct hostname: `mgmt-c`
+
+<img width="650" height="156" alt="image" src="https://github.com/user-attachments/assets/1fa332a0-9261-4b93-afdb-99ccaf198329" />
+
+
 ## Task 4
 
 - Created `service.pp` file with:
