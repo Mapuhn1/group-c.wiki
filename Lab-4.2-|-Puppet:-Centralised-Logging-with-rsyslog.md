@@ -38,9 +38,24 @@ Changed to correct hostname: `mgmt-c`
 
 ## Task 5
 
+Wrote the rsyslog ERB template
+
+<img width="958" height="556" alt="image" src="https://github.com/user-attachments/assets/fa7f803f-1121-4e69-a6b7-91433ff81378" />
+
+
 ## Task 6
 
+Added the logging class to the common class
+
+<img width="963" height="563" alt="image" src="https://github.com/user-attachments/assets/83a5cd41-e0bf-47f9-a11c-e1c438e8aa90" />
+
+
 ## Task 7
+
+Applied logging module to management server
+
+<img width="941" height="427" alt="image" src="https://github.com/user-attachments/assets/95aa0634-70e5-4f66-9a0d-ce39349d5568" />
+
 
 ## Task 8
 
