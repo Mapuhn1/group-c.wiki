@@ -10,9 +10,24 @@
 
 ## Task 2
 
+- Created the `init.pp` for the 'logging' module with command:
+`sudo nano $MODPATH/logging/manifests/init.pp`
+
+<img width="646" height="221" alt="image" src="https://github.com/user-attachments/assets/6430a6b0-e81c-4a82-83d7-702ba1fb0311" />
+
 ## Task 3
 
+- Created `config.pp` with:
+`sudo nano $MODPATH/logging/manifests/config.pp`
+
+<img width="642" height="472" alt="image" src="https://github.com/user-attachments/assets/62ec2441-12f7-4e08-a612-fe1585d30af7" />
+
 ## Task 4
+
+- Created `service.pp` file with:
+`sudo nano $MODPATH/logging/manifests/service.pp`
+
+<img width="643" height="177" alt="image" src="https://github.com/user-attachments/assets/4a374a40-9036-4fb3-b8d6-0ac644ee7ae6" />
 
 ## Task 5
 
