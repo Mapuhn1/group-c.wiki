@@ -56,6 +56,10 @@ Applied logging module to management server
 
 <img width="941" height="427" alt="image" src="https://github.com/user-attachments/assets/95aa0634-70e5-4f66-9a0d-ce39349d5568" />
 
+Re-applied the module changes after changing the hostname in the `config.pp` file
+
+<img width="648" height="357" alt="image" src="https://github.com/user-attachments/assets/e27d240f-b1d5-4f80-837c-2ec0bc740bcf" />
+
 
 ## Task 8
 
