@@ -56,11 +56,88 @@ Applied logging module to management server
 
 <img width="941" height="427" alt="image" src="https://github.com/user-attachments/assets/95aa0634-70e5-4f66-9a0d-ce39349d5568" />
 
-Re-applied the module changes after changing the hostname in the `config.pp` file
+Verifying that the `syslog` is listening on management
 
-<img width="648" height="357" alt="image" src="https://github.com/user-attachments/assets/e27d240f-b1d5-4f80-837c-2ec0bc740bcf" />
+<img width="926" height="127" alt="image" src="https://github.com/user-attachments/assets/b71b4330-c706-44d1-a291-5cb553b96122" />
+ 
+Verified the log directory was created
+
+<img width="547" height="101" alt="image" src="https://github.com/user-attachments/assets/00b7b751-5882-4579-9d4f-15099e3de3bf" />
+
+
+Ran the agent on the database server
+
+<img width="927" height="547" alt="image" src="https://github.com/user-attachments/assets/5789e3f9-cf6e-4895-9f6e-75e70ac3a983" />
+
+Ran the agent on the app server
+
+<img width="931" height="423" alt="image" src="https://github.com/user-attachments/assets/912ff784-ebbf-47fa-bc23-55246fb072fe" />
+
+
+Ran the agent on the backup server
+
+<img width="928" height="539" alt="image" src="https://github.com/user-attachments/assets/2c22a493-ae31-4940-a799-6efca14aa9da" />
+
 
 
 ## Task 8
 
+Generated test log message on backup server
+
+<img width="905" height="39" alt="image" src="https://github.com/user-attachments/assets/2be646d6-c233-4599-a9c8-9b9d3571e7ea" />
+
+Checking arrival of log messages on management server
+
+<img width="929" height="79" alt="image" src="https://github.com/user-attachments/assets/3415b6ab-f496-4398-aae3-b3c114a9bd54" />
+
+Witched the remote log directory for new files
+
+<img width="924" height="517" alt="image" src="https://github.com/user-attachments/assets/79d282d6-ce95-464c-9cca-71e6f1b28fc9" />
+
+Watching logs from the database on management machine 
+
+<img width="1879" height="539" alt="image" src="https://github.com/user-attachments/assets/8fbab10f-125f-4455-9f29-935314756d45" />
+
+Filtered for logs from database machine
+
+<img width="663" height="308" alt="image" src="https://github.com/user-attachments/assets/fe53b89c-911c-41b8-9c5d-93468bcbe7c1" />
+
+Checking program logs folders from each host
+
+<img width="483" height="68" alt="image" src="https://github.com/user-attachments/assets/1854a76e-0a6d-426a-9675-72ec51e0a438" />
+
+Viewed database log files 
+
+<img width="836" height="126" alt="image" src="https://github.com/user-attachments/assets/b53bb19b-f072-434a-adae-3598f901fbac" />
+
 ## Task 9
+
+Viewed the full directory tree of remote logs
+
+<img width="522" height="537" alt="image" src="https://github.com/user-attachments/assets/0bd1a0cf-3efc-4390-9294-ebd997ca2d6c" />
+
+
+Viewed logs of database machine 
+
+<img width="930" height="539" alt="image" src="https://github.com/user-attachments/assets/5d1cdbe6-7c5c-4508-ada7-f81803f174fc" />
+
+Checking for logged errors but none found 
+
+<img width="874" height="51" alt="image" src="https://github.com/user-attachments/assets/92424ed1-2f50-49a4-88fe-eedb0ef4a065" />
+
+Showing log entries from all hosts
+
+<img width="921" height="534" alt="image" src="https://github.com/user-attachments/assets/66a6c207-b443-4916-bbf6-f4ab4e45aa0d" />
+
+Verifying forwarding from the database to the management machine is broken 
+
+<img width="1901" height="556" alt="image" src="https://github.com/user-attachments/assets/cf74f364-6ccf-452d-8f4a-f42de8e2ae59" />
+
+Ran the agent on database server
+
+<img width="929" height="550" alt="image" src="https://github.com/user-attachments/assets/e5ecd746-caef-46fb-972e-bd78ebb29731" />
+
+
+Verified forwarding was restored 
+
+<img width="922" height="114" alt="image" src="https://github.com/user-attachments/assets/37b9a779-832f-493a-b4f5-7337ca2f4e35" />
