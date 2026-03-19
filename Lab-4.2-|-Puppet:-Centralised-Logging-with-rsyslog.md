@@ -50,6 +50,10 @@ Reflection Questions
 
 - The incoming logs from the database client whereas the database machine would only be sending the logs so it wouldn't see any reflection of the logs being forwarded
 
+2. The `target` line in the client block resolves to the hostname of the management server: `mgmt-c`. The hostname is resolvable without using DNS as `/etc/hosts` contains the IP address mapped to the hostname.
+
+3. TCP is preferred over UDP for log forwarding in a monitoring context as it ensures every log message arrives correctly, while UDP drops all messages when the server is unavailable.
+
 
 ## Task 6
 
