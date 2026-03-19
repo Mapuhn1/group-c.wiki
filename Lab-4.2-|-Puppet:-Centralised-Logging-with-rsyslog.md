@@ -42,6 +42,14 @@ Wrote the rsyslog ERB template
 
 <img width="958" height="556" alt="image" src="https://github.com/user-attachments/assets/fa7f803f-1121-4e69-a6b7-91433ff81378" />
 
+--- 
+
+Reflection Questions 
+
+1. The lines that I think will appear in the `90-puppet-managed-conf` on management machine but not database machine are : 
+
+- The incoming logs from the database client whereas the database machine would only be sending the logs so it wouldn't see any reflection of the logs being forwarded
+
 
 ## Task 6
 
@@ -65,16 +73,16 @@ Verified the log directory was created
 <img width="547" height="101" alt="image" src="https://github.com/user-attachments/assets/00b7b751-5882-4579-9d4f-15099e3de3bf" />
 
 
-Ran the agent on the database server
+Ran the agent on the database machine
 
 <img width="927" height="547" alt="image" src="https://github.com/user-attachments/assets/5789e3f9-cf6e-4895-9f6e-75e70ac3a983" />
 
-Ran the agent on the app server
+Ran the agent on the app machine
 
 <img width="931" height="423" alt="image" src="https://github.com/user-attachments/assets/912ff784-ebbf-47fa-bc23-55246fb072fe" />
 
 
-Ran the agent on the backup server
+Ran the agent on the backup machine
 
 <img width="928" height="539" alt="image" src="https://github.com/user-attachments/assets/2c22a493-ae31-4940-a799-6efca14aa9da" />
 
@@ -82,7 +90,7 @@ Ran the agent on the backup server
 
 ## Task 8
 
-Generated test log message on backup server
+Generated test log message on backup client
 
 <img width="905" height="39" alt="image" src="https://github.com/user-attachments/assets/2be646d6-c233-4599-a9c8-9b9d3571e7ea" />
 
@@ -133,7 +141,7 @@ Verifying forwarding from the database to the management machine is broken
 
 <img width="1901" height="556" alt="image" src="https://github.com/user-attachments/assets/cf74f364-6ccf-452d-8f4a-f42de8e2ae59" />
 
-Ran the agent on database server
+Ran the agent on database machine/client
 
 <img width="929" height="550" alt="image" src="https://github.com/user-attachments/assets/e5ecd746-caef-46fb-972e-bd78ebb29731" />
 
