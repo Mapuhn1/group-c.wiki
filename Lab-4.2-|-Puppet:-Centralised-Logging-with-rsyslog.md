@@ -122,6 +122,31 @@ Viewed database log files
 
 <img width="836" height="126" alt="image" src="https://github.com/user-attachments/assets/b53bb19b-f072-434a-adae-3598f901fbac" />
 
+Reflection Questions:
+
+1. The timestamp produced from the Puppet lab log file on the database machine matched the time the log was generated
+
+2. There are 18 separate log files that exist on the remote database machine
+
+<img width="727" height="440" alt="image" src="https://github.com/user-attachments/assets/47f2e1b7-79f5-4c14-ac37-579440e71a78" />
+
+What this tells me about how `rsyslog` organizes incoming messages, is that they are organized based on what source they come from, as well as the type of log message too.
+
+3. Ran a test log on the app machine
+<img width="705" height="61" alt="image" src="https://github.com/user-attachments/assets/9bfb395d-bc22-4554-ae70-2d7dc2251eea" />
+
+Verified the log showed up on the remote `app-c` folder on the management machine
+<img width="734" height="69" alt="image" src="https://github.com/user-attachments/assets/56e2594e-4343-48b4-b8f4-5d52059e0c71" />
+
+Verified test log message from the app machine was present in the `/var/log/syslog` file on the management machine
+
+<img width="390" height="38" alt="image" src="https://github.com/user-attachments/assets/033b49df-47ac-45da-8c8e-1ac565cd1f1f" />
+
+<img width="743" height="70" alt="image" src="https://github.com/user-attachments/assets/b11e72f1-052a-48c0-b91f-55b100bb94b2" />
+
+The messages from the app machine also appear in the `/var/log/syslog` file because it is the central location for logging events on the management machine.
+
+
 ## Task 9
 
 Viewed the full directory tree of remote logs
@@ -140,6 +165,25 @@ Checking for logged errors but none found
 Showing log entries from all hosts
 
 <img width="921" height="534" alt="image" src="https://github.com/user-attachments/assets/66a6c207-b443-4916-bbf6-f4ab4e45aa0d" />
+
+---
+
+Reflection Questions:
+
+1. 
+<img width="729" height="220" alt="image" src="https://github.com/user-attachments/assets/d1b6827a-ba25-4837-86cc-97a92129db83" />
+The `rsyslog` program generates these log messages, which represent different user sessions taking place on remote machines such as the database and the app VMs
+
+2. 
+Generated a manual Puppet agent run on the database machine, and viewed the contents of the Puppet agent log file on the remote database machine folder on the management machine
+
+<img width="749" height="976" alt="image" src="https://github.com/user-attachments/assets/c686bd43-571f-4edf-a59f-59764b1f6f33" />
+
+3. Generated test SSH log messages on the database machine, and verified they appear on the management machine
+
+<img width="754" height="578" alt="image" src="https://github.com/user-attachments/assets/8c16cdf6-e1d3-48b0-99ef-a4537663c3f6" />
+
+---
 
 Verifying forwarding from the database to the management machine is broken 
 
@@ -164,6 +208,6 @@ Reflection Questions:
 
 3. With centralised logging, you can **grep** across all hosts `/var/log/remote/` on the management server
 
-
+---
 
 
