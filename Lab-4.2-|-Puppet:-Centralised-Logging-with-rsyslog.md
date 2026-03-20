@@ -154,4 +154,16 @@ Verified forwarding was restored
 
 <img width="922" height="114" alt="image" src="https://github.com/user-attachments/assets/37b9a779-832f-493a-b4f5-7337ca2f4e35" />
 
+---
+
+Reflection Questions:
+
+1. Puppet detected that the `/etc/rsyslog.d/90-puppet-managed.conf` was deleted. After running the agent, the file was recreated and restarted rsyslog
+
+2. Without Puppet, you would only discover it if you manually checked it or noticed that there weren't any logs. With Puppet after detecting that the forwarding config was deleted, it would recreate it and restart rsyslog.
+
+3. With centralised logging, you can **grep** across all hosts `/var/log/remote/` on the management server
+
+
+
 
