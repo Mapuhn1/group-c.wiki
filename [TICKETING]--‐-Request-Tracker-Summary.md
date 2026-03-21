@@ -8,3 +8,4 @@
 | 23 | Deploy Puppet Infrastructure and Implement Initial Configuration | Lab 2.2 | Resolved | [View](https://request.op-bit.nz/Ticket/Display.html?id=23) |
 | 30 | Deploy Puppet Modules for Sudo and MOTD Configuration   | Lab 3.1 | Resolved | [View](https://request.op-bit.nz/Ticket/Display.html?id=30) |
 | 35 | Deploy and Manage MariaDB using Puppet on db-c          | Lab 4.1 | Resolved | [View](https://request.op-bit.nz/Ticket/Display.html?id=35) |
+| 40 | Centralised Logging with Puppet                         | Lab 4.2 | Resolved | [View](https://request.op-bit.nz/Ticket/Display.html?id=40) |
