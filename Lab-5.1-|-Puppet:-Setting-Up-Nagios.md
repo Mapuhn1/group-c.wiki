@@ -86,6 +86,41 @@ Created the Nagios admin password file and verified it was created
 
 ## Task 11
 
+Modified permissions of the Nagios config file to have `nagios` as the user owner via the `config.pp`
+
+<img width="461" height="138" alt="image" src="https://github.com/user-attachments/assets/60b04213-d45a-473e-9007-475dab205fa6" />
+
+- Validated the Nagios config file, still ran into permissions issues
+- Manually updated config file permissions
+
+<img width="650" height="448" alt="image" src="https://github.com/user-attachments/assets/39fab059-33a9-423a-b16a-af10a5b4e633" />
+
+Updated permissions of correct file (Puppet hosts config)
+
+<img width="565" height="72" alt="image" src="https://github.com/user-attachments/assets/563717f3-4aeb-4f25-810a-4f3b55da9319" />
+
+Updated permissions of file using `chmod` to give group and others read access
+
+<img width="580" height="46" alt="image" src="https://github.com/user-attachments/assets/532038db-3f8e-4b49-b354-43e33668c2ab" />
+
+Re-validated the config file, Nagios still appeared to be offline, permissions issues were still a problem
+
+<img width="766" height="658" alt="image" src="https://github.com/user-attachments/assets/f0910196-b71b-46cd-81b1-9f640b756d4a" />
+
+Set the permissions of the Nagios config directory to have the `nagios` user as the owner
+
+<img width="541" height="97" alt="image" src="https://github.com/user-attachments/assets/3173fd43-f7ef-4222-a069-c06ea0ae9f18" />
+
+Pasted the last 10 lines of the Nagios log file and got indication Nagios successfully read the config file
+
+<img width="691" height="403" alt="image" src="https://github.com/user-attachments/assets/866bdd80-a2b6-416a-84d7-b5741795c8a0" />
+
+Verified the `nagios4` service was successfully running
+
+<img width="765" height="465" alt="image" src="https://github.com/user-attachments/assets/a9b57034-e6fb-4209-a754-5d49411c9716" />
+
+
+
 ## Task 12
 
 ## Task 13
