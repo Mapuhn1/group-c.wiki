@@ -9,3 +9,4 @@
 | 30 | Deploy Puppet Modules for Sudo and MOTD Configuration    | Lab 3.1 | Resolved | Samuel | [View](https://request.op-bit.nz/Ticket/Display.html?id=30) |
 | 35 | Deploy and Manage MariaDB using Puppet on db-c           | Lab 4.1 | Resolved | Hazel  | [View](https://request.op-bit.nz/Ticket/Display.html?id=35) |
 | 40 | Centralised Logging with Puppet                          | Lab 4.2 | Resolved | Samuel | [View](https://request.op-bit.nz/Ticket/Display.html?id=40) |
+|47 | Puppet-Based Nagios Monitoring Setup                      | Lab 5.1 | In progress | Hazel | [View](https://request.op-bit.nz/Ticket/Display.html?id=47) |
