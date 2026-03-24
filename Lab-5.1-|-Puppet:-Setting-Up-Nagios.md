@@ -131,11 +131,21 @@ Validated the Nagios configuration before starting the service
 --- 
 Reflection Questions
 
-1. The output of `cat /etc/nagios4/conf.d/ppt_hosts.cfg`.\ What did Puppet generate? Does the syntax look like standard Nagios host definition format?
+1. The output of `cat /etc/nagios4/conf.d/ppt_hosts.cfg`. 
 
-2. Ran `sudo nagios4-v /etc/nagios4/nagios.cfg`. This validates the Nagios configuration without starting the daemon. Paste the final summary lines. Are there any errors?
+<img width="712" height="252" alt="image" src="https://github.com/user-attachments/assets/12e3b66c-8bc1-4732-aedd-b4eec1a36c09" />
 
-3. Why does the conf.d directory have group puppet rather than nagios or www-data? Who writes files into this directory, and why does that determine the group ownership?
+Puppet generated a Nagios host definition block. Yes, the syntax looks like standard Nagios host definition format
+
+2. Ran `sudo nagios4-v /etc/nagios4/nagios.cfg`. 
+
+- This validates the Nagios configuration without starting the daemon. 
+- There were no errors 
+
+<img width="243" height="59" alt="image" src="https://github.com/user-attachments/assets/d9329e24-3300-49f1-8c10-cb4b4b964102" />
+
+
+3. The directory is group owned by puppet because Puppet is the process responsible for writing files into `/etc/nagios4/conf.d`
 
 
 ## Task 10
@@ -195,6 +205,11 @@ Checked Nagios Apache configuration is enabled
 Checked Apache error logs 
 
 <img width="967" height="347" alt="image" src="https://github.com/user-attachments/assets/e3bc4f56-d169-405c-ba2e-4113808db419" />
+
+**Changed the owner of `/etc/nagios4/htpasswd.users` to root and updated permission
+
+<img width="757" height="226" alt="image" src="https://github.com/user-attachments/assets/24153feb-c83a-4c51-9af1-e917f45fb4f4" />
+
 
 
 ## Task 13
