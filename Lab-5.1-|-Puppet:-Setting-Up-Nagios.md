@@ -1,5 +1,5 @@
 Timestamp: 
-- 8.25 - 9.58AM, 10.45 - 11.35AM 24th March 2026
+- 8.25 - 9.58AM, 10.45 - 11.35AM, 6:30PM -  24th March 2026
 
 ## Task 1
 
@@ -79,11 +79,70 @@ Created the Nagios admin password file and verified it was created
 
 ## Task 7
 
+Copied the default `nagios.cfg` into the module's files directory using 
+
+<img width="963" height="68" alt="image" src="https://github.com/user-attachments/assets/f2db2d94-203d-4d67-8b93-61f6c22c1fd8" />
+
+Set correct ownership so the Puppet file server can read it
+
+<img width="770" height="25" alt="image" src="https://github.com/user-attachments/assets/707c29b0-b05e-4528-89d0-9188ad823d66" />
+
+Verified the module files tree
+
+<img width="791" height="88" alt="image" src="https://github.com/user-attachments/assets/df80aa8f-1982-4036-a7f8-c2c29016bcf4" />
+
 ## Task 8
+
+Created the `config.pp` 
+
+<img width="922" height="1151" alt="image" src="https://github.com/user-attachments/assets/47aa5865-265a-454d-bbb8-e92669db94d5" />
+
+Added back the config class
+
+<img width="694" height="386" alt="image" src="https://github.com/user-attachments/assets/c92b7d75-32c7-43a4-8950-2c6ac7a9b406" />
+
+
 
 ## Task 9
 
+Ran the Puppet agent - got error due to uncreated service class
+
+<img width="938" height="179" alt="image" src="https://github.com/user-attachments/assets/beedbacd-0ebf-45b2-b6b0-441f774adb26" />
+
+Confirmed `htpasswd.users` exists with correct ownership
+
+<img width="829" height="58" alt="image" src="https://github.com/user-attachments/assets/f229f275-6100-4e86-a911-95fbb0233dd1" />
+
+Confirmed `conf.d` has correct group and mode
+
+<img width="690" height="69" alt="image" src="https://github.com/user-attachments/assets/9947c1d6-b809-49e4-8457-bcb786794e04" />
+
+Checked what Puppet wrote into `ppt_hosts.cfg`
+
+<img width="753" height="65" alt="image" src="https://github.com/user-attachments/assets/698e3b81-4f41-49b1-84c2-550dffe5e5b6" />
+
+Validated the Nagios configuration before starting the service
+
+<img width="907" height="807" alt="image" src="https://github.com/user-attachments/assets/62e1ff04-8369-4668-b697-6868ba98697a" />
+
+
+
+
+--- 
+Reflection Questions
+
+1. The output of `cat /etc/nagios4/conf.d/ppt_hosts.cfg`.\ What did Puppet generate? Does the syntax look like standard Nagios host definition format?
+
+2. Ran `sudo nagios4-v /etc/nagios4/nagios.cfg`. This validates the Nagios configuration without starting the daemon. Paste the final summary lines. Are there any errors?
+
+3. Why does the conf.d directory have group puppet rather than nagios or www-data? Who writes files into this directory, and why does that determine the group ownership?
+
+
 ## Task 10
+
+Write the `service.pp` file
+
+<img width="818" height="267" alt="image" src="https://github.com/user-attachments/assets/f8e1a67f-3b51-4981-ac83-6c967fb8a812" />
 
 ## Task 11
 
@@ -121,7 +180,43 @@ Verified the `nagios4` service was successfully running
 <img width="765" height="465" alt="image" src="https://github.com/user-attachments/assets/a9b57034-e6fb-4209-a754-5d49411c9716" />
 
 
-
 ## Task 12
 
+Checked Apache is enabled
+
+<img width="519" height="99" alt="image" src="https://github.com/user-attachments/assets/3f0c589d-6ad6-40bd-ad06-1d1aead4c0b1" />
+
+
+
+Checked Nagios Apache configuration is enabled
+
+<img width="708" height="102" alt="image" src="https://github.com/user-attachments/assets/01eaea36-bcde-4fd8-8bd6-7a366d744049" />
+
+Checked Apache error logs 
+
+<img width="967" height="347" alt="image" src="https://github.com/user-attachments/assets/e3bc4f56-d169-405c-ba2e-4113808db419" />
+
+
 ## Task 13
+
+Showed current host status via the Nagios command-line status tool
+
+<img width="894" height="164" alt="image" src="https://github.com/user-attachments/assets/a6bc7999-ab12-4d2d-9d88-0be19cac51a4" />
+
+Watched the Nagios log in real time to see checks happening
+
+<img width="930" height="786" alt="image" src="https://github.com/user-attachments/assets/5eebe5ca-d2a0-42c2-9573-dcf5035145d5" />
+
+
+---
+
+Reflection Questions 
+
+1. Nagios web interface showing the host list. Does db
+x.oe2.org.nz appear? What is its current status? (It may show as PENDING for the first few minutes while Nagios runs its initial checks.)
+
+2. Click on db-x in the host list. What information does Nagios display about it? Can you find the check-host-alive check and its last result?
+
+3. Paste two or three lines from /var/log/nagios4/nagios.log showing an active host check. What do the status codes (UP, DOWN, SOFT, HARD) mean?
+
+4. What would happen to the Nagios dashboard if you stopped MariaDB on db-x? What check would catch this, and is that check currently configured?
