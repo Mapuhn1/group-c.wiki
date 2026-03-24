@@ -1,3 +1,6 @@
+> [!NOTE]
+[Ticket 40](https://request.op-bit.nz/Ticket/Display.html?id=40)
+
 ## Task 1
 
 - Verified Puppet server is healthy and running
