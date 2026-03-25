@@ -84,8 +84,28 @@ Confirmed the server public IP matches what DNS returns
 
 ## Task 4
 
+Installed the `puppetlabs-stdlib` module
+
+<img width="658" height="108" alt="image" src="https://github.com/user-attachments/assets/26756a62-88e5-480d-a977-49dc10566567" />
+
+Added `ServerName` to the Apache 2 config file inside the Nagios Puppet config file
+
+<img width="467" height="142" alt="image" src="https://github.com/user-attachments/assets/9e17a47b-3758-4ca3-a541-abbe2dd3c046" />
+
 ## Task 5
 
+Ran the Puppet agent to apply changes and installed `certbot`
+
+<img width="648" height="459" alt="image" src="https://github.com/user-attachments/assets/a1710654-5ebd-44ec-9429-70ce27361b34" />
+
+<img width="654" height="99" alt="image" src="https://github.com/user-attachments/assets/eacd8869-3ec5-49fb-ae68-9a9096004bb4" />
+
+<img width="565" height="245" alt="image" src="https://github.com/user-attachments/assets/27a6d0f6-6b0a-4547-8376-974f1e03a333" />
+
 ## Task 6
+
+Performed a dry run of obtaining the SSL certificate
+
+<img width="597" height="198" alt="image" src="https://github.com/user-attachments/assets/2c382f9f-ff04-4393-b744-5c041cf1dd45" />
 
 ## Task 7
