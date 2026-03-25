@@ -71,6 +71,17 @@ Checked for SSH critical alert in the Nagios logs
 
 ## Task 3
 
+Confirmed the domain resolves publicly after assigning the domain name to a `GROUP_DOMAIN`
+
+<img width="566" height="211" alt="image" src="https://github.com/user-attachments/assets/3e2d86c7-2d96-4f67-8ac7-abfc4c88cfb5" />
+
+Confirmed the server public IP matches what DNS returns
+
+<img width="418" height="56" alt="image" src="https://github.com/user-attachments/assets/23bdce0f-047a-4efb-8566-224c8efda7cf" />
+
+- The `dig $GROUP_DOMAIN +short` and `curl -s ifconfig.me` commands confirmed that the IP addresses match
+
+
 ## Task 4
 
 ## Task 5
