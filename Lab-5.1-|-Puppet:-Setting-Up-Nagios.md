@@ -222,6 +222,46 @@ Watched the Nagios log in real time to see checks happening
 
 <img width="930" height="786" alt="image" src="https://github.com/user-attachments/assets/5eebe5ca-d2a0-42c2-9573-dcf5035145d5" />
 
+### Troubleshooting on the web interface
+
+403 Forbidden Error when accessing pages such as the 'Hosts' page
+
+<img width="816" height="674" alt="image" src="https://github.com/user-attachments/assets/84ada571-8740-41ca-9873-35ee66289840" />
+
+Viewed in the Apache error log that my client IP was being blocked by the Nagios server
+`sudo tail -20 /var/log/apache2/error.log`
+
+<img width="572" height="369" alt="image" src="https://github.com/user-attachments/assets/49af8281-a7dd-4d69-a767-f7ac3d1d395f" />
+
+The `Require ip` block in the Nagios CGI file (`/etc/apache2/conf-available/nagios4-cgi.conf`) was changed to `Require all granted` to allow all IPs
+
+The web UI of Nagios improved after that fix
+
+<img width="472" height="581" alt="image" src="https://github.com/user-attachments/assets/ea4f0261-4df2-45e1-8413-fc1708986bd1" />
+
+Database appeared to be offline
+
+<img width="1289" height="319" alt="image" src="https://github.com/user-attachments/assets/0eae6c68-5483-44f7-be93-7a2841987560" />
+
+Verified local DNS entries on both the management and database machines
+
+<img width="941" height="644" alt="image" src="https://github.com/user-attachments/assets/4636d99e-4e5a-4c37-9f93-f5ef58054916" />
+
+Verified both machines could ping each other via their local DNS names
+
+<img width="944" height="653" alt="image" src="https://github.com/user-attachments/assets/4a160255-6cc9-4153-8eda-a7845b2009a5" />
+
+Explored the CGI Nagios Apache config file `/etc/apache2/conf-available/nagios4-cgi.conf`
+Found that the address of the database was set to the public IP, which the management server couldn't ping
+
+<img width="464" height="232" alt="image" src="https://github.com/user-attachments/assets/4af3524e-72f8-43cb-89c0-72440a980004" />
+
+The 'address' line was totally omitted from the 'host' block
+
+Database appeared to be **up** and **running**
+
+<img width="2089" height="843" alt="image" src="https://github.com/user-attachments/assets/061b167d-a38f-467b-a014-1c767796810a" />
+
 
 ---
 
