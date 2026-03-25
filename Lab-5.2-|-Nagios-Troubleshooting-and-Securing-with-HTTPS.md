@@ -108,4 +108,31 @@ Performed a dry run of obtaining the SSL certificate
 
 <img width="597" height="198" alt="image" src="https://github.com/user-attachments/assets/2c382f9f-ff04-4393-b744-5c041cf1dd45" />
 
+Obtained the real certificate
+
+<img width="938" height="743" alt="image" src="https://github.com/user-attachments/assets/a4b3a2b0-135f-44a3-9d92-6f2d6f97f233" />
+
+
+Verfied the certifactes were issued 
+
+<img width="856" height="283" alt="image" src="https://github.com/user-attachments/assets/e4f3261b-b65b-4182-b10a-7074bd762e87" />
+
+Tested HTTP redirects to HTTPS
+
+<img width="654" height="127" alt="image" src="https://github.com/user-attachments/assets/e87d6d9e-bf8a-4abf-88a0-4688958c7c11" />
+
+Tested HTTPS login page is enforced
+
+<img width="867" height="132" alt="image" src="https://github.com/user-attachments/assets/13477718-3553-4c73-a2eb-ef196cc1a454" />
+
+
+Opened a browser and navigated to `https://group-c.op-bit.nz/nagios4`
+
+<img width="751" height="310" alt="image" src="https://github.com/user-attachments/assets/7e12cb16-de6e-49aa-83dd-f6ee1929c2f5" />
+
+- The browser address bar shows a padlock icon with no warnings
+- A login prompt appeared before any content
+- After logging in, the Nagios home page loaded
+
+
 ## Task 7
