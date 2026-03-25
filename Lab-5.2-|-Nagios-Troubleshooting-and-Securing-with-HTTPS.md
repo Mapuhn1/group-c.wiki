@@ -17,9 +17,38 @@ Loaded the `apache` modules
 
 <img width="904" height="220" alt="image" src="https://github.com/user-attachments/assets/d34a426b-7ddb-4257-84f5-71f825189979" />
 
-
-
 ## Task 2
+
+Added SSH and HTTP service checks for the database machine
+
+<img width="501" height="533" alt="image" src="https://github.com/user-attachments/assets/41554491-8cb5-4ece-85af-473e2aa25cf1" />
+
+Validated config before applying and ran the Puppet agent on the management machine
+
+<img width="493" height="451" alt="image" src="https://github.com/user-attachments/assets/1938119f-3098-4824-be3e-f15c2777aaf9" />
+
+Verified the services file was created
+
+<img width="506" height="340" alt="image" src="https://github.com/user-attachments/assets/311d9228-3636-4ee8-a4fa-3a516c0c9dae" />
+
+Validated the complete Nagios config
+
+<img width="501" height="421" alt="image" src="https://github.com/user-attachments/assets/3c22f78e-a8f4-43ff-b9f7-88d6370f0feb" />
+
+Manually tested the SSH check plugin
+
+<img width="506" height="46" alt="image" src="https://github.com/user-attachments/assets/9502e5de-9510-45cc-92b5-db783b8d5ff9" />
+
+Viewed `nagios` logs to find that the services config file couldn't be accessed by Nagios
+
+<img width="650" height="369" alt="image" src="https://github.com/user-attachments/assets/58dd73da-c8ca-492e-a69f-60095d92ada8" />
+
+Manually changed permissions of the `/etc/nagios4/conf.d/ppt_services.cfg` and viewed the Nagios once again
+
+<img width="656" height="433" alt="image" src="https://github.com/user-attachments/assets/4e438816-48ec-4b64-bb80-c47488e813f1" />
+
+
+
 
 ## Task 3
 
