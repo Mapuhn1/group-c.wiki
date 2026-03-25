@@ -47,6 +47,25 @@ Manually changed permissions of the `/etc/nagios4/conf.d/ppt_services.cfg` and v
 
 <img width="656" height="433" alt="image" src="https://github.com/user-attachments/assets/4e438816-48ec-4b64-bb80-c47488e813f1" />
 
+Viewed services on the Nagios web interface
+
+<img width="360" height="800" alt="image" src="https://github.com/user-attachments/assets/5478ae88-a0b2-4032-bb03-1734c6ed96e4" />
+
+Stopped the SSH service on the database machine
+
+<img width="568" height="351" alt="image" src="https://github.com/user-attachments/assets/870fe404-f333-46c9-bf11-372cee5c7eab" />
+
+SSH service on the database machine still showed as up OK on the Nagios web interface
+
+<img width="371" height="178" alt="image" src="https://github.com/user-attachments/assets/95c8d621-75c0-4681-a5db-d6a5e14b5a7b" />
+
+Added line to Nagios Puppet config file to check for changes every 2 minutes
+
+<img width="409" height="219" alt="image" src="https://github.com/user-attachments/assets/f91b1422-f808-4856-91f0-7d672118ec9e" />
+
+Checked for SSH critical alert in the Nagios logs
+
+<img width="659" height="40" alt="image" src="https://github.com/user-attachments/assets/b9564755-4cd6-4019-b1a3-43707e85781f" />
 
 
 
