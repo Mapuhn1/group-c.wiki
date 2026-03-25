@@ -280,4 +280,14 @@ Reflection Questions
 
 <img width="929" height="226" alt="image" src="https://github.com/user-attachments/assets/794d7f80-3847-492a-aa6b-0f66eed1ee51" />
 
-4. What would happen to the Nagios dashboard if you stopped MariaDB on db-x? What check would catch this, and is that check currently configured?
+**Status codes and their meanings** 
+
+- Up: the host is reachable and responded
+
+- Down: the host is unreachable and didn’t respond
+
+- Soft: there is a temporary failure
+
+- Hard: there's a confirmed failure
+
+4. Stopping `MariaDB` on the database server would not change the host status in Nagios, it would still show as **up** because host checks only test ping reachability
