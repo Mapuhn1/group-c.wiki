@@ -268,10 +268,9 @@ Database appeared to be **up** and **running**
 
 Reflection Questions 
 
-1. Nagios web interface showing the host list. Does db
-x.oe2.org.nz appear? What is its current status? (It may show as PENDING for the first few minutes while Nagios runs its initial checks.)
+1. The database server appears on the Nagios web interface and its status is **up**
 
-2. Click on db-x in the host list. What information does Nagios display about it? Can you find the check-host-alive check and its last result?
+2. After clicking on the `db-coin the host list, Nagios displayed its state information. The last result for the check was	**03-25-2026 04:12:13**
 
 3. Paste two or three lines from /var/log/nagios4/nagios.log showing an active host check. What do the status codes (UP, DOWN, SOFT, HARD) mean?
 
