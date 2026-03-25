@@ -1,5 +1,5 @@
 Timestamp: 
-- 8.25 - 9.58AM, 10.45 - 11.35AM, 6:30PM -  24th March 2026
+- 8.25 - 9.58AM, 10.45 - 11.35AM, 6:30PM - 10:30PM 24th March 2026
 - 3.04 PM - 4.47 PM - 25th March 2026
 
 ## Task 1
@@ -270,8 +270,14 @@ Reflection Questions
 
 1. The database server appears on the Nagios web interface and its status is **up**
 
-2. After clicking on the `db-coin the host list, Nagios displayed its state information. The last result for the check was	**03-25-2026 04:12:13**
+2. After clicking on the `db-c` in the host list, Nagios displayed its state information. The last result for the check was	**03-25-2026 04:12:13**
 
-3. Paste two or three lines from /var/log/nagios4/nagios.log showing an active host check. What do the status codes (UP, DOWN, SOFT, HARD) mean?
+<img width="962" height="566" alt="image" src="https://github.com/user-attachments/assets/196424e9-a93a-43f0-a3a5-57d2d6eb58bf" />
+
+
+3.Running this command `/var/log/nagios4/nagios.log` didn't show an active host but this was the output:
+
+
+<img width="929" height="226" alt="image" src="https://github.com/user-attachments/assets/794d7f80-3847-492a-aa6b-0f66eed1ee51" />
 
 4. What would happen to the Nagios dashboard if you stopped MariaDB on db-x? What check would catch this, and is that check currently configured?
