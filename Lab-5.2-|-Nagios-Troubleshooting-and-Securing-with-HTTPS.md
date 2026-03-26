@@ -1,3 +1,9 @@
+## Timestamp: 
+10.06AM - 12.10PM 26th March 2026
+
+> [!NOTE]
+[Ticket 53](https://request.op-bit.nz/Ticket/Display.html?id=53)
+
 ## Task 1
 
 Checked the service states 
@@ -134,5 +140,13 @@ Opened a browser and navigated to `https://group-c.op-bit.nz/nagios4`
 - A login prompt appeared before any content
 - After logging in, the Nagios home page loaded
 
-
 ## Task 7
+
+Added certbot renewal timer to Nagios service config file
+
+<img width="571" height="322" alt="image" src="https://github.com/user-attachments/assets/18a57d16-ae34-45a9-9c0f-dd224dd30ab4" />
+
+
+<img width="559" height="352" alt="image" src="https://github.com/user-attachments/assets/9091c7a9-f3f1-42af-83fc-ea02b858d2e2" />
+
+
