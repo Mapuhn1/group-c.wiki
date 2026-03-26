@@ -146,7 +146,11 @@ Added certbot renewal timer to Nagios service config file
 
 <img width="571" height="322" alt="image" src="https://github.com/user-attachments/assets/18a57d16-ae34-45a9-9c0f-dd224dd30ab4" />
 
-
 <img width="559" height="352" alt="image" src="https://github.com/user-attachments/assets/9091c7a9-f3f1-42af-83fc-ea02b858d2e2" />
 
+- Verified timer is active
+- Checked the next scheduled certificate renewal
+- Tested the renewal process by performing a dry run
+
+<img width="649" height="464" alt="image" src="https://github.com/user-attachments/assets/221e20e4-c18c-4f3c-8889-e6866796b25e" />
 
