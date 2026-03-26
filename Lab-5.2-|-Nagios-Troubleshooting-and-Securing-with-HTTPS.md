@@ -154,3 +154,29 @@ Added certbot renewal timer to Nagios service config file
 
 <img width="649" height="464" alt="image" src="https://github.com/user-attachments/assets/221e20e4-c18c-4f3c-8889-e6866796b25e" />
 
+## Deliverables
+
+`curl`ed the login page, 401 Unauthorized error returned
+
+<img width="597" height="103" alt="image" src="https://github.com/user-attachments/assets/0123a737-88b3-4695-b253-c0d37043930b" />
+
+Verified our domain name resolved to our management machine's public IP
+
+<img width="403" height="67" alt="image" src="https://github.com/user-attachments/assets/84705ad3-7975-49d4-a297-b24d9988c6c3" />
+
+Certbot dry run
+
+<img width="489" height="54" alt="image" src="https://github.com/user-attachments/assets/e9e299a2-cf2c-48ff-b61c-56e406fa2533" />
+
+<img width="649" height="368" alt="image" src="https://github.com/user-attachments/assets/944e4538-cb86-455b-b17d-b91afb7f32fd" />
+
+Displayed certificate details
+
+<img width="645" height="116" alt="image" src="https://github.com/user-attachments/assets/6e96c323-827d-4cf7-8425-d0ab490cec57" />
+
+Showed evidence of 301 redirect when trying to access the Nagios interface via HTTP
+
+<img width="643" height="118" alt="image" src="https://github.com/user-attachments/assets/ad725a12-db96-4be4-a070-26b19d69e0e7" />
+
+
+
