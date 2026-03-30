@@ -65,6 +65,11 @@ Tested the MariaDB specific plugin
 <img width="953" height="370" alt="image" src="https://github.com/user-attachments/assets/32319bd3-6148-4544-bf31-d3c0162e141a" />
 
 ## Task 6
+
+Applied SSH service check to the entire SSH servers
+
+<img width="808" height="288" alt="image" src="https://github.com/user-attachments/assets/88ebfde4-b6e3-4f06-b0fc-4d65a79e4e1d" />
+
 ## Task 7
 ## Task 8
 ## Task 9
