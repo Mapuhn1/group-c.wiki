@@ -140,6 +140,17 @@ Displayed details of services on each individual machine
 
 There are 4 SSH service instances, one per machine.
 
+> _What status does the MariaDB check show? If it shows CRITICAL or UNKNOWN,_
+> _paste the output from the “Status Information” column — this tells you exactly why it_
+> _failed. How does this compare to your manual check_mysql test?_
+
+Compared to the `check_mysql` plugin, the 'Status Information` tab on Nagios, explicitly labels status and what could be going wrong.
+
+> _What does the HTTPS check show? Is the Nagios web interface correctly returning_
+> _HTTP 401? What would a status of CRITICAL on this check tell an on-call engineer?_
+
+A CRITICAL status for the HTTPS check would show that the Nagios web interface is not reachable over HTTPS.
+
 Had to change bind address of database to accept any address attached to the database
 
 <img width="658" height="396" alt="image" src="https://github.com/user-attachments/assets/1755b799-ec7d-498c-8f3b-b882f6358814" />
