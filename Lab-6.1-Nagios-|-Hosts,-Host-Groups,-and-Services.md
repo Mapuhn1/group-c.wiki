@@ -71,5 +71,64 @@ Applied SSH service check to the entire SSH servers
 <img width="808" height="288" alt="image" src="https://github.com/user-attachments/assets/88ebfde4-b6e3-4f06-b0fc-4d65a79e4e1d" />
 
 ## Task 7
+
+SSHed on the database server and created a dedicated Nagios user
+
+<img width="710" height="285" alt="image" src="https://github.com/user-attachments/assets/4a15adcb-1fae-4da8-b622-f666482bb79e" />
+
+Tested the `check_mysql` plugin on the management machine manual
+
+<img width="950" height="117" alt="image" src="https://github.com/user-attachments/assets/c3e229d8-3af4-4230-9a76-8eeebb37d271" />
+
+Added `nagios` user to `resource.cfg`
+
+<img width="488" height="84" alt="image" src="https://github.com/user-attachments/assets/1b89775b-cff5-438c-847c-9ee44c6ef35c" />
+
+Changed permissions of the `resource.cfg`
+
+<img width="577" height="68" alt="image" src="https://github.com/user-attachments/assets/f180d0ba-5782-4bd1-8b99-1ce15f317855" />
+
+Declared the MariaDB service in Puppet
+
+<img width="645" height="279" alt="image" src="https://github.com/user-attachments/assets/46c80096-7c5a-4396-be12-e918252b4b43" />
+
 ## Task 8
+
+Added HTTP/HTTPS service check on management server
+
+<img width="644" height="236" alt="image" src="https://github.com/user-attachments/assets/b4f27bc2-3e0c-4fb5-a8f3-2236fa21f0ee" />
+
+Found syntax error in `config.pp`
+
+<img width="649" height="66" alt="image" src="https://github.com/user-attachments/assets/ed15204f-6a79-409a-a609-dee6c57bb6de" />
+
+Added missing comma after `check_command` variable in `nagios_service`
+
+<img width="635" height="136" alt="image" src="https://github.com/user-attachments/assets/b2746961-f284-4d9c-8223-e3313ac96ba7" />
+
+Validated and applied the Puppet config
+
+<img width="642" height="539" alt="image" src="https://github.com/user-attachments/assets/040d4a13-102c-4440-98e9-a77a6607948b" />
+
+Verified all three service definitions were written
+
+<img width="636" height="954" alt="image" src="https://github.com/user-attachments/assets/50f5f8d4-2476-4fc4-bcbd-c0572b3c10f5" />
+
+_How does_
+_Nagios represent a service applied to a host group vs one applied to a specific host?_
+
+Nagios distributes a service applied to a group across its members. Whereas a host-specific service is just applied to that host
+
+<img width="646" height="114" alt="image" src="https://github.com/user-attachments/assets/bf1be56f-72cd-47e0-808f-b2fa390932c6" />
+
 ## Task 9
+
+Verified all 4 hosts were showing as `UP` and running on the Nagios web interface
+
+<img width="695" height="514" alt="image" src="https://github.com/user-attachments/assets/6d9e6267-f76a-4e50-aed3-c3a43cc6aa55" />
+
+Displayed details of services on each individual machine
+
+<img width="698" height="687" alt="image" src="https://github.com/user-attachments/assets/a0136c45-4537-48e9-925f-6099e313520f" />
+
+There are 4 SSH service instances, one per machine.
