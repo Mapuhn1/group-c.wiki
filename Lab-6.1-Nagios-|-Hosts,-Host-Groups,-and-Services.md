@@ -137,3 +137,14 @@ Had to change bind address of database to accept any address attached to the dat
 
 <img width="658" height="396" alt="image" src="https://github.com/user-attachments/assets/1755b799-ec7d-498c-8f3b-b882f6358814" />
 
+Installed MariaDB client on the management system
+
+<img width="628" height="461" alt="image" src="https://github.com/user-attachments/assets/8c06f5be-c918-458d-80c2-4d353a9db0f9" />
+
+Logged into database server via management server using dedicated `nagios` user
+
+<img width="639" height="204" alt="image" src="https://github.com/user-attachments/assets/16fb160b-cd75-44af-846c-2e8c029cb26d" />
+
+Tested `check_mysql` plugin again
+
+<img width="673" height="184" alt="image" src="https://github.com/user-attachments/assets/78771235-a763-4d09-8147-425e7fff5ea3" />
