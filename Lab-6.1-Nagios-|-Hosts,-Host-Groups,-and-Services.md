@@ -14,6 +14,13 @@ Added backup and app machines as Nagios host
 
 <img width="468" height="445" alt="image" src="https://github.com/user-attachments/assets/b97d1978-f50d-41bf-bd0a-d083e4cadd7e" />
 
+> _Look at the four nagios_host blocks above. Every one is identical except for the hostname_
+> _and alias. In software engineering this violates the DRY (Don’t Repeat Yourself)_
+> _principle. What problems could arise if you had 20 hosts and needed to change_
+> _notification_interval from 30 to 15?_
+
+If there were 20 hosts and a single variable such as `notification_interval` were changed, you would have to repeat that change for every other host.
+
 
 ## Task 3
 
