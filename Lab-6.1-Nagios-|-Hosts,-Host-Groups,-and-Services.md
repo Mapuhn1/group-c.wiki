@@ -132,3 +132,8 @@ Displayed details of services on each individual machine
 <img width="698" height="687" alt="image" src="https://github.com/user-attachments/assets/a0136c45-4537-48e9-925f-6099e313520f" />
 
 There are 4 SSH service instances, one per machine.
+
+Had to change bind address of database to accept any address attached to the database
+
+<img width="658" height="396" alt="image" src="https://github.com/user-attachments/assets/1755b799-ec7d-498c-8f3b-b882f6358814" />
+
