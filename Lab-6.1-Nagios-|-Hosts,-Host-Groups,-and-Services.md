@@ -36,10 +36,34 @@ Validated Nagios understands the config
 
 <img width="925" height="499" alt="image" src="https://github.com/user-attachments/assets/92d96826-34fb-4969-a62c-5de14db06b5c" />
 
-
-
 ## Task 4
+
+Added host groups to the `config.pp`
+
+<img width="633" height="410" alt="image" src="https://github.com/user-attachments/assets/6592b439-717f-42d1-887a-18b946c7bfbd" />
+
+Applied and verified the new config
+
+<img width="651" height="567" alt="image" src="https://github.com/user-attachments/assets/d029471d-90e2-4b02-a69c-7f3383dbcadd" />
+
+Verified the host groups file was created, and viewed the host groups
+Couldn't open `ppt_hostgroups.cfg` due to permissions
+
+<img width="647" height="538" alt="image" src="https://github.com/user-attachments/assets/146addc5-8852-4417-924c-280f8c27206a" />
+
 ## Task 5
+
+Tested SSH checks against each host
+
+<img width="877" height="191" alt="image" src="https://github.com/user-attachments/assets/484b7d62-f32e-48fb-aa25-60d0cd583958" />
+
+Ran TCP port check for MariaDB and HTTP service check on management machine
+
+<img width="1022" height="127" alt="image" src="https://github.com/user-attachments/assets/b23bbc3d-25a1-4fee-b1f5-5a7a3648e94c" />
+
+Tested the MariaDB specific plugin
+<img width="953" height="370" alt="image" src="https://github.com/user-attachments/assets/32319bd3-6148-4544-bf31-d3c0162e141a" />
+
 ## Task 6
 ## Task 7
 ## Task 8
