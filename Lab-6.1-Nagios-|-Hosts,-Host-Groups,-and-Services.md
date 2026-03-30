@@ -16,6 +16,28 @@ Added backup and app machines as Nagios host
 
 
 ## Task 3
+
+Wrote a new manifest 
+
+<img width="853" height="449" alt="image" src="https://github.com/user-attachments/assets/2df98c37-6cae-4e2e-99dc-251f31bc24a3" />
+
+Replaced the verbpse clocks 
+
+<img width="827" height="413" alt="image" src="https://github.com/user-attachments/assets/6ce712f9-4bda-48b3-b95f-1976df3e6778" />
+
+Validated the `monitored_host.pp` and `config.pp` successfully with `sudo puppet parser validate $MODPATH/nagios/manifests/monitored_host.pp` and 
+`sudo puppet parser validate $MODPATH/nagios/manifests/config.pp`
+
+Confirmed all four hosts appear in the generated config
+
+<img width="848" height="185" alt="image" src="https://github.com/user-attachments/assets/87bd0613-fcd8-4c5e-b59d-04de9592b85f" />
+
+Validated Nagios understands the config
+
+<img width="925" height="499" alt="image" src="https://github.com/user-attachments/assets/92d96826-34fb-4969-a62c-5de14db06b5c" />
+
+
+
 ## Task 4
 ## Task 5
 ## Task 6
