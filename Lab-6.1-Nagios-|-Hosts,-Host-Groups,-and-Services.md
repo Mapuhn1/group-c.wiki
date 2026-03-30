@@ -148,3 +148,22 @@ Logged into database server via management server using dedicated `nagios` user
 Tested `check_mysql` plugin again
 
 <img width="673" height="184" alt="image" src="https://github.com/user-attachments/assets/78771235-a763-4d09-8147-425e7fff5ea3" />
+
+Went onto management machine and edited MariaDB config file, after realizing I shouldn't have manually done it on the database machine
+
+<img width="606" height="509" alt="image" src="https://github.com/user-attachments/assets/4b23a3f6-748e-46d7-82e5-10025de9fd22" />
+
+Applied changes to database from the management server by running the Puppet agent
+
+<img width="751" height="317" alt="image" src="https://github.com/user-attachments/assets/c16ba648-4338-49fc-b268-79abd73729c2" />
+
+Enabled `ufw` firewall
+Add inbound rule to allow MariaDB traffic from just the management server
+Enabled `ufw`
+
+<img width="645" height="304" alt="image" src="https://github.com/user-attachments/assets/26920d87-50c3-4692-8c68-095ea87f1402" />
+
+Remoted into the database from the management machine
+
+<img width="773" height="191" alt="image" src="https://github.com/user-attachments/assets/0d4b01b7-daab-46cb-aa13-bf102ffe4941" />
+
