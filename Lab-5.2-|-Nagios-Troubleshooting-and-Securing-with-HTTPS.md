@@ -1,9 +1,5 @@
 ## Timestamp: 
-- 26th March 2026
-  - 8:25AM - 9:55AM
-  - 10:00AM - 11.09AM
-  - 6.16PM - 6.39PM
-  - 8:15PM - 8:30PM
+10.06AM - 12.10PM 26th March 2026
 
 > [!NOTE]
 [Ticket 59](https://request.op-bit.nz/Ticket/Display.html?id=59)
