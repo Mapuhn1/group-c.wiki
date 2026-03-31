@@ -184,13 +184,17 @@ Applied changes to database from the management server by running the Puppet age
 
 <img width="751" height="317" alt="image" src="https://github.com/user-attachments/assets/c16ba648-4338-49fc-b268-79abd73729c2" />
 
-Enabled `ufw` firewall
-Add inbound rule to allow MariaDB traffic from just the management server
-Enabled `ufw`
+- Enabled `ufw` firewall
+- Add inbound rule to allow MariaDB traffic from just the management server
+- Enabled `ufw`
 
 <img width="645" height="304" alt="image" src="https://github.com/user-attachments/assets/26920d87-50c3-4692-8c68-095ea87f1402" />
 
 Remoted into the database from the management machine
 
 <img width="773" height="191" alt="image" src="https://github.com/user-attachments/assets/0d4b01b7-daab-46cb-aa13-bf102ffe4941" />
+
+> [!WARNING]
+> Note the missing the allow rule for allowing all inbound **SSH** connections to the database
+> Enabling the `ufw` firewall blocks all inbound connections by default, as a result **SSH**'ing into the database wasn't possible
 
