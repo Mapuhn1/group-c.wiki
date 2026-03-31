@@ -195,6 +195,9 @@ Remoted into the database from the management machine
 <img width="773" height="191" alt="image" src="https://github.com/user-attachments/assets/0d4b01b7-daab-46cb-aa13-bf102ffe4941" />
 
 > [!WARNING]
-> Note the missing the allow rule for allowing all inbound **SSH** connections to the database
-> Enabling the `ufw` firewall blocks all inbound connections by default, as a result **SSH**'ing into the database wasn't possible
-
+> - Note the missing the allow rule for allowing all inbound **SSH** connections to the database.
+> - Enabling the `ufw` firewall blocks all inbound connections by default, as a result **SSH**'ing into the database was **not** possible.
+> - Adding the rule and refreshing `ufw` can be accomplished with this command:
+> ```bash
+> sudo ufw allow 22/tcp ; sudo ufw reload
+> ```
