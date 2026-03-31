@@ -10,4 +10,5 @@
 | 35 | Deploy and Manage MariaDB using Puppet on db-c           | Lab 4.1 | Resolved | Hazel  | [View](https://request.op-bit.nz/Ticket/Display.html?id=35) |
 | 40 | Centralised Logging with Puppet                          | Lab 4.2 | Resolved | Samuel | [View](https://request.op-bit.nz/Ticket/Display.html?id=40) |
 |47 | Puppet-Based Nagios Monitoring Setup                      | Lab 5.1 | Resolved | Hazel | [View](https://request.op-bit.nz/Ticket/Display.html?id=47) |
-| 53 | Nagios Troubleshooting and Securing with HTTPS           | Lab 5.2 | Resolved | Samuel | [View](https://request.op-bit.nz/Ticket/Display.html?id=53)
+| 53 | Nagios Troubleshooting and Securing with HTTPS           | Lab 5.2 | Resolved | Samuel | [View](https://request.op-bit.nz/Ticket/Display.html?id=53) |
+| 59 | Nagios Hosts, Host Groups, and Services                  | Lab 6.1 | Resolved | Hazel  | [View](https://request.op-bit.nz/Ticket/Display.html?id=59) |
