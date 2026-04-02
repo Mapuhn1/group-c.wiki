@@ -20,11 +20,16 @@
 ### **1.2** | Time Management
 
 - **1.2.1** | Policy Statement
-  - Tasks shall consist of each lab as an individual task and administrative tasks such as setting up a password manager. Each task should be properly assigned, and the task status shall be updated as work progresses. This workflow ensures efficient task delegation and clear visibility of who is responsible for each task.
+  - Each task should be properly assigned, and task status shall be updated as work progresses. This workflow ensures efficient task delegation and clear visibility of who is responsible for each task.
 
 - **1.2.2** | Procedures
   - Time management shall be performed on our Monday.com [work management platform](https://hazelnicole1905s-team.monday.com) setup by [Hazel](https://github.com/Mapuhn1)
   - Tasks shall be delegated and created on the `OE2-GROUP-C` management board on our work management platform
+  - Tasks include tickets, and admin tasks such as documentation for tools we use, and policies and procedures.
+  - Tasks of tickets shall be created as subtasks of the ticket
+    
+<img width="542" height="334" alt="image" src="https://github.com/user-attachments/assets/746aa550-2683-40a2-8d46-d0c90222141d" />
+
   - New tasks should be created under the `To Do` group of the team board
   - When creating a task specify the **task name**, **owner/assignee**, **status**, **due date** and **priority**  
   - Set task status to be `In Progress` if working on it, otherwise set to `Done` when completed.
