@@ -23,6 +23,55 @@ Created the `install.pp` manifest for the install sub-class of the NRPE class
 <img width="621" height="285" alt="image" src="https://github.com/user-attachments/assets/93fbd191-abe8-45c5-92ce-2d43ba3b5feb" />
 
 ## Task 4
+
+Step1: Downloaded the original NRPE configuration file from the osc server
+
+<img width="852" height="224" alt="image" src="https://github.com/user-attachments/assets/7e4abfb0-85f9-47c0-a543-6b0f3460ca81" />
+
+
+Verified the file downloaded correctly
+
+<img width="776" height="43" alt="image" src="https://github.com/user-attachments/assets/412248ef-c5e5-44eb-99ec-d31bca087123" />
+
+Checked the first 20 lines in the file 
+
+<img width="857" height="363" alt="image" src="https://github.com/user-attachments/assets/12a32a99-93f8-4394-8c95-52bce440fbd4" />
+
+Step2: Inspected the base file before modifying it 
+
+- Counted the total lines 
+<img width="376" height="44" alt="image" src="https://github.com/user-attachments/assets/d92d3b21-76a8-4523-b963-c34070176fa4" />
+
+- Viewed the key sections that will need to change 
+<img width="933" height="502" alt="image" src="https://github.com/user-attachments/assets/e03a6b25-ba52-4c7b-a025-8619f3bad36c" />
+
+Step3: Copying the file into the module and convert it to a template
+
+- created a copy of the file 
+<img width="812" height="40" alt="image" src="https://github.com/user-attachments/assets/b48534c6-eb65-48ee-90f2-927088196e31" />
+
+- Added a Puppet-managed header at the very top of the file
+<img width="845" height="116" alt="image" src="https://github.com/user-attachments/assets/8eb21187-a20f-41c8-a6a6-d4cc5a15f0a4" />
+
+- Updated `allowed_hosts` to accept requests from mgmt-c only:
+<img width="469" height="27" alt="image" src="https://github.com/user-attachments/assets/880abd22-9e7a-452d-92fe-8bb77c82379c" />
+
+- Confirmed SSL is enabled 
+<img width="224" height="48" alt="image" src="https://github.com/user-attachments/assets/5a860e1c-0e3b-413e-8035-a48fe618d040" />
+
+Step4: Validated our template 
+- Confirmed the Puppet header is present
+
+<img width="883" height="120" alt="image" src="https://github.com/user-attachments/assets/209baa43-4d42-4188-b5b3-ad991a915250" />
+
+- Confirmed all four required sections are present
+
+<img width="927" height="268" alt="image" src="https://github.com/user-attachments/assets/9423037d-3384-4f36-bfa0-0541afc49324" />
+
+- Counted total command[] entries 
+
+<img width="829" height="37" alt="image" src="https://github.com/user-attachments/assets/ba520cca-7aaa-407f-b3e0-52ec984c49bf" />
+
 ## Task 5
 
 Created the manifest for the config sub-class
