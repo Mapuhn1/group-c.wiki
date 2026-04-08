@@ -123,5 +123,10 @@ Verified the plugin is available
 
 
 ## Task 10
+
+Manually tested each NRPE command from the management machine and got failed results
+
+<img width="740" height="325" alt="image" src="https://github.com/user-attachments/assets/04eca08f-f4bd-4193-98b7-d5472631742d" />
+
 ## Task 11
 ## Task 12
