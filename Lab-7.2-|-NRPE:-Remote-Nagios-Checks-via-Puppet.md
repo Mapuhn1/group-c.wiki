@@ -101,6 +101,16 @@ Imported NRPE module into main `site.pp`
 
 <img width="470" height="448" alt="image" src="https://github.com/user-attachments/assets/d687e6f0-4d8b-4c43-a58d-1cf06996d170" />
 
+Tested if NRPE was listening on the database machine
+
+<img width="374" height="24" alt="image" src="https://github.com/user-attachments/assets/2a14afb9-e3f2-4d93-9b6a-8b682cfce952" />
+
+Tested the Puppet agent on the database machine
+
+<img width="682" height="516" alt="image" src="https://github.com/user-attachments/assets/92be0c5e-b5fe-4e1e-86af-172c08e84cbf" />
+
+
+
 ## Task 9
 ## Task 10
 ## Task 11
