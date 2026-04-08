@@ -10,6 +10,12 @@ Ran the `df -h` command on the backup and app machines to confirm the root direc
 
 
 ## Task 2
+
+Created the `nrpe` module structure 
+
+<img width="812" height="148" alt="image" src="https://github.com/user-attachments/assets/1f5f4856-f928-4394-8893-c44c84255992" />
+
+
 ## Task 3
 ## Task 4
 ## Task 5
