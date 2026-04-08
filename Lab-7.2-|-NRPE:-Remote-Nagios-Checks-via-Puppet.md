@@ -17,6 +17,11 @@ Created the `nrpe` module structure
 
 
 ## Task 3
+
+Created the `install.pp` manifest for the install sub-class of the NRPE class
+
+<img width="621" height="285" alt="image" src="https://github.com/user-attachments/assets/93fbd191-abe8-45c5-92ce-2d43ba3b5feb" />
+
 ## Task 4
 ## Task 5
 ## Task 6
