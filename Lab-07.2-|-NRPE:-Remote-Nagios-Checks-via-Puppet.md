@@ -1,4 +1,14 @@
 ## Task 1
+
+Ran the `df -h` command on the database to find where the root directory is mounted
+
+<img width="475" height="57" alt="image" src="https://github.com/user-attachments/assets/e0f7c370-dafa-4d72-9795-651927890803" />
+
+Ran the `df -h` command on the backup and app machines to confirm the root directory is mounted at `/dev/root`
+
+<img width="922" height="70" alt="image" src="https://github.com/user-attachments/assets/514b402d-e59c-4747-8179-94df0b4b0c84" />
+
+
 ## Task 2
 ## Task 3
 ## Task 4
