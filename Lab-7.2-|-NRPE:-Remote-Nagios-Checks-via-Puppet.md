@@ -24,8 +24,28 @@ Created the `install.pp` manifest for the install sub-class of the NRPE class
 
 ## Task 4
 ## Task 5
+
+Created the manifest for the config sub-class
+
+<img width="615" height="280" alt="image" src="https://github.com/user-attachments/assets/6e50185f-9d64-4c8f-b93f-191b8fbae540" />
+
+
 ## Task 6
+
+Created the manifest for the service sub-class
+
+<img width="622" height="201" alt="image" src="https://github.com/user-attachments/assets/21178151-3d9e-4cad-ae5f-4139e017388b" />
+
 ## Task 7
+
+Created the main manifest for the NRPE class
+
+<img width="591" height="236" alt="image" src="https://github.com/user-attachments/assets/3c305504-f0c3-41ef-8660-ff8110a725ba" />
+
+Verified all NRPE manifests exist
+
+<img width="430" height="107" alt="image" src="https://github.com/user-attachments/assets/1d08bdf5-c804-4808-a2ee-d8fe9f812eee" />
+
 ## Task 8
 ## Task 9
 ## Task 10
