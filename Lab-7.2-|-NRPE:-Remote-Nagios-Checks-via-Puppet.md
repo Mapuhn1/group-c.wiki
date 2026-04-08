@@ -112,6 +112,16 @@ Tested the Puppet agent on the database machine
 
 
 ## Task 9
+
+Installed the check_nrpe plugin on the management server
+
+<img width="862" height="146" alt="image" src="https://github.com/user-attachments/assets/414a4696-1209-45cc-b84a-d4f85342c843" />
+
+Verified the plugin is available
+
+<img width="865" height="49" alt="image" src="https://github.com/user-attachments/assets/655edf2e-e0ab-402d-833d-aaa98e67b71b" />
+
+
 ## Task 10
 ## Task 11
 ## Task 12
