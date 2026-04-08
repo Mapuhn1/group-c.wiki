@@ -47,6 +47,11 @@ Verified all NRPE manifests exist
 <img width="430" height="107" alt="image" src="https://github.com/user-attachments/assets/1d08bdf5-c804-4808-a2ee-d8fe9f812eee" />
 
 ## Task 8
+
+Imported NRPE module into main `site.pp`
+
+<img width="470" height="448" alt="image" src="https://github.com/user-attachments/assets/d687e6f0-4d8b-4c43-a58d-1cf06996d170" />
+
 ## Task 9
 ## Task 10
 ## Task 11
