@@ -132,5 +132,10 @@ Added firewall rule to allow NRPE connections to the database
 
 <img width="609" height="204" alt="image" src="https://github.com/user-attachments/assets/24678e86-94d1-4736-a6b1-1f75dca83861" />
 
+Tested NRPE commands again and got successful results 
+
+<img width="646" height="225" alt="image" src="https://github.com/user-attachments/assets/935aec47-86c9-4bbf-8270-81c7ca8c8b73" />
+
+
 ## Task 11
 ## Task 12
