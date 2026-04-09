@@ -168,7 +168,10 @@ thresholds vary slightly on different disks.
 
 ## Task 11
 
-Added the NRPE host group and service checks to config.pp
+Added the NRPE host group and service checks to `config.pp` inside the nagios::config class after the existing host group definitions
+
+<img width="926" height="347" alt="image" src="https://github.com/user-attachments/assets/ba51027d-cbe6-4527-8228-dd37e49a910e" />
+
 
 ## Task 12
 
