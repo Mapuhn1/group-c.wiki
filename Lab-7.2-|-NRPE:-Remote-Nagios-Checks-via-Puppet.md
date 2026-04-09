@@ -138,4 +138,28 @@ Tested NRPE commands again and got successful results
 
 
 ## Task 11
+
+Added the 
+
 ## Task 12
+
+Validated the manifests
+
+<img width="945" height="75" alt="image" src="https://github.com/user-attachments/assets/0ef3f42f-7950-47dc-a0b0-99e2b72efbd7" />
+
+Successfully applied the nagios module on management server 
+
+<img width="946" height="198" alt="image" src="https://github.com/user-attachments/assets/291e529a-b321-4f61-b04c-40efecfb2b83" />
+
+Validated the generated Nagios configuration
+
+<img width="217" height="109" alt="image" src="https://github.com/user-attachments/assets/b0d03504-a57f-4e04-9fde-8a298e973a63" />
+
+Reloaded Nagios to pick up new service definitions
+
+<img width="819" height="46" alt="image" src="https://github.com/user-attachments/assets/d2d14fb9-c523-40be-94ac-2588f6dfc927" />
+
+
+
+
+
