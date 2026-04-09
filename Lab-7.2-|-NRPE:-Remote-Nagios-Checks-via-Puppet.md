@@ -1,3 +1,11 @@
+Timestamp:
+
+April 9th 2026:
+- 10.26AM - 11.51AM
+- 12:00PM - 12.25PM
+- 4.36PM - 4.48PM 
+- 6:00PM - 6:40PM
+
 ## Task 1
 
 Ran the `df -h` command on the database to find where the root directory is mounted
