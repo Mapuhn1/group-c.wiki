@@ -155,7 +155,16 @@ I would ping the hostname and check/verify if the firewall allows NRFE
 _3. If a check fails with “NRPE: Command ’check_disk’ not defined”, what does this_
 _mean and how do you fix it?_
 
+It means the `check_disk` utility is not defined in the `NRPE` config.
+To fix it, the command must be added the `NRPE` config.
+NRPE should also be restarted.
 
+_4. The check returns values specific to the current state of db-x (e.g. 80% disk used)._
+_What would you need to change about the warning/critical thresholds if db-c’s disk were_
+_much larger or smaller than app-c’s?_
+
+The thresholds would need to be changed to match the actual disk sizes. This is because percentage-based
+thresholds vary slightly on different disks.
 
 ## Task 11
 ## Task 12
