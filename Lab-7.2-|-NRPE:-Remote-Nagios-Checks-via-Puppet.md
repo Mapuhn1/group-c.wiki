@@ -193,6 +193,14 @@ Reflection Questions
 1. There were 26 services 
 <img width="352" height="57" alt="image" src="https://github.com/user-attachments/assets/fcb21751-1e43-41d4-a297-5fbd1a27b296" />
 
+2. A total of 12 service instances are created by NRPE check
+
+<img width="1482" height="607" alt="image" src="https://github.com/user-attachments/assets/1c61a951-3574-4cac-a6e1-0028ec9665a7" />
+
+3. There seemed to be no service transitions as neither of the statuses were pending or unknown
+
+<img width="1053" height="159" alt="image" src="https://github.com/user-attachments/assets/83cb3f31-784e-45fd-bbb2-e832332b9088" />
+
 
 
 
