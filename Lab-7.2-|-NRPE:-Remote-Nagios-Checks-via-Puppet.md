@@ -6,6 +6,9 @@ April 9th 2026:
 - 4.36PM - 4.48PM 
 - 6:00PM - 6:40PM
 
+> [!NOTE]
+[Ticket 65](https://request.op-bit.nz/Ticket/Display.html?id=65)
+
 ## Task 1
 
 Ran the `df -h` command on the database to find where the root directory is mounted
