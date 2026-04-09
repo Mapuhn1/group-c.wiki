@@ -128,5 +128,9 @@ Manually tested each NRPE command from the management machine and got failed res
 
 <img width="740" height="325" alt="image" src="https://github.com/user-attachments/assets/04eca08f-f4bd-4193-98b7-d5472631742d" />
 
+Added firewall rule to allow NRPE connections to the database
+
+<img width="609" height="204" alt="image" src="https://github.com/user-attachments/assets/24678e86-94d1-4736-a6b1-1f75dca83861" />
+
 ## Task 11
 ## Task 12
