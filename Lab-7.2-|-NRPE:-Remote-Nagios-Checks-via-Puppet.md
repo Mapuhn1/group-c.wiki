@@ -139,7 +139,7 @@ Tested NRPE commands again and got successful results
 
 ## Task 11
 
-Added the 
+Added the NRPE host group and service checks to config.pp
 
 ## Task 12
 
