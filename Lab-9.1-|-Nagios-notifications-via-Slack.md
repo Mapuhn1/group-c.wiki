@@ -14,7 +14,13 @@ Downloaded the lab required Perl dependencies on the management server.
 
 <img width="674" height="517" alt="image" src="https://github.com/user-attachments/assets/11bfe4c2-18a4-4e45-ab7f-90fb9ab87947" />
 
+Verified the packages were installed.
+
+<img width="672" height="132" alt="image" src="https://github.com/user-attachments/assets/6ab04fb0-ad21-4a40-a4a1-1c8c34150ad8" />
+
+
 ## Task 4
+
 ## Task 5
 ## Task 6
 ## Task 7
