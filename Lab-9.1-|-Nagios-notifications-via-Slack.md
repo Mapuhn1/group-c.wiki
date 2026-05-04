@@ -46,6 +46,11 @@ Created the install manifest for the `nagios_slack` module
 <img width="621" height="422" alt="image" src="https://github.com/user-attachments/assets/cc90698a-8c73-43db-97bb-bf03500b226d" />
 
 ## Task 7
+
+Created the config manifest.
+
+<img width="620" height="325" alt="image" src="https://github.com/user-attachments/assets/3578ed47-b77e-4b42-b0d4-98a99eb0c234" />
+
 ## Task 8
 ## Task 9
 ## Task 10
