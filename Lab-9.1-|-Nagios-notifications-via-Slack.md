@@ -28,6 +28,11 @@ Verified alert showed up
 
 ## Task 4
 
+Created and verified the directory structure of the `nagios_slack` module.
+
+<img width="665" height="97" alt="image" src="https://github.com/user-attachments/assets/52452cc0-9d5b-4c3d-b717-d36686aad076" />
+
+
 ## Task 5
 ## Task 6
 ## Task 7
