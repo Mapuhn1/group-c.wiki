@@ -39,8 +39,9 @@ Created and verified the directory structure of the `nagios_slack` module.
 
 <img width="686" height="120" alt="image" src="https://github.com/user-attachments/assets/74c049ed-9a86-41bd-83aa-fb6e8c33e5f3" />
 
-
 ## Task 6
+
+
 ## Task 7
 ## Task 8
 ## Task 9
