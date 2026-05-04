@@ -41,6 +41,9 @@ Created and verified the directory structure of the `nagios_slack` module.
 
 ## Task 6
 
+Created the install manifest for the `nagios_slack` module
+
+<img width="621" height="422" alt="image" src="https://github.com/user-attachments/assets/cc90698a-8c73-43db-97bb-bf03500b226d" />
 
 ## Task 7
 ## Task 8
