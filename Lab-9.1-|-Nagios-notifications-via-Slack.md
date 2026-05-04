@@ -18,6 +18,13 @@ Verified the packages were installed.
 
 <img width="672" height="132" alt="image" src="https://github.com/user-attachments/assets/6ab04fb0-ad21-4a40-a4a1-1c8c34150ad8" />
 
+Performed a manual test by generating a test alert
+
+<img width="606" height="125" alt="image" src="https://github.com/user-attachments/assets/4cbc2ddd-1246-4790-8ee2-bd3ead59ef95" />
+
+Verified alert showed up
+
+<img width="452" height="110" alt="image" src="https://github.com/user-attachments/assets/3e147be7-209c-4f96-8744-e363f0c5522f" />
 
 ## Task 4
 
