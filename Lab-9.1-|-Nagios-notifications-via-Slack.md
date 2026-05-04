@@ -32,8 +32,14 @@ Created and verified the directory structure of the `nagios_slack` module.
 
 <img width="665" height="97" alt="image" src="https://github.com/user-attachments/assets/52452cc0-9d5b-4c3d-b717-d36686aad076" />
 
-
 ## Task 5
+
+- Copied the `~/nagios.pl` into the module files directory
+- Set and verified the Puppet user and group as the owner of the files directory
+
+<img width="686" height="120" alt="image" src="https://github.com/user-attachments/assets/74c049ed-9a86-41bd-83aa-fb6e8c33e5f3" />
+
+
 ## Task 6
 ## Task 7
 ## Task 8
