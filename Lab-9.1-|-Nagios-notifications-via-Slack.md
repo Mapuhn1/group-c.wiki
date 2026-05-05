@@ -2,6 +2,7 @@ Timestamp:
 
 5th May 2026
 - 8.40AM - 10.00AM
+- 11.00AM - 11.30AM
 
 ## Task 1
 
