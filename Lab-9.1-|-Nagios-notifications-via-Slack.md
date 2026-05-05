@@ -128,3 +128,7 @@ Verified the plugin works from the nagios user’s context
 
 
 ## Task 14
+
+Checked current disk usage on `management` server
+
+<img width="560" height="86" alt="image" src="https://github.com/user-attachments/assets/1ac20747-d924-4dcf-aa6a-1a14d1ca9671" />
