@@ -139,3 +139,6 @@ Ran `sudo grep check_disk /etc/nagios/nrpe.cfg` to show current nrpe disk check 
 Temporarily changed the NRPE disk‑check thresholds so they are much tighter than normal
 <img width="666" height="241" alt="image" src="https://github.com/user-attachments/assets/db27cc64-39a9-463b-8428-25f4841dee7f" />
 
+Method 2: Stopped SSH on `db-c`
+<img width="676" height="112" alt="image" src="https://github.com/user-attachments/assets/eeeaee68-8f9c-485c-8017-33e5487d3e30" />
+
