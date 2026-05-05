@@ -142,3 +142,6 @@ Temporarily changed the NRPE disk‑check thresholds so they are much tighter th
 Method 2: Stopped SSH on `db-c`
 <img width="676" height="112" alt="image" src="https://github.com/user-attachments/assets/eeeaee68-8f9c-485c-8017-33e5487d3e30" />
 
+Changed permissions of the `nagios.pl` to have `nagios` as the owner
+<img width="752" height="85" alt="image" src="https://github.com/user-attachments/assets/19fc4640-62d9-4da9-9686-5e3566c3fee6" />
+
