@@ -145,3 +145,7 @@ Method 2: Stopped SSH on `db-c`
 Changed permissions of the `nagios.pl` to have `nagios` as the owner
 <img width="752" height="85" alt="image" src="https://github.com/user-attachments/assets/19fc4640-62d9-4da9-9686-5e3566c3fee6" />
 
+Turned off MariaDB manually on database machine and got Slack messages:
+
+<img width="552" height="110" alt="image" src="https://github.com/user-attachments/assets/c9248436-7eb9-44e1-9d3d-d2baf5f74931" />
+
