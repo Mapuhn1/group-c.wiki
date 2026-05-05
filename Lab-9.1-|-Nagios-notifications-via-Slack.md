@@ -133,7 +133,7 @@ Checked current disk usage on `management` server
 
 <img width="560" height="86" alt="image" src="https://github.com/user-attachments/assets/1ac20747-d924-4dcf-aa6a-1a14d1ca9671" />
 
-
+Ran `sudo grep check_disk /etc/nagios/nrpe.cfg` to show current nrpe disk check command
 <img width="666" height="181" alt="image" src="https://github.com/user-attachments/assets/f6b73706-331f-4270-80f7-8c260cb2bf7a" />
 
 Temporarily changed the NRPE disk‑check thresholds so they are much tighter than normal
