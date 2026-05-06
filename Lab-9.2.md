@@ -84,11 +84,17 @@ require => Package['nagios-nrpe-server'],
 
 ## Nagios Plugins
 
-The Plugins directory does not include checks such as `check_mem`
+The plugins directory does not include checks such as `check_mem`
 
 <img width="920" height="191" alt="image" src="https://github.com/user-attachments/assets/a970eddd-ab87-47f1-acc9-acda3b42ddbd" />
 
+## Installing `check_mem` plugin manually
 
+```bash
+cd /usr/lib/nagios/plugins/
+sudo wget -O check_mem.pl https://raw.githubusercontent.com/justintime/nagios-plugins/master/check_mem/check_mem.pl
+
+```
 
 
 
