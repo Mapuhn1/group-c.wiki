@@ -165,4 +165,7 @@ Applied configuration changes
 
 <img width="642" height="562" alt="image" src="https://github.com/user-attachments/assets/d8070b5f-7bc4-4b2e-a73e-8a7aa59b4b84" />
 
+> [!IMPORTANT]  
+> When running `sudo systemctl stop ssh` on the database machine the service was down but the socket was still up.
+> As a result the SSH service was enabled within the 5 minute timeframe of Nagios checking for changes.
 
