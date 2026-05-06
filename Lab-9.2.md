@@ -2,7 +2,7 @@
 
 The commands defined for the service checks live in the Embedded Ruby template for the NRPE config at `nrpe/templates/nrpe.cfg.erb` 
 
-```erb
+```ruby
 # Disk space check on the root filesystem
 # -w 20% : warn when less than 20% free
 # -c 10% : critical when less than 10% free
