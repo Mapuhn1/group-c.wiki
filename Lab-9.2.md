@@ -1,0 +1,33 @@
+## Configuration for running service checks
+
+The commands defined for the service checks live in the Embedded Ruby template for the NRPE config at `nrpe/templates/nrpe.cfg.erb` 
+
+```
+# Disk space check on the root filesystem
+# -w 20% : warn when less than 20% free
+# -c 10% : critical when less than 10% free
+# -p /   : check the root filesystem (not a specific device -- works on any VM)
+command[check_disk]=/usr/lib/nagios/plugins/check_disk -w 20% -c 10% -p /
+command[check_sda1]=/usr/lib/nagios/plugins/check_disk -w 20% -c 10% -p /dev/sda1
+
+# CPU load check
+# -w 5,4,3  : warn when 1-min>5, 5-min>4, 15-min>3
+# -c 10,8,6 : critical at higher sustained load
+command[check_load]=/usr/lib/nagios/plugins/check_load -w 5,4,3 -c 10,8,6
+
+# Logged-in users check
+# -w 5 : warn if more than 5 users logged in simultaneously
+# -c 10: critical above 10
+command[check_users]=/usr/lib/nagios/plugins/check_users -w 1 -c 10
+
+# Running processes check
+# -w 250 : warn above 250 processes
+# -c 400 : critical above 400 processes
+command[check_procs]=/usr/lib/nagios/plugins/check_procs -w 250 -c 400
+command[check_zombie_procs]=/usr/lib/nagios/plugins/check_procs -w 5 -c 10 -s Z
+
+#Others
+command[check_mem]=/usr/lib/nagios/plugins/check_mem.pl -f -w 5 -c 1
+command[check_filechange]=/usr/lib/nagios/plugins/check_filechange.py -p /var/log/inotify.log -f /etc/
+
+```
