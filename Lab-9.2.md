@@ -31,3 +31,9 @@ command[check_mem]=/usr/lib/nagios/plugins/check_mem.pl -f -w 5 -c 1
 command[check_filechange]=/usr/lib/nagios/plugins/check_filechange.py -p /var/log/inotify.log -f /etc/
 
 ```
+
+Services checked on the NRPE monitored hosts as of 7/5/2026:
+- CPU Load
+- Disk Space
+- Logged-in Users
+- Process Count
