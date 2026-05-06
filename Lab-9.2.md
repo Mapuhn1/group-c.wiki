@@ -96,6 +96,11 @@ sudo wget -O check_mem.pl https://raw.githubusercontent.com/justintime/nagios-pl
 
 ```
 
+Verified the `check_mem` Perl script was downloaded
+
+<img width="525" height="38" alt="image" src="https://github.com/user-attachments/assets/f18429b3-82c9-429b-a20d-1ad5bdc81129" />
+
+
 
 
 
