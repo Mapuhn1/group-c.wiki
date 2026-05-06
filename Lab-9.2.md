@@ -38,6 +38,8 @@ Services checked on the NRPE monitored hosts as of 7/5/2026:
 - Logged-in Users
 - Process Count
 
+## NRPE Config Template
+
 Config file based on template in the NRPE config sub-class file: `/nrpe/manifests/config.pp`
 
 ```pp
@@ -79,4 +81,15 @@ require => Package['nagios-nrpe-server'],
 }
 }
 ```
+
+## Nagios Plugins
+
+The Plugins directory does not include checks such as `check_mem`
+
+<img width="920" height="191" alt="image" src="https://github.com/user-attachments/assets/a970eddd-ab87-47f1-acc9-acda3b42ddbd" />
+
+
+
+
+
 
