@@ -152,3 +152,14 @@ Turned off MariaDB manually on database machine and got Slack messages:
 
 <img width="552" height="110" alt="image" src="https://github.com/user-attachments/assets/c9248436-7eb9-44e1-9d3d-d2baf5f74931" />
 
+Added the `slackgroup` contact group to the `nrpe-users`, `nrpe-disk` and `nrpe-load` service checks
+
+<img width="573" height="538" alt="image" src="https://github.com/user-attachments/assets/e5dead2d-0c0f-4bdf-a84d-6fad6fb68618" />
+
+<img width="596" height="264" alt="image" src="https://github.com/user-attachments/assets/5dc24f33-4461-4395-9ec1-c4e0d5357b78" />
+
+Applied configuration changes 
+
+<img width="642" height="562" alt="image" src="https://github.com/user-attachments/assets/d8070b5f-7bc4-4b2e-a73e-8a7aa59b4b84" />
+
+
