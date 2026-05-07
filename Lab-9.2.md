@@ -167,11 +167,23 @@ file { '/usr/lib/nagios/plugins/check_mem.pl':
 }
 ```
 
-Tested puppet agent on the app machine, which passed
+Tested Puppet agent on the app machine, which passed
 
 <img width="776" height="381" alt="image" src="https://github.com/user-attachments/assets/eb1dfa1b-33e8-4ade-b655-dbabf0a1c326" />
 
+Ran the Puppet agent on the app machine
 
+Verified memory was being checked on the app machine from the Nagios web interface
+
+<img width="1507" height="148" alt="image" src="https://github.com/user-attachments/assets/42fd4b68-8efb-4c58-849c-c02ace4cb827" />
+
+Tested Puppet agent on the backup machine and got a passing result:
+
+<img width="647" height="388" alt="image" src="https://github.com/user-attachments/assets/21916516-bdcc-4a7e-8a9e-da1321ef7988" />
+
+Applied changes to the NRPE Puppet config to the backup machine:
+
+<img width="632" height="231" alt="image" src="https://github.com/user-attachments/assets/4bc4524c-eaf3-4a0a-8d6c-f101b28c2516" />
 
 
 
