@@ -100,6 +100,27 @@ Verified the `check_mem` Perl script was downloaded
 
 <img width="525" height="38" alt="image" src="https://github.com/user-attachments/assets/f18429b3-82c9-429b-a20d-1ad5bdc81129" />
 
+Installed the `check_mem` Perl script to the NRPE Puppet files directory instead
+
+```bash
+cd $MODPATH/nrpe/files
+sudo wget -O check_mem.pl https://raw.githubusercontent.com/justintime/nagios-plugins/master/check_mem/check_mem.pl
+```
+
+Added the file to the NRPE `install.pp`
+
+```
+# Check_mem plugin
+file { '/usr/lib/nagios/plugins/check_mem.pl':
+  ensure  => file,
+  source  => 'puppet:///modules/nrpe/files/check_mem.pl',
+  owner   => 'nagios',
+  group   => 'nagios',
+  mode    => '0755',
+  require => Package['monitoring-plugins'],
+}
+```
+
 
 
 
