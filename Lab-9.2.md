@@ -319,3 +319,11 @@ Applied the new config
 
 <img width="637" height="337" alt="image" src="https://github.com/user-attachments/assets/b7193b5a-b251-40a2-b344-ced80a67043b" />
 
+Received new message on Slack confirming the memory on the management machine is `OK`
+
+<img width="534" height="142" alt="image" src="https://github.com/user-attachments/assets/cb79c80a-7428-4c74-8030-0146088fad68" />
+
+Verified memory usage showed as `OK` on the Nagios web interface
+
+<img width="1259" height="66" alt="image" src="https://github.com/user-attachments/assets/6f2d79a1-ac49-4a5f-861e-445c63bf8684" />
+
