@@ -236,3 +236,60 @@ Removed the dependency of the memory service check file on the Nagios monitoring
 
 <img width="522" height="340" alt="image" src="https://github.com/user-attachments/assets/8d3449ac-a6e1-479d-8626-838121d367d9" />
 
+Applied the Puppet config and got a new dependency error
+
+<img width="835" height="292" alt="image" src="https://github.com/user-attachments/assets/33777dee-62d8-4a1b-8318-95f1fbb576f8" />
+
+Moved the `check_mem` file block inside of the Nagios `config.pp` manifest
+
+<img width="522" height="261" alt="image" src="https://github.com/user-attachments/assets/dd122376-2ce9-4e4e-a18d-32e73bbc3f4b" />
+
+Error returned as the wrong directory for the `check_mem` file was specified
+
+<img width="814" height="119" alt="image" src="https://github.com/user-attachments/assets/fb8704e3-1249-415a-a7c3-7309f542325b" />
+
+Modified source path of the `check_mem` file to `puppet:///modules/nagios/check_mem.pl`
+
+<img width="466" height="232" alt="image" src="https://github.com/user-attachments/assets/46042a6d-e89d-4b38-a2f0-77151a6ebb81" />
+
+Applied the Puppet config on the management machine again.
+
+<img width="828" height="342" alt="image" src="https://github.com/user-attachments/assets/fbbc9273-6fd2-478a-9045-df887e3a97c5" />
+
+The Nagios monitored services could not be read:
+
+<img width="1916" height="584" alt="image" src="https://github.com/user-attachments/assets/15e4a782-592b-4cc8-bfb9-43dd64f7c9f1" />
+
+Found the cause of the problem was the `ppt_commands.cfg` file wasn't being opened due to permissions issues
+
+<img width="824" height="416" alt="image" src="https://github.com/user-attachments/assets/c4bcc9cb-f24c-4dbb-ab0b-7e5dc10a7b2c" />
+
+Set the permissions of the Nagios `conf.d` directory files to have `root` as owner and the `Nagios` group as the group owner
+
+<img width="723" height="311" alt="image" src="https://github.com/user-attachments/assets/32d745d3-c2ad-4641-b294-941562a0da7f" />
+
+Added file entry for `ppt_commands.cfg` in the Nagios `config.pp` manifest
+
+<img width="647" height="220" alt="image" src="https://github.com/user-attachments/assets/69d249b1-3941-4f0f-bf58-a42c7e6212d3" />
+
+Applied new Puppet config
+
+<img width="806" height="163" alt="image" src="https://github.com/user-attachments/assets/f554656c-dfa1-4bbb-9cac-f23883544600" />
+
+Viewed the final culprit of the Nagios crash, the `check_mgmt!mem` command for running the memory check containing an `!`
+
+<img width="759" height="219" alt="image" src="https://github.com/user-attachments/assets/bffa3532-2a6f-497d-8e96-7ae7450bed2a" />
+
+Changed `check_mgmt!mem` command to `check_mgmt_mem`
+
+<img width="672" height="329" alt="image" src="https://github.com/user-attachments/assets/7f9ebed0-6f1e-46ca-9463-6898c4047125" />
+
+Manually removed old `check_mgmt!mem` entry from the `ppt_commands.cfg` file
+
+<img width="754" height="147" alt="image" src="https://github.com/user-attachments/assets/efa27272-211e-4304-8f75-bae17d8ff1af" />
+
+Nagios log showing the description for the memory check for the management servers contained illegal characters
+
+<img width="828" height="202" alt="image" src="https://github.com/user-attachments/assets/c616616e-5569-4328-9b1e-efc3137ff9a6" />
+
+
