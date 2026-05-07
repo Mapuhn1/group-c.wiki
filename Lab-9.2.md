@@ -194,5 +194,10 @@ Verified the memory usage was now being checked successfully on the Nagios web i
 
 <img width="1241" height="96" alt="image" src="https://github.com/user-attachments/assets/51b140c5-308f-4185-8e66-8c2bd6dc36e8" />
 
+## Setting up Zombie Processes check
+
+Added the zombie processes Nagios service to the Nagios config manifest `nagios/manifests/config.pp`
+
+<img width="589" height="237" alt="image" src="https://github.com/user-attachments/assets/27b67d73-541d-4980-b78c-953ea906e587" />
 
 
