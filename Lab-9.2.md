@@ -3,7 +3,7 @@ Timestamp:
   - 10:15 AM - 12:35 PM
   - 5:15 PM - 5:20PM
   - 5:40 PM - 5:48PM
-  - 6:49 PM - 
+  - 6:49 PM - 8:18PM
 
 ## Configuration for running service checks
 
