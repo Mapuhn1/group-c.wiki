@@ -5,6 +5,9 @@ Timestamp:
   - 5:40PM - 5:48PM
   - 6:49PM - 8:18PM
 
+- May 8th, 2026
+  - 9:18AM - 
+
 ## Configuration for running service checks
 
 The commands defined for the service checks live in the Embedded Ruby template for the NRPE config at `nrpe/templates/nrpe.cfg.erb` 
@@ -303,4 +306,16 @@ Applied the updated config
 Nagios services monitoring interface returned
 
 <img width="1411" height="637" alt="image" src="https://github.com/user-attachments/assets/f808c862-af02-405b-8bb3-fa3cab426cd4" />
+
+Received multiple messages about the memory usage on the management machine being flagged as critical
+
+<img width="490" height="167" alt="image" src="https://github.com/user-attachments/assets/2437ecb0-026f-4d47-a414-d70651d0f540" />
+
+Updated memory service checks to send warnings at 5% free memory and send critical alerts at 1% free
+
+<img width="618" height="106" alt="image" src="https://github.com/user-attachments/assets/b21b4a2e-875f-4268-8b6f-0a4856305c4f" />
+
+Applied the new config
+
+<img width="637" height="337" alt="image" src="https://github.com/user-attachments/assets/b7193b5a-b251-40a2-b344-ced80a67043b" />
 
