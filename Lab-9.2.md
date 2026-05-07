@@ -209,3 +209,8 @@ Verified 'Zombie Processes' check showed as pending.
 
 <img width="513" height="507" alt="image" src="https://github.com/user-attachments/assets/a2006305-c891-423b-8fe7-af7aa1a3f85e" />
 
+Verified 'Zombie Processes' service check was running on the NRPE machines
+
+<img width="654" height="616" alt="image" src="https://github.com/user-attachments/assets/777427a1-7d00-413f-b96d-17d619585d23" />
+
+
