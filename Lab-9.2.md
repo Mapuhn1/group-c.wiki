@@ -190,6 +190,9 @@ Applied changes to the NRPE Puppet config to the backup machine:
 
 <img width="632" height="231" alt="image" src="https://github.com/user-attachments/assets/4bc4524c-eaf3-4a0a-8d6c-f101b28c2516" />
 
+Verified the memory usage was now being checked successfully on the Nagios web interface
+
+<img width="1241" height="96" alt="image" src="https://github.com/user-attachments/assets/51b140c5-308f-4185-8e66-8c2bd6dc36e8" />
 
 
 
