@@ -1,9 +1,9 @@
 Timestamp:
 - May 7th, 2026
-  - 10:15 AM - 12:35 PM
-  - 5:15 PM - 5:20PM
-  - 5:40 PM - 5:48PM
-  - 6:49 PM - 8:18PM
+  - 10:15AM - 12:35PM
+  - 5:15PM - 5:20PM
+  - 5:40PM - 5:48PM
+  - 6:49PM - 8:18PM
 
 ## Configuration for running service checks
 
