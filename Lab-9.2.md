@@ -200,4 +200,8 @@ Added the zombie processes Nagios service to the Nagios config manifest `nagios/
 
 <img width="589" height="237" alt="image" src="https://github.com/user-attachments/assets/27b67d73-541d-4980-b78c-953ea906e587" />
 
+Applied and published the changes
+
+<img width="657" height="409" alt="image" src="https://github.com/user-attachments/assets/74bf287f-272c-4f31-86bb-4df667d33893" />
+
 
