@@ -292,4 +292,15 @@ Nagios log showing the description for the memory check for the management serve
 
 <img width="828" height="202" alt="image" src="https://github.com/user-attachments/assets/c616616e-5569-4328-9b1e-efc3137ff9a6" />
 
+Removed the `(Mgmt)` part from the description
+
+<img width="625" height="315" alt="image" src="https://github.com/user-attachments/assets/67676d4b-92de-4211-a093-cac1c026e29a" />
+
+Applied the updated config
+
+<img width="649" height="390" alt="image" src="https://github.com/user-attachments/assets/8aeb80d3-3f03-4191-af71-2490c338d727" />
+
+Nagios services monitoring interface returned
+
+<img width="1411" height="637" alt="image" src="https://github.com/user-attachments/assets/f808c862-af02-405b-8bb3-fa3cab426cd4" />
 
