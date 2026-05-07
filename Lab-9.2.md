@@ -145,7 +145,31 @@ nagios_service { 'nrpe-mem':
 
 <img width="646" height="387" alt="image" src="https://github.com/user-attachments/assets/a831389d-4cbb-46a0-ae8a-539dd9a7d6bb" />
 
+Viewed memory usage status on Nagios web interface
 
+<img width="1302" height="704" alt="image" src="https://github.com/user-attachments/assets/d585da44-2ce1-4a9a-94d0-6aefd66f9784" />
+
+Manually tested agent on the app machine and got an error describing the `check_mem` file could not be located
+
+<img width="781" height="228" alt="image" src="https://github.com/user-attachments/assets/dab0509c-7c79-4c94-910b-d122102c21ab" />
+
+Changed `check_mem` file block path
+
+```pp
+# Check_mem plugin
+file { '/usr/lib/nagios/plugins/check_mem.pl':
+  ensure  => file,
+  source  => 'puppet:///modules/nrpe/check_mem.pl',
+  owner   => 'nagios',
+  group   => 'nagios',
+  mode    => '0755',
+  require => Package['monitoring-plugins'],
+}
+```
+
+Tested puppet agent on the app machine, which passed
+
+<img width="776" height="381" alt="image" src="https://github.com/user-attachments/assets/eb1dfa1b-33e8-4ade-b655-dbabf0a1c326" />
 
 
 
