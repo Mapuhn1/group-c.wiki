@@ -2,6 +2,7 @@ Timestamp:
 - May 7th, 2026
   10:15 AM - 12:35 PM
   5:15 PM - 5:20PM
+  5:40 PM - 5:48PM
 
 ## Configuration for running service checks
 
@@ -204,4 +205,7 @@ Applied and published the changes
 
 <img width="657" height="409" alt="image" src="https://github.com/user-attachments/assets/74bf287f-272c-4f31-86bb-4df667d33893" />
 
+Verified 'Zombie Processes' check showed as pending.
+
+<img width="513" height="507" alt="image" src="https://github.com/user-attachments/assets/a2006305-c891-423b-8fe7-af7aa1a3f85e" />
 
