@@ -121,6 +121,33 @@ file { '/usr/lib/nagios/plugins/check_mem.pl':
 }
 ```
 
+## Adding memory check service to the Nagios `config.pp`
+
+```
+# --- NRPE service: Memory check ---
+nagios_service { 'nrpe-mem':
+  service_description   => 'Memory Usage',
+  hostgroup_name        => 'my-nrpe-servers',
+  target                => '/etc/nagios4/conf.d/ppt_services.cfg',
+  check_command         => 'check_nrpe!check_mem',
+  max_check_attempts    => 3,
+  normal_check_interval => 10,
+  retry_check_interval  => 2,
+  check_period          => '24x7',
+  notification_interval => 30,
+  notification_period   => '24x7',
+  notification_options  => 'w,u,c,r',
+  contact_groups        => 'slackgroup',
+}
+```
+
+## Applied and updated the Puppet config
+
+<img width="646" height="387" alt="image" src="https://github.com/user-attachments/assets/a831389d-4cbb-46a0-ae8a-539dd9a7d6bb" />
+
+
+
+
 
 
 
