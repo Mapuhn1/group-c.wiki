@@ -1,8 +1,9 @@
 Timestamp:
 - May 7th, 2026
-  10:15 AM - 12:35 PM
-  5:15 PM - 5:20PM
-  5:40 PM - 5:48PM
+  - 10:15 AM - 12:35 PM
+  - 5:15 PM - 5:20PM
+  - 5:40 PM - 5:48PM
+  - 6:49 PM - 
 
 ## Configuration for running service checks
 
@@ -213,4 +214,25 @@ Verified 'Zombie Processes' service check was running on the NRPE machines
 
 <img width="654" height="616" alt="image" src="https://github.com/user-attachments/assets/777427a1-7d00-413f-b96d-17d619585d23" />
 
+## Setting up Memory service check for management server group
+
+Copied the `check_mem` Perl file from the NRPE module to the Nagios module
+
+<img width="652" height="67" alt="image" src="https://github.com/user-attachments/assets/b89b3d8f-afa7-437f-9cb0-49b6de283236" />
+
+Added the `check_mem` plugin file into the Nagios `install.pp` manifest
+
+<img width="641" height="348" alt="image" src="https://github.com/user-attachments/assets/0def32e9-5070-4ee8-b66f-3278ead5f8c4" />
+
+Added memory service check for the management server group
+
+<img width="664" height="389" alt="image" src="https://github.com/user-attachments/assets/7d889363-131c-486d-b660-84d0fb28d2ba" />
+
+Applied the new config and got a failed result
+
+<img width="686" height="167" alt="image" src="https://github.com/user-attachments/assets/4ee5ebad-60dc-4482-aab8-be85b76bd321" />
+
+Removed the dependency of the memory service check file on the Nagios monitoring plugins package
+
+<img width="522" height="340" alt="image" src="https://github.com/user-attachments/assets/8d3449ac-a6e1-479d-8626-838121d367d9" />
 
