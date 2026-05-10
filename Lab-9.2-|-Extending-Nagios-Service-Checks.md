@@ -8,6 +8,9 @@ Timestamp:
 - May 8th, 2026
   - 9:18AM - 9:29AM
 
+- May 11th, 2026
+  - 8:50AM - 11:04AM
+
 ## Configuration for running service checks
 
 The commands defined for the service checks live in the Embedded Ruby template for the NRPE config at `nrpe/templates/nrpe.cfg.erb` 
@@ -327,3 +330,67 @@ Verified memory usage showed as `OK` on the Nagios web interface
 
 <img width="1259" height="66" alt="image" src="https://github.com/user-attachments/assets/6f2d79a1-ac49-4a5f-861e-445c63bf8684" />
 
+# Setting up File Change service check
+
+<img width="935" height="46" alt="image" src="https://github.com/user-attachments/assets/9b99c8a5-7c42-4801-80da-2a40b793c920" />
+
+Verified file_change command exists in `nrpe.cfg` file
+
+<img width="932" height="99" alt="image" src="https://github.com/user-attachments/assets/d7d8e7ce-4c28-40cf-bc0f-d745aa5877a8" />
+
+Tested to see if `check_filechange` command existed but only had `check_file_age`
+
+<img width="771" height="40" alt="image" src="https://github.com/user-attachments/assets/63155ead-2fb3-451d-af6f-2f608b9ec898" />
+
+Checked if `check_filechange.py` file exists, as it didn't create it 
+
+<img width="787" height="526" alt="image" src="https://github.com/user-attachments/assets/3cc7b0b1-7173-4aa9-99be-8cf28fffc58a" />
+
+Pasted file content from[check_filechange.py](https://github.com/rc48807/check_filechange/blob/master/check_filechange.py)
+
+<img width="224" height="57" alt="image" src="https://github.com/user-attachments/assets/c6e7ad76-2d97-48ab-b34c-f0b0bbbc3c28" />
+
+`check_filechange.py` plugin now exists and also made it executable using:
+
+`sudo chmod +x /usr/lib/nagios/plugins/check_filechange.py`
+
+<img width="661" height="64" alt="image" src="https://github.com/user-attachments/assets/8a7fa0fe-ca99-4b0d-b8d1-0c08c219154b" />
+
+Tested to see the file works, but had to shebang from `python` to `python3`
+
+<img width="273" height="43" alt="image" src="https://github.com/user-attachments/assets/189a71bd-3d46-4b13-9f9b-987093fa0e65" />
+
+Updated the shebang
+
+<img width="923" height="69" alt="image" src="https://github.com/user-attachments/assets/28c46b7b-8a73-4c5a-a887-51c47652a388" />
+
+Tested the plugin to see if it'll work and got an error for invalid log file as it hasn't been created
+
+<img width="660" height="109" alt="image" src="https://github.com/user-attachments/assets/0745ca2c-f7df-4a2a-a0b3-1175441a6179" />
+
+Created the `inotify.log` file
+
+<img width="521" height="88" alt="image" src="https://github.com/user-attachments/assets/53c7ab9a-d72a-4500-8e29-ea110447c904" />
+
+Installed inotify tools required for this plugin using `sudo apt install inotify-tools`
+
+<img width="934" height="65" alt="image" src="https://github.com/user-attachments/assets/cfd89dad-581e-48bf-823e-50ce4f6b6678" />
+
+
+Started inotify logging manually using `sudo inotifywait -mrd /etc/ -e access,modify,attrib,open,move,create,delete -o /var/log/inotify.log &`
+
+<img width="923" height="152" alt="image" src="https://github.com/user-attachments/assets/6a0fd8c9-935e-4a5e-80e2-45cbd9c4d0b3" />
+
+Tested the plugin again and got logs, so now working
+
+<img width="926" height="66" alt="image" src="https://github.com/user-attachments/assets/11d01101-4941-4fc9-b255-3fa273d90aca" />
+
+Tested it on the management server and got results
+
+<img width="787" height="279" alt="image" src="https://github.com/user-attachments/assets/27c5ff2f-c69f-44c4-a947-236e1a8c599e" />
+
+Added the service definition in `/etc/nagios4/conf.d/ppt_services.cfg`
+
+<img width="1487" height="574" alt="image" src="https://github.com/user-attachments/assets/c4758184-8b23-4b2c-91c7-fad7c918f9f0" />
+
+Viewed File Change status on Nagios web interface
