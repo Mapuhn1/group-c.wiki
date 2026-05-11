@@ -1,10 +1,110 @@
 ## Task 1
+
+Downloaded Prometheus 2.53.4
+
+<img width="1387" height="409" alt="image" src="https://github.com/user-attachments/assets/10fde34d-7398-4d97-9447-9f76ca29aacb" />
+
+Unpacked the Prometheus Tarball and inspected the Prometheus directory
+
+<img width="734" height="354" alt="image" src="https://github.com/user-attachments/assets/e7050363-0808-4b84-90ac-c272a7d76acc" />
+
 ## Task 2
+
+Viewed default `prometheus.yml`
+
+<img width="852" height="474" alt="image" src="https://github.com/user-attachments/assets/df5fc30a-e7f0-4a67-8413-458a4aa1e9f2" />
+
 ## Task 3
+
+Ran Prometheus in the foreground, successfully visited the Prometheus web UI
+
+<img width="851" height="823" alt="image" src="https://github.com/user-attachments/assets/9e5271f9-695a-4ee7-b87f-2be5c20860dc" />
+
 ## Task 4
+
+Copied the extracted directory contents in the newly created Prometheus directory
+
+<img width="676" height="129" alt="image" src="https://github.com/user-attachments/assets/90641493-5d39-420c-9e1a-449b413c08cd" />
+
+Created the data directory and set the correct ownership
+
+<img width="655" height="77" alt="image" src="https://github.com/user-attachments/assets/ca6bc04c-43b2-4d33-8610-f1461a6f25e3" />
+
+Created the Systemd unit file for Prometheus
+
+<img width="617" height="314" alt="image" src="https://github.com/user-attachments/assets/68236be1-93e1-4248-a01d-03b14421fa12" />
+
+Reloaded systemd, enabled and started the Prometheus service
+
+<img width="666" height="287" alt="image" src="https://github.com/user-attachments/assets/aeca558c-319c-4076-89eb-d69797e46b35" />
+
+Visited the targets page on the Prometheus web UI
+
+<img width="928" height="399" alt="image" src="https://github.com/user-attachments/assets/83eaf51b-2134-49bd-8620-0c99869c05d6" />
+
+Viewed the total number of HTTP metric handler requests
+
+<img width="911" height="826" alt="image" src="https://github.com/user-attachments/assets/921bda15-9665-4981-ae17-d6258634a489" />
+
 ## Task 5
+
+Downloaded and installed the Node Exporter tarball
+
+<img width="863" height="605" alt="image" src="https://github.com/user-attachments/assets/18e2bbb1-97da-40b9-b720-c0be2f782f43" />
+
+- Copied the binary into the /usr/local/bin folder
+- Created a dedicated Node exporter user
+- Added firewall ruleset for Node exporter
+
+<img width="863" height="207" alt="image" src="https://github.com/user-attachments/assets/4edb93ee-1e21-4026-8418-109eef79dc49" />
+
 ## Task 6
+
+Created the `systemd` unit file for the Node Exporter
+
+<img width="657" height="281" alt="image" src="https://github.com/user-attachments/assets/a016d8f6-5d4a-4c53-b399-463848153a93" />
+
+Enabled the Node Exporter `systemd` service
+
+<img width="867" height="581" alt="image" src="https://github.com/user-attachments/assets/259ea6f3-ae46-4779-a9eb-d9c4fae44a0f" />
+
+Viewed the Node Exporter web UI
+
+<img width="745" height="502" alt="image" src="https://github.com/user-attachments/assets/f1285cf8-88b3-4d2d-b88e-f30e73f8ce14" />
+
+Viewed the raw Metrics report
+
+<img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/0fe210d0-0cb4-41b9-a46b-f30f19bdd9a1" />
+
 ## Task 7
+
+Added a job for the Node Exporter in the main Prometheus YAML file
+
+<img width="796" height="203" alt="image" src="https://github.com/user-attachments/assets/88039df2-14f5-4c4b-80e5-93366ac3c4a4" />
+
+Restarted Prometheus
+
+<img width="857" height="242" alt="image" src="https://github.com/user-attachments/assets/23d604c5-f9b7-4cd6-8e3a-4387a92ad25d" />
+
+Node Exporter now defined as a target
+
+<img width="915" height="542" alt="image" src="https://github.com/user-attachments/assets/07d41e69-319c-4d2a-8627-4e9b59d2c8e5" />
+
+
+Viewed graph of Free disk space
+
+<img width="888" height="682" alt="image" src="https://github.com/user-attachments/assets/2ca45068-d808-4198-91a3-80ffdc930d5f" />
+
+Viewed graph of 1-minute load average
+
+<img width="896" height="649" alt="image" src="https://github.com/user-attachments/assets/8f479f78-0438-4258-b70a-1b0cdc5e33fa" />
+
+Viewed graph of host uptime
+
+<img width="902" height="653" alt="image" src="https://github.com/user-attachments/assets/abf6bd0d-b541-4068-913b-d6dc48f23601" />
+
+2. Load average measures the average number of CPU processes executed over a specified amount of time
+
 ## Task 8
 ## Task 9
 ## Task 10
