@@ -10,7 +10,8 @@ Timestamp:
 
 - May 11th, 2026
   - 8:50AM - 10:44AM
-  - 6:30PM - 
+  - 6:30PM - 7:00PM
+  - 7:50PM - 
 
 
 ## Configuration for running service checks
@@ -443,6 +444,9 @@ DNS Alerts from the backup and app machines showed on our Slack channel
 
 <img width="508" height="175" alt="image" src="https://github.com/user-attachments/assets/bd068681-fdec-43ad-82ca-73acfd370725" />
 
+Verified DNS checks across the NRPE managed machine appeared operational
+
+<img width="799" height="737" alt="image" src="https://github.com/user-attachments/assets/17dc2f8a-401e-4b08-b745-25b11870fbf3" />
 
 
 
