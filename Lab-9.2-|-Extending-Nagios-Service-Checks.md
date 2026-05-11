@@ -415,6 +415,37 @@ Applied new Puppet config
 
 <img width="842" height="436" alt="image" src="https://github.com/user-attachments/assets/6b6a65d2-3670-47b5-b721-3bac2edb3d89" />
 
+Nagios broke
+
+<img width="950" height="411" alt="image" src="https://github.com/user-attachments/assets/4009f2ea-8617-4091-b437-ed29df3f3086" />
+
+Inspected Nagios log file and found the problem was with the group defined in the DNS check block, which was set to `my-dns-servers`
+
+<img width="849" height="85" alt="image" src="https://github.com/user-attachments/assets/7548e713-5186-4063-ba52-f2fec91106ad" />
+
+Updated the group to `my-nrpe-servers`
+
+<img width="420" height="115" alt="image" src="https://github.com/user-attachments/assets/dc28d40e-e84b-414f-b34a-8e72788956f1" />
+
+Applied the new Puppet changes
+
+<img width="831" height="463" alt="image" src="https://github.com/user-attachments/assets/eabf0f11-1716-4a74-9039-3ab1144b0ec0" />
+
+DNS Lookup set to Pending
+
+<img width="751" height="544" alt="image" src="https://github.com/user-attachments/assets/c61debc7-c56b-436b-9e62-eccbc10c2ab8" />
+
+DNS Lookup on both the App and DB machines show as OK
+
+<img width="800" height="493" alt="image" src="https://github.com/user-attachments/assets/788eee09-3241-4b1d-be3c-286d76fe74a4" />
+
+DNS Alerts from the backup and app machines showed on our Slack channel
+
+<img width="508" height="175" alt="image" src="https://github.com/user-attachments/assets/bd068681-fdec-43ad-82ca-73acfd370725" />
+
+
+
+
 
 
 
