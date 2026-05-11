@@ -147,6 +147,10 @@ Started up Node exporter service
 
 <img width="822" height="106" alt="image" src="https://github.com/user-attachments/assets/4d12d7c3-1dab-43fc-9658-a859d86a7e32" />
 
+Verified the service showed as running on the web UI
+
+<img width="789" height="423" alt="image" src="https://github.com/user-attachments/assets/241c02a3-4131-4f47-9f9f-2d7fe90cb28c" />
+
 
 ## Task 11
 ## Task 12
