@@ -155,8 +155,24 @@ Verified the service showed as running on the web UI
 
 <img width="789" height="423" alt="image" src="https://github.com/user-attachments/assets/241c02a3-4131-4f47-9f9f-2d7fe90cb28c" />
 
-
 ## Task 11
+
+Installed the Grafana dependency 
+
+<img width="925" height="134" alt="image" src="https://github.com/user-attachments/assets/c483dba3-8cea-453a-987d-0f2ad0567dcf" />
+
+Added the Grafana repository signing key
+
+<img width="930" height="79" alt="image" src="https://github.com/user-attachments/assets/8af949f7-af9f-4f36-b865-76c5ebdd2603" />
+
+Added the Grafana stable repo
+<img width="926" height="109" alt="image" src="https://github.com/user-attachments/assets/26d0f080-8f3b-43f5-9af6-1948ccfe7b36" />
+
+Updated then installed Grafana using the following commands:
+ 
+- `sudo apt-get update`
+- `sudo apt-get install~-y grafana`
+
 ## Task 12
 ## Task 13
 ## Task 14
