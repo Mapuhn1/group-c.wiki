@@ -131,6 +131,12 @@ Added the rule file`s to main `prometheus.yml`
 
 Restarted Prometheus
 
+Verified rules existed on the Prometheus web UI
+
+<img width="930" height="436" alt="image" src="https://github.com/user-attachments/assets/9794b77f-fdf5-4f8e-8968-129a9ce1bba2" />
+
+
+
 ## Task 11
 ## Task 12
 ## Task 13
