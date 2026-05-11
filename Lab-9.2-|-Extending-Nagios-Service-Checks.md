@@ -12,6 +12,7 @@ Timestamp:
   - 8:50AM - 10:44AM
   - 6:30PM - 7:00PM
   - 7:50PM - 8:38PM
+  - 9:25PM - 
 
 
 ## Configuration for running service checks
@@ -505,6 +506,33 @@ Viewed File Change status on Nagios web interface
 
 - Verified the check showed as OK on the Nagios web interface
 <img width="762" height="117" alt="image" src="https://github.com/user-attachments/assets/f6c00613-2d3f-4678-b342-9871ff9c31e0" />
+
+## Added HTTP Check for Web servers
+
+- Added web servers group to Nagios config manifest
+- Added the management and the app machines to web servers group
+<img width="424" height="94" alt="image" src="https://github.com/user-attachments/assets/fd2f0a0d-562c-4aff-a23c-22a4d06fa9d8" />
+
+- Added HTTP service check for web servers group in Nagios config manifest
+
+<img width="803" height="210" alt="image" src="https://github.com/user-attachments/assets/6983c889-ef03-4527-a730-4b8195fd8b0d" />
+
+- Applied the config
+<img width="817" height="431" alt="image" src="https://github.com/user-attachments/assets/153e0f66-d980-490e-96f5-8d26b7ec758e" />
+
+- Verified the HTTP service checks showed as OK on the Management and App machines
+
+<img width="767" height="134" alt="image" src="https://github.com/user-attachments/assets/5a24c20e-a75d-400e-a7b4-1f43cedef3e3" />
+
+<img width="786" height="196" alt="image" src="https://github.com/user-attachments/assets/eb23ae39-4ac9-4989-a1e6-7a88c8d346bf" />
+
+
+
+
+
+
+
+
 
 
 
