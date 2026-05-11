@@ -14,4 +14,4 @@
 | 59 | Nagios Hosts, Host Groups, and Services                  | Lab 6.1 | Resolved | Hazel  | [View](https://request.op-bit.nz/Ticket/Display.html?id=59) |
 | 65 | Nagios Hosts, Host Groups, and Services                  | Lab 7.2 | Resolved | Samuel | [View](https://request.op-bit.nz/Ticket/Display.html?id=65) |
 | 71 | Nagios Notifications via Slack                  | Lab 9.1 | Resolved  | Hazel | [View](https://request.op-bit.nz/Ticket/Display.html?id=71) |
-| 78 | Extend Monitoring Coverage and Validate End-to-End Alerting                 | Lab 9.2 | Resolved  | Hazel | [View](https://request.op-bit.nz/Ticket/Display.html?id=78) |
+| 78 | Extend Monitoring Coverage and Validate End-to-End Alerting                 | Lab 9.2 | Open  | Samuek | [View](https://request.op-bit.nz/Ticket/Display.html?id=78) |
