@@ -106,8 +106,31 @@ Viewed graph of host uptime
 2. Load average measures the average number of CPU processes executed over a specified amount of time
 
 ## Task 8
+
+<img width="943" height="517" alt="image" src="https://github.com/user-attachments/assets/6f1976db-a019-4c0e-895c-ee9e9f1fb612" />
+
+Created the first rule file 
+
+<img width="864" height="494" alt="image" src="https://github.com/user-attachments/assets/fc16b7df-ed92-43d7-ab6f-f08b8a04b859" />
+
+Created the second rule file
+
 ## Task 9
+
+<img width="901" height="214" alt="image" src="https://github.com/user-attachments/assets/154a22a0-1d44-4d3c-b791-630e567fdffd" />
+
+Validated the rule files with Prometheus 
+
 ## Task 10
+
+<img width="324" height="121" alt="image" src="https://github.com/user-attachments/assets/578b2330-d8e7-4715-874c-ec65b9dc074f" />
+
+Added the rule file`s to main `prometheus.yml`
+
+<img width="876" height="268" alt="image" src="https://github.com/user-attachments/assets/656abef9-9947-4ca6-82c1-2396e535748a" />
+
+Restarted Prometheus
+
 ## Task 11
 ## Task 12
 ## Task 13
