@@ -141,10 +141,7 @@ Stopped `node-exporter``
 
 Viewed and verified the Node Exporter showed as down
 
-
-<img width="920" height="432" alt="image" src="https://github.com/user-attachments/assets/0eff5baf-612d-4014-b529-6ef0c6c70cc1" />
-
-
+<img width="916" height="432" alt="image" src="https://github.com/user-attachments/assets/17a134c1-a310-49e3-a4d9-8c01bf609e1a" />
 
 ## Task 11
 ## Task 12
