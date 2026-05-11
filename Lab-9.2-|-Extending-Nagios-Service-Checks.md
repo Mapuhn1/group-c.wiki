@@ -404,49 +404,129 @@ Viewed File Change status on Nagios web interface
 
 <img width="665" height="522" alt="image" src="https://github.com/user-attachments/assets/6267d060-ff7a-480a-a631-b03cafa4e7c4" />
 
-Added NRPE command for DNS check in NRPE config template
+- Added NRPE command for DNS check in NRPE config template
 
 <img width="653" height="174" alt="image" src="https://github.com/user-attachments/assets/d6a7cf92-62c6-469b-9a54-de357dee2b03" />
 
-Added NRPE DNS check in the Nagios config manifest using the Monitored Service Define
+- Added NRPE DNS check in the Nagios config manifest using the Monitored Service Define
 
 <img width="563" height="337" alt="image" src="https://github.com/user-attachments/assets/1121ef56-e727-4dc8-b8f1-5308b376ac16" />
 
-Applied new Puppet config
+- Applied new Puppet config
 
 <img width="842" height="436" alt="image" src="https://github.com/user-attachments/assets/6b6a65d2-3670-47b5-b721-3bac2edb3d89" />
 
-Nagios broke
+- Nagios broke
 
 <img width="950" height="411" alt="image" src="https://github.com/user-attachments/assets/4009f2ea-8617-4091-b437-ed29df3f3086" />
 
-Inspected Nagios log file and found the problem was with the group defined in the DNS check block, which was set to `my-dns-servers`
+- Inspected Nagios log file and found the problem was with the group defined in the DNS check block, which was set to `my-dns-servers`
 
 <img width="849" height="85" alt="image" src="https://github.com/user-attachments/assets/7548e713-5186-4063-ba52-f2fec91106ad" />
 
-Updated the group to `my-nrpe-servers`
+- Updated the group to `my-nrpe-servers`
 
 <img width="420" height="115" alt="image" src="https://github.com/user-attachments/assets/dc28d40e-e84b-414f-b34a-8e72788956f1" />
 
-Applied the new Puppet changes
+- Applied the new Puppet changes
 
 <img width="831" height="463" alt="image" src="https://github.com/user-attachments/assets/eabf0f11-1716-4a74-9039-3ab1144b0ec0" />
 
-DNS Lookup set to Pending
+- DNS Lookup set to Pending
 
 <img width="751" height="544" alt="image" src="https://github.com/user-attachments/assets/c61debc7-c56b-436b-9e62-eccbc10c2ab8" />
 
-DNS Lookup on both the App and DB machines show as OK
+- DNS Lookup on both the App and DB machines show as OK
 
 <img width="800" height="493" alt="image" src="https://github.com/user-attachments/assets/788eee09-3241-4b1d-be3c-286d76fe74a4" />
 
-DNS Alerts from the backup and app machines showed on our Slack channel
+- DNS Alerts from the backup and app machines showed on our Slack channel
 
 <img width="508" height="175" alt="image" src="https://github.com/user-attachments/assets/bd068681-fdec-43ad-82ca-73acfd370725" />
 
-Verified DNS checks across the NRPE managed machine appeared operational
+- Verified DNS checks across the NRPE managed machine appeared operational
 
 <img width="799" height="737" alt="image" src="https://github.com/user-attachments/assets/17dc2f8a-401e-4b08-b745-25b11870fbf3" />
+
+## Setting up Management CPU Load Check
+
+- Add the service check block to the Nagios config manifest
+<img width="634" height="336" alt="image" src="https://github.com/user-attachments/assets/7eeee12f-b0f1-4bf6-9b26-58a3cc4af325" />
+
+- Applied the changes
+<img width="641" height="540" alt="image" src="https://github.com/user-attachments/assets/040f11d4-2a8b-4dcb-8e9f-71190de04d07" />
+
+- Viewed the Pending service check on the Nagios web interface
+<img width="799" height="37" alt="image" src="https://github.com/user-attachments/assets/af69cc62-5e03-45ab-b4fe-49c6894f4f23" />
+
+- Verified the CPU load on the management server was OK
+<img width="769" height="92" alt="image" src="https://github.com/user-attachments/assets/35f9ac25-9668-4f8a-8a86-d202823b141b" />
+
+## Setting up File Change service on Management machine
+
+- Downloaded the raw Nagios File Change Python Script from GitHub and saved it to the files directory in the Nagios module
+- Couldn't run it as it was run without Python
+
+<img width="635" height="244" alt="image" src="https://github.com/user-attachments/assets/54dc73f5-da38-4268-99f8-6adc78d3ccd2" />
+
+- Updated the script to use the Python3 executable
+
+<img width="750" height="64" alt="image" src="https://github.com/user-attachments/assets/0e5a0479-2b5a-4bcc-84b0-3074a660a9f6" />
+
+- Ran the script and got an error saying the log file couldn't be found
+
+<img width="738" height="98" alt="image" src="https://github.com/user-attachments/assets/df47d48c-f46a-4a07-8350-ef95e39ba340" />
+
+## Adding Management Server Disk check
+
+- Added service check to the Nagios config manifest
+
+<img width="635" height="340" alt="image" src="https://github.com/user-attachments/assets/5d3ccf74-9546-43d6-9bab-706109ca3c3c" />
+
+- Applied config
+
+<img width="744" height="476" alt="image" src="https://github.com/user-attachments/assets/3d862839-1bc3-4c9b-ab85-dcf35af160a2" />
+
+- Verified Disk Space showed as Pending on the Nagios web interface
+
+<img width="729" height="49" alt="image" src="https://github.com/user-attachments/assets/0cde2a48-463f-4b7b-b692-9f765ea7de4f" />
+
+- Verified Disk Space showed as OK
+
+<img width="703" height="47" alt="image" src="https://github.com/user-attachments/assets/74f87179-4fcb-4a35-85ba-7856b93268e7" />
+
+## Setting up the Logged-in users check on Management Server
+
+- Added check for monitoring logged-in users on the management server
+<img width="604" height="191" alt="image" src="https://github.com/user-attachments/assets/a1475af9-b6a1-4f79-815a-8d1665a6c0d1" />
+
+- Applied the new Puppet config
+<img width="745" height="498" alt="image" src="https://github.com/user-attachments/assets/d024b1d7-62fe-457b-959c-027286a0854b" />
+
+- Verified the check showed as OK on the Nagios web interface
+<img width="762" height="117" alt="image" src="https://github.com/user-attachments/assets/f6c00613-2d3f-4678-b342-9871ff9c31e0" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
