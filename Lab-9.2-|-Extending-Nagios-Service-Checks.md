@@ -10,6 +10,8 @@ Timestamp:
 
 - May 11th, 2026
   - 8:50AM - 10:44AM
+  - 6:30PM - 
+
 
 ## Configuration for running service checks
 
@@ -394,3 +396,23 @@ Added the service definition in `/etc/nagios4/conf.d/ppt_services.cfg`
 <img width="1487" height="574" alt="image" src="https://github.com/user-attachments/assets/c4758184-8b23-4b2c-91c7-fad7c918f9f0" />
 
 Viewed File Change status on Nagios web interface
+
+## Setting up NRPE DNS Check
+
+- Added new Monitored Service class for the Nagios Puppet module `nagios/manifests/monitored_service.pp`
+
+<img width="665" height="522" alt="image" src="https://github.com/user-attachments/assets/6267d060-ff7a-480a-a631-b03cafa4e7c4" />
+
+Added NRPE command for DNS check in NRPE config template
+
+<img width="653" height="174" alt="image" src="https://github.com/user-attachments/assets/d6a7cf92-62c6-469b-9a54-de357dee2b03" />
+
+Added NRPE DNS check in the Nagios config manifest using the Monitored Service Define
+
+<img width="563" height="337" alt="image" src="https://github.com/user-attachments/assets/1121ef56-e727-4dc8-b8f1-5308b376ac16" />
+
+
+
+
+
+
