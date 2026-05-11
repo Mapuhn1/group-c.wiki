@@ -411,6 +411,11 @@ Added NRPE DNS check in the Nagios config manifest using the Monitored Service D
 
 <img width="563" height="337" alt="image" src="https://github.com/user-attachments/assets/1121ef56-e727-4dc8-b8f1-5308b376ac16" />
 
+Applied new Puppet config
+
+<img width="842" height="436" alt="image" src="https://github.com/user-attachments/assets/6b6a65d2-3670-47b5-b721-3bac2edb3d89" />
+
+
 
 
 
