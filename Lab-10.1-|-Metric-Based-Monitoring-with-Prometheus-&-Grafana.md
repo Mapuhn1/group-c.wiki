@@ -135,6 +135,10 @@ Verified rules existed on the Prometheus web UI
 
 <img width="930" height="436" alt="image" src="https://github.com/user-attachments/assets/9794b77f-fdf5-4f8e-8968-129a9ce1bba2" />
 
+Stopped `node-exporter``
+ 
+<img width="393" height="34" alt="image" src="https://github.com/user-attachments/assets/e8b26c6a-1a77-409a-9a21-9c0213bbb80a" />
+
 
 
 ## Task 11
