@@ -143,6 +143,11 @@ Viewed and verified the Node Exporter showed as down
 
 <img width="916" height="432" alt="image" src="https://github.com/user-attachments/assets/17a134c1-a310-49e3-a4d9-8c01bf609e1a" />
 
+Started up Node exporter service
+
+<img width="822" height="106" alt="image" src="https://github.com/user-attachments/assets/4d12d7c3-1dab-43fc-9658-a859d86a7e32" />
+
+
 ## Task 11
 ## Task 12
 ## Task 13
