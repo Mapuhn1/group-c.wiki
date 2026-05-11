@@ -1,3 +1,7 @@
+Timestamp:
+- May 12th, 2026
+  - 8:15AM - 10:00AM
+
 ## Task 1
 
 Downloaded Prometheus 2.53.4
