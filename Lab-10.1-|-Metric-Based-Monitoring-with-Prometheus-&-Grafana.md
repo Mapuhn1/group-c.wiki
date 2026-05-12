@@ -110,6 +110,9 @@ Viewed graph of host uptime
 
 2. Load average measures the average number of CPU processes executed over a specified amount of time
 
+3. Prometheus is a monitoring system that collects data from various sources such as Node Exporter. Meanwhile Node Exporter collects and exposes data from a particular Linux server.
+
+
 ## Task 8
 
 <img width="943" height="517" alt="image" src="https://github.com/user-attachments/assets/6f1976db-a019-4c0e-895c-ee9e9f1fb612" />
