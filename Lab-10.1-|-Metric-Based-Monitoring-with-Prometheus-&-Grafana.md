@@ -1,6 +1,7 @@
 Timestamp:
 - May 12th, 2026
   - 8:15AM - 10:00AM
+  - 11:30AM -
 
 ## Task 1
 
@@ -172,6 +173,14 @@ Updated then installed Grafana using the following commands:
  
 - `sudo apt-get update`
 - `sudo apt-get install~-y grafana`
+
+Started up Grafana
+
+<img width="935" height="181" alt="image" src="https://github.com/user-attachments/assets/6eb2c0f0-bc3f-4f67-b60f-7310aad2b98f" />
+
+Opened port 3000
+<img width="533" height="91" alt="image" src="https://github.com/user-attachments/assets/78337a8c-3bab-404d-b275-f72b151abe16" />
+
 
 ## Task 12
 ## Task 13
