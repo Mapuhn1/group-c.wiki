@@ -179,9 +179,30 @@ Started up Grafana
 <img width="935" height="181" alt="image" src="https://github.com/user-attachments/assets/6eb2c0f0-bc3f-4f67-b60f-7310aad2b98f" />
 
 Opened port 3000
+
 <img width="533" height="91" alt="image" src="https://github.com/user-attachments/assets/78337a8c-3bab-404d-b275-f72b151abe16" />
 
 
 ## Task 12
+
+Successfully logged into Grafana and changed the password 
+
+<img width="754" height="318" alt="image" src="https://github.com/user-attachments/assets/b490f8ec-b772-4122-8cc2-90be1dca3edb" />
+
 ## Task 13
+
+Added Prometheus as a data source
+- updated the server url to `http://localhost:9090`
+
+<img width="553" height="240" alt="image" src="https://github.com/user-attachments/assets/cd2835e2-123e-4046-a5c7-a8636b7121ea" />
+
+After clicking `Save and Test` got the expected result
+
+<img width="558" height="44" alt="image" src="https://github.com/user-attachments/assets/e8b4588d-2d26-4ec2-b644-9f25ad092576" />
+
+
 ## Task 14
+
+Imported the Node Exporter Full Dashboard
+
+<img width="1674" height="912" alt="image" src="https://github.com/user-attachments/assets/5e12e626-676f-4ccc-a477-c049f346e73c" />
