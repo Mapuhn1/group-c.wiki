@@ -15,4 +15,4 @@
 | 65 | Nagios Hosts, Host Groups, and Services                  | Lab 7.2 | Resolved | Samuel | [View](https://request.op-bit.nz/Ticket/Display.html?id=65) |
 | 71 | Nagios Notifications via Slack                  | Lab 9.1 | Resolved  | Hazel | [View](https://request.op-bit.nz/Ticket/Display.html?id=71) |
 | 78 | Extend Monitoring Coverage and Validate End-to-End Alerting                 | Lab 9.2 | Open  | Samuel | [View](https://request.op-bit.nz/Ticket/Display.html?id=78) |
-| 84 | Metric-Based Monitoring with Prometheus & Grafana  | Lab 10.1 | Open  | Hazel | [View](https://request.op-bit.nz/Ticket/Display.html?id=84) |
+| 84 | Metric-Based Monitoring with Prometheus & Grafana  | Lab 10.1 | Closed  | Hazel | [View](https://request.op-bit.nz/Ticket/Display.html?id=84) |
