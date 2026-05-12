@@ -1,7 +1,7 @@
 Timestamp:
 - May 12th, 2026
   - 8:15AM - 10:00AM
-  - 11:30AM -
+  - 12:00PM - 12:44PM
 
 ## Task 1
 
