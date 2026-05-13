@@ -20,6 +20,7 @@ Timestamp:
 
 - May 13th, 2026
   - 4:55PM - 6:05PM
+  - 7:04PM - 8:50PM
 
 ## Configuration for running service checks
 
@@ -601,17 +602,37 @@ Ran the script to monitor the `/home` directory on the management machine
 
 <img width="703" height="51" alt="image" src="https://github.com/user-attachments/assets/2ae33bee-19e7-4bc4-ac16-bca437f955a6" />
 
+Manually backed up the Inotify log files on the database, app and backup machines, and uninstalled Inotify
 
+<img width="1597" height="695" alt="image" src="https://github.com/user-attachments/assets/1929839f-8d85-4a52-a448-6aede3080668" />
 
+## Created Bash script to monitor directory changes
 
+<img width="670" height="300" alt="image" src="https://github.com/user-attachments/assets/fb545303-8fdd-4435-9840-ea9c3534bb5d" />
 
+Tweaked the script slightly to send the appropriate messages
 
+<img width="749" height="439" alt="image" src="https://github.com/user-attachments/assets/a8f62e04-ebc6-436d-b710-14cd7ea4ba03" />
 
+Added functionality to the script to have logs per directory and a file tracking the number of changes within that directory
 
+<img width="664" height="542" alt="image" src="https://github.com/user-attachments/assets/f35743e3-c0b7-461e-a8de-d15356bba137" />
 
+Ran the script in as `sudo` and got appropriate script feedback about file changes
 
+<img width="1276" height="389" alt="image" src="https://github.com/user-attachments/assets/ed46017d-2e33-433c-a46c-0127ca6068ea" />
 
+Copied the script to the Nagios plugins directory
 
+<img width="589" height="38" alt="image" src="https://github.com/user-attachments/assets/4499b8e0-4cdd-4da7-98a4-1741437a08bf" />
+
+Added new `systemd` service file for the File Monitor service
+
+<img width="518" height="164" alt="image" src="https://github.com/user-attachments/assets/a5d452fb-7bb2-4cba-a7a2-0c3576c6deb8" />
+
+Refreshed the `systemctl` daemon and sucesfully enabled the service
+
+<img width="669" height="234" alt="image" src="https://github.com/user-attachments/assets/af066284-ee6b-4af5-a260-6d08076f3342" />
 
 
 
