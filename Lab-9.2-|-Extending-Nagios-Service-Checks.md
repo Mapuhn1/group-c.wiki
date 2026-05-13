@@ -22,6 +22,9 @@ Timestamp:
   - 4:55PM - 6:05PM
   - 7:04PM - 8:50PM
 
+- May 14th, 2026
+  - 9:20AM - 
+
 ## Configuration for running service checks
 
 The commands defined for the service checks live in the Embedded Ruby template for the NRPE config at `nrpe/templates/nrpe.cfg.erb` 
@@ -634,6 +637,15 @@ Refreshed the `systemctl` daemon and sucesfully enabled the service
 
 <img width="669" height="234" alt="image" src="https://github.com/user-attachments/assets/af066284-ee6b-4af5-a260-6d08076f3342" />
 
+## Adding Management DNS check
+
+Added the Management DNS check to the Nagios config manifest
+
+<img width="698" height="178" alt="image" src="https://github.com/user-attachments/assets/e580a024-3123-45ac-989d-18a8040b6eaf" />
+
+Applied the config
+
+<img width="904" height="359" alt="image" src="https://github.com/user-attachments/assets/057bf6f0-0e5c-4dfd-aa5f-4f95c3da7824" />
 
 
 
