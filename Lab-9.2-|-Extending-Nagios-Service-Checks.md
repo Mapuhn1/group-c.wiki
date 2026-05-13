@@ -18,6 +18,9 @@ Timestamp:
   - 4:30AM - 5:25AM
   - 8:30AM - 9:19AM
 
+- May 13th, 2026
+  - 4:55PM - 
+
 ## Configuration for running service checks
 
 The commands defined for the service checks live in the Embedded Ruby template for the NRPE config at `nrpe/templates/nrpe.cfg.erb` 
@@ -532,6 +535,9 @@ Viewed File Change status on Nagios web interface
 
 <img width="786" height="196" alt="image" src="https://github.com/user-attachments/assets/eb23ae39-4ac9-4989-a1e6-7a88c8d346bf" />
 
+Manually removed NRPE file change service check from the `/etc/nagios4/conf.d/ppt_services.cfg` file
+
+<img width="1017" height="462" alt="image" src="https://github.com/user-attachments/assets/68db9bd7-1f06-4449-94c0-9ea015623705" />
 
 
 
