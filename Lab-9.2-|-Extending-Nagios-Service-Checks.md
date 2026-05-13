@@ -647,6 +647,16 @@ Applied the config
 
 <img width="904" height="359" alt="image" src="https://github.com/user-attachments/assets/057bf6f0-0e5c-4dfd-aa5f-4f95c3da7824" />
 
+## Adding Swap Usage to Management
+ 
+<img width="548" height="132" alt="image" src="https://github.com/user-attachments/assets/9c1da7db-809d-4a91-95c3-8526b335765e" />
+
+- Ran the puppet server and changes were applied to the other machines 
+<img width="864" height="763" alt="image" src="https://github.com/user-attachments/assets/db607a8a-68db-4a82-812f-1eb9e95cdacc" />
+
+
+
+
 
 
 
