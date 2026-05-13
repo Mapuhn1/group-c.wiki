@@ -654,6 +654,28 @@ Applied the config
 - Ran the puppet server and changes were applied to the other machines 
 <img width="864" height="763" alt="image" src="https://github.com/user-attachments/assets/db607a8a-68db-4a82-812f-1eb9e95cdacc" />
 
+## Adding APT to Management
+
+Added the APT check command for nrpe
+<img width="621" height="36" alt="image" src="https://github.com/user-attachments/assets/626c17cc-e79d-40bb-9389-2dea9cccf0ee" />
+
+Added Packet check to `config.pp`
+
+<img width="554" height="137" alt="image" src="https://github.com/user-attachments/assets/81b8faf3-e08e-4506-a19e-d4262146c0d5" />
+
+Ran the puppet agent
+
+## Creating Swap Management Service Check
+
+<img width="790" height="239" alt="image" src="https://github.com/user-attachments/assets/f9794f39-5d6f-43ec-9c70-28f57d6f14c8" />
+
+Viewed it on the Nagios Web Service 
+
+<img width="598" height="360" alt="image" src="https://github.com/user-attachments/assets/86f97944-76ca-44d2-8124-3c23217281f6" />
+
+
+
+
 
 
 
