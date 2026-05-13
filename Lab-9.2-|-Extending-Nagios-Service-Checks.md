@@ -539,7 +539,67 @@ Manually removed NRPE file change service check from the `/etc/nagios4/conf.d/pp
 
 <img width="1017" height="462" alt="image" src="https://github.com/user-attachments/assets/68db9bd7-1f06-4449-94c0-9ea015623705" />
 
+Applied change on app machine
 
+<img width="1017" height="310" alt="image" src="https://github.com/user-attachments/assets/b36143a7-8a47-4719-a7cd-0673f9114a75" />
+
+Manually reloaded Nagios on the management server
+
+<img width="1017" height="310" alt="image" src="https://github.com/user-attachments/assets/b95cdbb6-46fc-447a-9d71-3e2f3c0382e3" />
+
+Verified File Change service disappeared from Nagios UI
+
+<img width="895" height="668" alt="image" src="https://github.com/user-attachments/assets/27cfa187-94f7-4ac8-b9b2-cfe6e7ced42f" />
+
+## Repairing the file change checks
+
+- Installed the Inotify service on the management server
+
+- Created the Inotify directory
+- Created the Inotify log file
+- Set the Nagios user and group to own the directory and log file
+
+<img width="728" height="281" alt="image" src="https://github.com/user-attachments/assets/721c4952-d7df-4bea-83db-13878b6e3c4b" />
+
+- Created the `systemd` service file for Inotify
+
+<img width="622" height="257" alt="image" src="https://github.com/user-attachments/assets/103e8359-a786-4dd8-918a-f102fe59b3c0" />
+
+- Reload the `systemctl` daemon and attempted to start the Inotify service but got an error
+
+<img width="622" height="136" alt="image" src="https://github.com/user-attachments/assets/d43ddb36-274b-4a60-ac96-ff91664ecba6" />
+
+- Changed some of the Inotify `systemd` file's syntax
+
+<img width="622" height="195" alt="image" src="https://github.com/user-attachments/assets/4f0187ca-1fd8-41a5-af83-9393567a9c32" />
+
+- Inspected Inotify service logs to find root cause of service not starting
+
+<img width="1280" height="234" alt="image" src="https://github.com/user-attachments/assets/8f63c495-965b-4031-b9f2-8edeeb02b7ba" />
+
+Stopped making Inotify service
+
+Downloaded the `checkfilechange.py` to my home directory using
+```bash
+wget https://raw.githubusercontent.com/rc48807/check_filechange/refs/heads/master/check_filechange.py
+```
+Changed the file to be executable
+
+<img width="562" height="49" alt="image" src="https://github.com/user-attachments/assets/eb6e7eba-2db8-449f-abc7-e61483c529df" />
+
+Tried executing the script with:
+```bash
+./check_filechange.py
+```
+Had to change the following line to use the `python3` executable instead of the old `python` executable.
+
+<img width="562" height="49" alt="image" src="https://github.com/user-attachments/assets/27348412-83b3-4c20-8861-9fc957c11340" />
+
+This meant I could now run the script with `./check_filechange.py`
+
+Ran the script to monitor the `/home` directory on the management machine
+
+<img width="703" height="51" alt="image" src="https://github.com/user-attachments/assets/2ae33bee-19e7-4bc4-ac16-bca437f955a6" />
 
 
 
