@@ -25,6 +25,9 @@ Timestamp:
 - May 14th, 2026
   - 9:20AM - 10:00AM
 
+- May 15th, 2026
+  - 2:39PM - 
+
 ## Configuration for running service checks
 
 The commands defined for the service checks live in the Embedded Ruby template for the NRPE config at `nrpe/templates/nrpe.cfg.erb` 
@@ -673,6 +676,13 @@ Viewed it on the Nagios Web Service
 
 <img width="598" height="360" alt="image" src="https://github.com/user-attachments/assets/86f97944-76ca-44d2-8124-3c23217281f6" />
 
+Removed ICMP and APT checks on NRPE machines
+
+<img width="848" height="471" alt="image" src="https://github.com/user-attachments/assets/7ef46e06-bc82-4f6b-a95c-cea8bdd24249" />
+
+Applied new Puppet config
+
+<img width="848" height="297" alt="image" src="https://github.com/user-attachments/assets/8ef7fb86-4095-42d1-ac77-c199e0ff0498" />
 
 
 
