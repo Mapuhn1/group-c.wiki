@@ -30,7 +30,7 @@ Timestamp:
   - 4:18PM - 4:22PM
 
 - May 18th, 2026
-  - 5:55PM -
+  - 5:55PM - 6:40PM
 
 ## Configuration for running service checks
 
