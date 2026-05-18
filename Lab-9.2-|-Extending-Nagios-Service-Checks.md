@@ -705,6 +705,13 @@ Log file appeared to be empty
 
 <img width="1284" height="157" alt="image" src="https://github.com/user-attachments/assets/4e6499c6-4124-4096-a490-abaaaac40ad8" />
 
+Realized the issue was because of the missing variable `LOGFILE`
+
+<img width="887" height="575" alt="image" src="https://github.com/user-attachments/assets/5938c378-3354-409c-a2f4-7db08fba420f" />
+
+Struggled to write to log file because of permissions issues
+
+<img width="1517" height="179" alt="image" src="https://github.com/user-attachments/assets/962731c9-d52d-4054-91b3-62b8f4348184" />
 
 
 
