@@ -2,6 +2,22 @@
 
 1. What services run on each machine
 
+- Management machine
+  - cron
+  - puppet
+  - apache
+  - nagios4
+  - rsyslog
+  - inotify
+
+- Database machine
+  - cron
+  - mariadb
+  - puppet
+  - nagios-nrpe
+  - rsyslog
+
+
 2. What data does each service own
 
 3. Where exactly does it live?
