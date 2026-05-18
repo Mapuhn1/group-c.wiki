@@ -29,6 +29,9 @@ Timestamp:
   - 2:39PM - 2:46PM
   - 4:18PM - 4:22PM
 
+- May 19th, 2026
+  - 7:39AM - 7:55AM
+
 ## Configuration for running service checks
 
 The commands defined for the service checks live in the Embedded Ruby template for the NRPE config at `nrpe/templates/nrpe.cfg.erb` 
