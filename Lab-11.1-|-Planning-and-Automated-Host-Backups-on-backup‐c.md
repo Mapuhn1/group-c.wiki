@@ -17,6 +17,19 @@
   - nagios-nrpe
   - rsyslog
 
+- App machine
+  - cron
+  - puppet
+  - nagios-nrpe
+  - rsyslog
+
+- Backup machine
+  - cron
+  - prometheus
+  - puppet
+  - nagios-nrpe
+  - rsyslog
+
 
 2. What data does each service own
 
