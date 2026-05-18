@@ -65,6 +65,21 @@
 
 ## Task 3
 
+Created a backup user on backup machine 
+
+<img width="799" height="23" alt="image" src="https://github.com/user-attachments/assets/6bca96c1-45e2-462e-9c00-50911d5fd21e" />
+
+
+Then set it so theres a locked password for the user 
+
+<img width="455" height="18" alt="image" src="https://github.com/user-attachments/assets/6c50b96b-b78c-41ed-8b7e-a5116c5fc570" />
+
+Created the subdirectories
+
+<img width="843" height="83" alt="image" src="https://github.com/user-attachments/assets/874f8d02-bf33-4b4d-99e9-cbb8b8830490" />
+
+
+
 ## Task 4
 
 ## Task 5
