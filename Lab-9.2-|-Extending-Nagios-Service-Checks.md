@@ -29,10 +29,6 @@ Timestamp:
   - 2:39PM - 2:46PM
   - 4:18PM - 4:22PM
 
-- May 18th, 2026
-  - 5:55PM - 6:40PM
-  - 6:58PM - 
-
 ## Configuration for running service checks
 
 The commands defined for the service checks live in the Embedded Ruby template for the NRPE config at `nrpe/templates/nrpe.cfg.erb` 
@@ -689,43 +685,42 @@ Applied new Puppet config
 
 <img width="848" height="297" alt="image" src="https://github.com/user-attachments/assets/8ef7fb86-4095-42d1-ac77-c199e0ff0498" />
 
-## Modifying new File Change Bash script
+## Enabling Swap Check on All Hosts (management,backup, app, database)
 
-<img width="922" height="648" alt="image" src="https://github.com/user-attachments/assets/7631455e-9903-48b2-9192-438e2317397f" />
+>[! Repeated the same steps on all machines to manually enable swap]
 
-Added named parameters
+Created a fileSwap check file using `fallocate` command
 
-<img width="422" height="212" alt="image" src="https://github.com/user-attachments/assets/d776bdb8-24dc-49dc-8a8d-c96a3816264e" />
+<img width="584" height="35" alt="image" src="https://github.com/user-attachments/assets/72f9d4d1-8d2c-4108-9e67-db3f1894261b" />
 
-Tested script with parameter values
+Updated its permissons using `sudo chmod 600 /swapfile`
 
-<img width="756" height="87" alt="image" src="https://github.com/user-attachments/assets/32d9f51e-7357-4ebc-89bd-2913da208da2" />
+<img width="492" height="28" alt="image" src="https://github.com/user-attachments/assets/ff1729ef-1e1a-49be-b311-1c1a9b3f1c4b" />
 
-Ran script, created file on home directory, inspected log file
-Log file appeared to be empty
+Before enabling swapon ran the following command : 
+`sudo mkswap /swapfile`
 
-<img width="1284" height="157" alt="image" src="https://github.com/user-attachments/assets/4e6499c6-4124-4096-a490-abaaaac40ad8" />
+Enabled swapon
 
-Realized the issue was because of the missing variable `LOGFILE`
+<img width="465" height="27" alt="image" src="https://github.com/user-attachments/assets/e3c366ab-8193-44fe-87cc-b9fbb0cf0b6e" />
 
-<img width="887" height="575" alt="image" src="https://github.com/user-attachments/assets/5938c378-3354-409c-a2f4-7db08fba420f" />
+Then checked the free disk space using the `free-h` command
 
-Struggled to write to log file because of permissions issues
+<img width="930" height="146" alt="image" src="https://github.com/user-attachments/assets/6c2e8960-4557-45c3-b764-dbe81b494be2" />
 
-<img width="1517" height="179" alt="image" src="https://github.com/user-attachments/assets/962731c9-d52d-4054-91b3-62b8f4348184" />
+Checked it on the Nagios web interface and backup Check Swap was okay
 
-Ran the script as root by using `sudo`
-Log file successfully written to
+<img width="1058" height="31" alt="image" src="https://github.com/user-attachments/assets/7812ee3f-adfa-4742-a6e3-332d0391c2fa" />
 
-<img width="1426" height="191" alt="image" src="https://github.com/user-attachments/assets/8f564b1a-48fa-47ac-961d-1b20741070ee" />
 
-Added multi-directory monitoring
 
-<img width="793" height="661" alt="image" src="https://github.com/user-attachments/assets/3d29d7cf-5114-4e77-be8c-a010fd7dd334" />
 
-Manually tested script to monitor the `/home`, `/etc` and `/opt` directories
 
-<img width="894" height="214" alt="image" src="https://github.com/user-attachments/assets/182bdd11-486f-40ad-9b9d-d7cc2babf60b" />
+
+
+
+
+
 
 
 
