@@ -29,6 +29,9 @@ Timestamp:
   - 2:39PM - 2:46PM
   - 4:18PM - 4:22PM
 
+- May 18th, 2026
+  - 5:55PM -
+
 ## Configuration for running service checks
 
 The commands defined for the service checks live in the Embedded Ruby template for the NRPE config at `nrpe/templates/nrpe.cfg.erb` 
@@ -684,6 +687,25 @@ Removed ICMP and APT checks on NRPE machines
 Applied new Puppet config
 
 <img width="848" height="297" alt="image" src="https://github.com/user-attachments/assets/8ef7fb86-4095-42d1-ac77-c199e0ff0498" />
+
+## Modifying new File Change Bash script
+
+<img width="922" height="648" alt="image" src="https://github.com/user-attachments/assets/7631455e-9903-48b2-9192-438e2317397f" />
+
+Added named parameters
+
+<img width="422" height="212" alt="image" src="https://github.com/user-attachments/assets/d776bdb8-24dc-49dc-8a8d-c96a3816264e" />
+
+Tested script with parameter values
+
+<img width="756" height="87" alt="image" src="https://github.com/user-attachments/assets/32d9f51e-7357-4ebc-89bd-2913da208da2" />
+
+Ran script, created file on home directory, inspected log file
+Log file appeared to be empty
+
+<img width="1284" height="157" alt="image" src="https://github.com/user-attachments/assets/4e6499c6-4124-4096-a490-abaaaac40ad8" />
+
+
 
 
 
