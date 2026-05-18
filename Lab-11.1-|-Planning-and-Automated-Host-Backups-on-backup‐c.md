@@ -1,4 +1,6 @@
-## Host inventories
+## Task 1
+
+### Host inventories
 
 1. What services run on each machine
 
@@ -39,7 +41,9 @@
   - node-exporter
   - ufw
 
-## Inventory table
+## Task 2
+
+### Inventory table
 
 | Host(s) | Service |  Data path | Why it matters? | Tag |
 |-------|-----|------------|------------|------------|
@@ -58,14 +62,6 @@
 | backup‑c | Grafana (config) | /etc/grafana/ | Datasources, dashboards, auth | rsync-safe |
 | backup‑c | Grafana (data) | /var/lib/grafana/ | Dashboard JSON, users, tokens | rsync-safe |
 
-
-
-
-
-
-## Task 1
-
-## Task 2
 
 ## Task 3
 
