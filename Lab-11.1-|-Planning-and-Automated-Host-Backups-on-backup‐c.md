@@ -86,10 +86,47 @@ Generated backup SSH key on the management machine
 
 <img width="628" height="798" alt="image" src="https://github.com/user-attachments/assets/eb616743-7116-4c28-9d2f-e0108943f414" />
 
+Generated the remaining keys on the database and app machines
+
+<img width="640" height="532" alt="image" src="https://github.com/user-attachments/assets/b08b2be7-6fb3-47ab-84e1-d0b22fe569b4" />
 
 ## Task 5
 
+Copied the SSH keys from the app, database and management machines into the backup machine
+
+<img width="640" height="742" alt="image" src="https://github.com/user-attachments/assets/1d9adb64-4a22-48f7-9b15-54673decfeeb" />
+
+Viewed authorized keys on the backup machine 
+
+<img width="640" height="169" alt="image" src="https://github.com/user-attachments/assets/4db27791-bf9b-49ef-8a5e-bf9bf038fefe" />
+
+Created `authorized_keys` file on the backup user's home directory
+
+<img width="640" height="85" alt="image" src="https://github.com/user-attachments/assets/917b3e80-c7fa-4b16-9155-bcf7418c3085" />
+
+Copied the mgmt-c, app-c, db-c keys from the `group-c` user's home directory on to the backup user's home directory on the backup machine.
+
+<img width="640" height="240" alt="image" src="https://github.com/user-attachments/assets/d64783a1-1a77-47f4-a53a-80ca0223ccfd" />
+
+Changed permissions of the backup user's `.ssh` directory
+
+<img width="640" height="64" alt="image" src="https://github.com/user-attachments/assets/c1550fb5-0c2a-4fb9-b79d-0962f5aaa3ee" />
+
+Tested login from the backup@backup-c on the app machine:
+
+<img width="640" height="64" alt="image" src="https://github.com/user-attachments/assets/8229f3de-d95f-453b-9a9a-2bbf69c7037a" />
+
+Got prompted for a password all though earlier the backup user 
+
+Formatted the keys in the backup user's `.ssh` directory to only allow access to the backup machine from just the other machines.
+
 ## Task 6
+
+- Created a temp file on management server
+- Tried to copy it to the backup but failed
+
+<img width="640" height="103" alt="image" src="https://github.com/user-attachments/assets/c242ac52-8b27-42ee-b5b9-44b1f2887198" />
+
 
 ## Task 7
 
