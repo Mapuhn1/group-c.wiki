@@ -30,14 +30,12 @@
   - nagios-nrpe
   - rsyslog
 
+## Inventory table
 
-2. What data does each service own
+| Host | Service |  Data path | Why it matters? | Tag |
+|-------|-----|------------|------------|
+| mgmt-c | Puppet | /etc/puppetlabs/ | Source of truth for config for the managed machines    | [rsync-safe]  |
 
-3. Where exactly does it live?
-
-4. How is it stored?
-
-5. Already backed up implicity?
 
 
 ## Task 1
