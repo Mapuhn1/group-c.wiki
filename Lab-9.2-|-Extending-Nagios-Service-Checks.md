@@ -31,6 +31,7 @@ Timestamp:
 
 - May 18th, 2026
   - 5:55PM - 6:40PM
+  - 6:58PM - 
 
 ## Configuration for running service checks
 
@@ -713,9 +714,18 @@ Struggled to write to log file because of permissions issues
 
 <img width="1517" height="179" alt="image" src="https://github.com/user-attachments/assets/962731c9-d52d-4054-91b3-62b8f4348184" />
 
+Ran the script as root by using `sudo`
+Log file successfully written to
 
+<img width="1426" height="191" alt="image" src="https://github.com/user-attachments/assets/8f564b1a-48fa-47ac-961d-1b20741070ee" />
 
+Added multi-directory monitoring
 
+<img width="793" height="661" alt="image" src="https://github.com/user-attachments/assets/3d29d7cf-5114-4e77-be8c-a010fd7dd334" />
+
+Manually tested script to monitor the `/home`, `/etc` and `/opt` directories
+
+<img width="894" height="214" alt="image" src="https://github.com/user-attachments/assets/182bdd11-486f-40ad-9b9d-d7cc2babf60b" />
 
 
 
