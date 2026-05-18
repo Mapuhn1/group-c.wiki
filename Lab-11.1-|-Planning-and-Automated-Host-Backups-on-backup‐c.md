@@ -82,6 +82,11 @@ Created the subdirectories
 
 ## Task 4
 
+Generated backup SSH key on the management machine
+
+<img width="628" height="798" alt="image" src="https://github.com/user-attachments/assets/eb616743-7116-4c28-9d2f-e0108943f414" />
+
+
 ## Task 5
 
 ## Task 6
