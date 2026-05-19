@@ -1,8 +1,3 @@
-Timestamp:
-
-- 19th May 2026
-  - 8:30AM - 2:30PM
-
 ## Task 1
 
 ### Host inventories
@@ -204,7 +199,24 @@ Tried copying a test file from the app machine but got a permissions error on th
 
 ## Task 7
 
+On management machine, created the backup directory under `usr/local/lib/backup`
+
+<img width="592" height="66" alt="image" src="https://github.com/user-attachments/assets/1f3997a1-fed1-46c6-8e3a-c68fe86c7621" />
+
+Created the script file using : `sudo nano /usr/local/lib/backup/rsync-to-backup.sh`
+
+Wrote the script 
+
+<img width="805" height="896" alt="image" src="https://github.com/user-attachments/assets/5e8f7b64-ca24-4f83-b99a-487a2d332839" />
+
+Set permissions so only root user can read, write and execute
+
+<img width="889" height="87" alt="image" src="https://github.com/user-attachments/assets/d8d71e15-4353-4986-84f7-2b73d44b5c7f" />
+
+
 ## Task 8
+
+
 
 ## Task 9
 
