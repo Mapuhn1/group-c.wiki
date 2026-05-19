@@ -178,6 +178,21 @@ Verified the file was received on the backup machine
 
 <img width="435" height="76" alt="image" src="https://github.com/user-attachments/assets/5c2b11bc-8060-42c5-b34b-71308d94a4b0" />
 
+Added to the `authorized_keys` file on the backup machine and added the `rsync` only keys
+
+<img width="933" height="49" alt="image" src="https://github.com/user-attachments/assets/c1e9f82c-25f8-4231-8ecc-35cc4949c8a6" />
+
+Modified the key entries to use the `--server flag`
+
+<img width="933" height="49" alt="image" src="https://github.com/user-attachments/assets/6085e952-4707-45e0-9e67-8aee04b5846e" />
+
+Successfully copied another test file from the management machine:
+
+<img width="514" height="108" alt="image" src="https://github.com/user-attachments/assets/3d8336e4-3009-4880-86ca-795a2517f8e1" />
+
+<img width="451" height="43" alt="image" src="https://github.com/user-attachments/assets/2cfcfae2-2fa7-4e24-b272-8eca8679852e" />
+
+
 
 
 ## Task 7
