@@ -214,6 +214,13 @@ Set permissions so only root user can read, write and execute
 
 <img width="889" height="87" alt="image" src="https://github.com/user-attachments/assets/d8d71e15-4353-4986-84f7-2b73d44b5c7f" />
 
+Ran the script, and encountered an error
+
+<img width="573" height="306" alt="image" src="https://github.com/user-attachments/assets/12c2cbbc-9eb4-47c6-9b3e-485025c5d602" />
+
+
+
+
 
 ## Task 8
 
