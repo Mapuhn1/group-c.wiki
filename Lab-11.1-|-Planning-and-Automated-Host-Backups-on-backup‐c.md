@@ -192,6 +192,8 @@ Successfully copied another test file from the management machine:
 
 <img width="451" height="43" alt="image" src="https://github.com/user-attachments/assets/2cfcfae2-2fa7-4e24-b272-8eca8679852e" />
 
+Tried copying a test file from the app machine but got a permissions error on the `/home/backup/app-c` subdirectory
+
 
 
 
