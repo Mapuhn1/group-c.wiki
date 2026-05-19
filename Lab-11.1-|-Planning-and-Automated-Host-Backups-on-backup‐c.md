@@ -47,21 +47,21 @@
 
 | Host(s) | Service |  Data path | Why it matters? | Tag |
 |-------|-----|------------|------------|------------|
-| (all) | Puppet | /etc/puppetlabs/ | Source of truth for config for all managed nodes | rsync-safe |
-| (all) | Rsyslog | /etc/rsyslog.d/ | Central logging rules | config-only |
-| db-c,app-c,backup-c | NRPE | /etc/nagios/nrpe.cfg | Monitoring agent config | config-only |
-| (all) | Node Exporter | /etc/node_exporter/ | Metrics exporter config | config-only |
-| (all) | UFW | /etc/ufw/ | Firewall rules | config-only |
-| (all) | Cron | /etc/cron.d/, /var/spool/cron/crontabs/ | Scheduled tasks for all services| config-only |
-| mgmt‑c | Nagios | /etc/nagios4/ | Monitoring definitions, commands, contacts | rsync-safe |
-| mgmt‑c | Apache | /etc/apache2/ | Required for Nagios UI and mgmt web services | config-only |
-| db‑c | MariaDB (config) | /etc/mysql/ | DB tuning, auth, bind-address | needs-special-handling |
-| db‑c | MariaDB (data) | /var/lib/mysql/ | Actual database content | needs-special-handling |
-| backup‑c | Prometheus (config) | /etc/prometheus/ | Scrape rules, alerting rules | config-only |
-| backup‑c | Prometheus (TSDB) | /var/lib/prometheus/ | Metrics history | tsdb-safe |
-| backup‑c | Prometheus (Rule files) | /usr/local/bin/prometheus/ | Config | tsdb-safe |
-| backup‑c | Grafana (config) | /etc/grafana/ | Datasources, dashboards, auth | rsync-safe |
-| backup‑c | Grafana (data) | /var/lib/grafana/ | Dashboard JSON, users, tokens | rsync-safe |
+| (all) | Puppet | `/etc/puppetlabs/` | Source of truth for config for all managed nodes | rsync-safe |
+| (all) | Rsyslog | `/etc/rsyslog.d/` | Central logging rules | config-only |
+| db-c,app-c,backup-c | NRPE | `/etc/nagios/nrpe.cfg` | Monitoring agent config | config-only |
+| (all) | Node Exporter | `/etc/node_exporter/` | Metrics exporter config | config-only |
+| (all) | UFW | `/etc/ufw/` | Firewall rules | config-only |
+| (all) | Cron | `/etc/cron.d/`, `/var/spool/cron/crontabs/` | Scheduled tasks for all services| config-only |
+| mgmt‑c | Nagios | `/etc/nagios4/` | Monitoring definitions, commands, contacts | rsync-safe |
+| mgmt‑c | Apache | `/etc/apache2/` | Required for Nagios UI and mgmt web services | config-only |
+| db‑c | MariaDB (config) | `/etc/mysql/` | DB tuning, auth, bind-address | needs-special-handling |
+| db‑c | MariaDB (data) | `/var/lib/mysql/` | Actual database content | needs-special-handling |
+| backup‑c | Prometheus (config) | `/etc/prometheus/` | Scrape rules, alerting rules | config-only |
+| backup‑c | Prometheus (TSDB) | `/var/lib/prometheus/` | Metrics history | tsdb-safe |
+| backup‑c | Prometheus (Rule files) | `/usr/local/bin/prometheus/` | Config | tsdb-safe |
+| backup‑c | Grafana (config) | `/etc/grafana/` | Datasources, dashboards, auth | rsync-safe |
+| backup‑c | Grafana (data) | `/var/lib/grafana/` | Dashboard JSON, users, tokens | rsync-safe |
 
 
 ## Task 3
