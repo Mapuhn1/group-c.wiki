@@ -127,6 +127,58 @@ Formatted the keys in the backup user's `.ssh` directory to only allow access to
 
 <img width="640" height="103" alt="image" src="https://github.com/user-attachments/assets/c242ac52-8b27-42ee-b5b9-44b1f2887198" />
 
+Removed old `root` key-pairs on the management, database and app machines
+
+<img width="1121" height="620" alt="image" src="https://github.com/user-attachments/assets/26f70dd7-e08f-4e76-ba6b-caef03c87a50" />
+
+Generated new SSH key pairs on the management, database and app machines
+
+```bash
+sudo ssh-keygen -t ed25519 -f /root/.ssh/id_ed25519_backup -C "root@mgmt-c-backup" -N ""
+```
+
+- Copied new public keys into the `authorized_keys` file in the `backup` user's home directory
+- Set permissions on the `.ssh` directory on the backup user's home directory
+
+<img width="540" height="193" alt="image" src="https://github.com/user-attachments/assets/c5df14f1-44ce-4204-837e-02af16b8f061" />
+
+Formatted new SSH keys
+
+<img width="750" height="55" alt="image" src="https://github.com/user-attachments/assets/3efa8554-3fb1-4526-8d1f-b2732dddf4fa" />
+
+Tried to `rsync` a file from the management machine onto the backup machine, but failed
+
+<img width="596" height="41" alt="image" src="https://github.com/user-attachments/assets/9056ae7f-4f2b-4362-b577-72ca4eeff120" />
+
+Created temporary password for `backups` user
+
+<img width="283" height="58" alt="image" src="https://github.com/user-attachments/assets/402b395a-d4ad-458d-9531-21a9c6dbdb40" />
+
+Generated SSH keys again using the `ssh-copy-id` command
+
+<img width="601" height="675" alt="image" src="https://github.com/user-attachments/assets/0a9677be-dfd7-4c18-99ec-84e26f607b52" />
+
+Verified keys showed up in the `/home/backup/.ssh/authorized_keys` file
+
+Reverted keys to old format
+
+Did a test `rsync` from the management machine and ran into a permissions problem with the `mgmt-c` directory on the backup user's home directory
+
+<img width="597" height="194" alt="image" src="https://github.com/user-attachments/assets/80be0f2e-34ad-4642-95b2-8078c8d60a1e" />
+
+Changed ownership of the `mgmt-c` directory to be owned by the `backup` user
+
+<img width="487" height="132" alt="image" src="https://github.com/user-attachments/assets/9f6cbf37-8ba9-42d0-abc8-f477c730badb" />
+
+Tested the `rsync` command again and file succesfully transferred
+
+<img width="598" height="132" alt="image" src="https://github.com/user-attachments/assets/b2740809-647d-4f3b-8bfc-b343f6f3f0a1" />
+
+Verified the file was received on the backup machine
+
+<img width="435" height="76" alt="image" src="https://github.com/user-attachments/assets/5c2b11bc-8060-42c5-b34b-71308d94a4b0" />
+
+
 
 ## Task 7
 
