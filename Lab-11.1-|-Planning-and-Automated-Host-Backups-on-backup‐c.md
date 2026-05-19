@@ -52,6 +52,7 @@
 | db-c,app-c,backup-c | NRPE | /etc/nagios/nrpe.cfg | Monitoring agent config | config-only |
 | (all) | Node Exporter | /etc/node_exporter/ | Metrics exporter config | config-only |
 | (all) | UFW | /etc/ufw/ | Firewall rules | config-only |
+| (all) | Cron | /etc/cron.d/, /var/spool/cron/crontabs/ | Scheduled tasks for all services| config-only |
 | mgmt‑c | Nagios | /etc/nagios4/ | Monitoring definitions, commands, contacts | rsync-safe |
 | mgmt‑c | Apache | /etc/apache2/ | Required for Nagios UI and mgmt web services | config-only |
 | db‑c | MariaDB (config) | /etc/mysql/ | DB tuning, auth, bind-address | needs-special-handling |
