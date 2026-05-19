@@ -55,7 +55,7 @@
 | (all) | Cron | `/etc/cron.d/`, `/var/spool/cron/crontabs/` | Scheduled tasks for all services| config-only |
 | mgmt‑c | Nagios | `/etc/nagios4/` | Monitoring definitions, commands, contacts | rsync-safe |
 | mgmt‑c | Apache | `/etc/apache2/` | Required for Nagios UI and mgmt web services | config-only |
-| db‑c | MariaDB (config) | `/etc/mysql/` | DB tuning, auth, bind-address | needs-special-handling |
+| db‑c | MariaDB (config) | `/etc/mysql/` | DB tuning, auth, bind-address | rsync-safe |
 | db‑c | MariaDB (data) | `/var/lib/mysql/` | Actual database content | needs-special-handling |
 | backup‑c | Prometheus (config) | `/etc/prometheus/` | Scrape rules, alerting rules | config-only |
 | backup‑c | Prometheus (TSDB) | `/var/lib/prometheus/` | Metrics history | tsdb-safe |
