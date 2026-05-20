@@ -274,12 +274,19 @@ Verified the backup of the database config was successful
 <img width="521" height="56" alt="image" src="https://github.com/user-attachments/assets/8de05202-dcd4-4902-9ca6-84236c793f00" />
 
 
-
 ## Task 8
 
+Wrote an exclude list
+ 
+<img width="703" height="218" alt="image" src="https://github.com/user-attachments/assets/fce33c34-3920-4c80-b8f3-2b06ec8f755d" />
 
 
 ## Task 9
+
+Wrote the backup `mgmt` script with designated services listed in the inventory table and made it executable : `sudo chmod +x /usr/local/bin/backup-mgmt-c.sh`
+
+<img width="668" height="430" alt="image" src="https://github.com/user-attachments/assets/414fb8a6-63df-43dd-85a3-76b1d7fd6f45" />
+
 
 ## Task 10
 
