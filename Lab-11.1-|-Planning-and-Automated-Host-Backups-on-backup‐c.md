@@ -195,8 +195,15 @@ Successfully copied another test file from the management machine:
 
 Tried copying a test file from the app machine but got a permissions error on the `/home/backup/app-c` subdirectory
 
+Modified authorized keys on backup to run from the dedicated host directories on the `backup` user's home directory
 
+<img width="534" height="53" alt="image" src="https://github.com/user-attachments/assets/0a8886e3-3855-4013-89f9-baed7596f5b3" />
 
+Copied another test file to the backup and verified it showed on the backup machine
+
+<img width="533" height="129" alt="image" src="https://github.com/user-attachments/assets/23d69538-5bf6-4f28-baaf-998841b1a0a7" />
+
+<img width="397" height="50" alt="image" src="https://github.com/user-attachments/assets/aa951868-d8d0-4c23-8265-1fbf4e31216b" />
 
 ## Task 7
 
@@ -218,7 +225,53 @@ Ran the script, and encountered an error
 
 <img width="573" height="306" alt="image" src="https://github.com/user-attachments/assets/12c2cbbc-9eb4-47c6-9b3e-485025c5d602" />
 
+Updated Link destination to be an absolute path, and updated sources
 
+<img width="528" height="266" alt="image" src="https://github.com/user-attachments/assets/6934493a-c972-432c-9510-df809165020d" />
+
+Removed the command restrictions
+
+<img width="508" height="105" alt="image" src="https://github.com/user-attachments/assets/2b83f8c5-cfd8-4407-931c-e7f113b970c2" />
+
+Tested the script again and the test file successfully copied to the backup machine.
+
+<img width="533" height="108" alt="image" src="https://github.com/user-attachments/assets/357f59f2-ce31-4232-94e9-e70a4f4f4576" />
+
+<img width="629" height="142" alt="image" src="https://github.com/user-attachments/assets/5aa6390c-cc37-42ed-9f84-d981a94ac3c9" />
+
+<img width="580" height="36" alt="image" src="https://github.com/user-attachments/assets/3a745592-a94e-4087-a8de-38bc38e337b2" />
+
+Tested the script manually and backed up the Puppet directories to the backup machine.
+
+<img width="513" height="263" alt="image" src="https://github.com/user-attachments/assets/8fc6fcee-e627-42e0-acfc-9ad8a6320e37" />
+
+Verified the Puppet directories showed up on the management folder on the backup machine.
+
+<img width="523" height="47" alt="image" src="https://github.com/user-attachments/assets/df3b9fa3-a924-4f05-b9f8-ba0511c34555" />
+
+Created the wrapper script directory on the database
+
+<img width="529" height="99" alt="image" src="https://github.com/user-attachments/assets/917e95a1-04ba-47bd-a9e5-c7490c3f6122" />
+
+Copied the wrapper script on the management machine over to the `group-c` home directory on the database machine.
+
+<img width="529" height="248" alt="image" src="https://github.com/user-attachments/assets/3f25c855-4409-4ec0-9db0-ea50dc92dc4f" />
+
+Moved the wrapper from the `group-c` home directory to the dedicated `/usr/local/lib/backup/` directory on the database machine
+
+<img width="529" height="100" alt="image" src="https://github.com/user-attachments/assets/891b0b49-673e-40c6-b8ab-22dcb092bd1a" />
+
+Changed the script to be executable
+
+<img width="415" height="196" alt="image" src="https://github.com/user-attachments/assets/70e84c8f-c4b0-498c-87ee-07a590bb9793" />
+
+Ran the backup script on the database machine
+
+<img width="457" height="330" alt="image" src="https://github.com/user-attachments/assets/4b3904d5-45b5-4ad1-911b-d4b5b3d582a6" />
+
+Verified the backup of the database config was successful
+
+<img width="521" height="56" alt="image" src="https://github.com/user-attachments/assets/8de05202-dcd4-4902-9ca6-84236c793f00" />
 
 
 
@@ -230,11 +283,35 @@ Ran the script, and encountered an error
 
 ## Task 10
 
+Created the Database backup to management script
+
+<img width="529" height="411" alt="image" src="https://github.com/user-attachments/assets/33b5a839-20ec-4e74-a951-597c53416777" />
+
+
+
 ## Task 11
 
 ## Task 12
 
 ## Task 13
+
+Created the module directory for the backups  
+
+<img width="527" height="53" alt="image" src="https://github.com/user-attachments/assets/f0ce89e6-7de6-4f98-9cee-8f7827d92b8f" />
+
+Setup the `init.pp` 
+
+<img width="525" height="156" alt="image" src="https://github.com/user-attachments/assets/1992702a-977a-436c-8ad0-faf7e664304b" />
+
+Setup the `common.pp`
+
+<img width="525" height="474" alt="image" src="https://github.com/user-attachments/assets/b00ecb46-faf1-4cff-8d4c-ba4abd6e594c" />
+
+Copied the shared wrapper to the files folder on the `backup` module
+
+<img width="525" height="64" alt="image" src="https://github.com/user-attachments/assets/f3e1935d-dd38-4f85-9ce3-71a05a5bc7aa" />
+
+
 
 ## Task 14
 
