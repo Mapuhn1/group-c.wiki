@@ -62,6 +62,64 @@ Had to update from free memory to used memory
 
 <img width="616" height="339" alt="image" src="https://github.com/user-attachments/assets/806d1f4e-62a3-418b-a48c-ac47ad251732" />
 
+Validated `rule1.yml`
+
+<img width="608" height="43" alt="image" src="https://github.com/user-attachments/assets/287901f1-1eed-452b-b59a-4cf82ac64811" />
+
+Verified the rules appeared on the Prometheus UI
+
+<img width="640" height="381" alt="image" src="https://github.com/user-attachments/assets/91cfd1b1-789f-46b0-9c86-c574928c0eaf" />
+
+Executed the `node_memory_used_percent` metric to obtain free memory in a percentage value
+
+Yet again I was still getting false negatives about memory usage
+
+<img width="640" height="381" alt="image" src="https://github.com/user-attachments/assets/c3458fbc-f84c-411e-93c8-75c44ebddab3" />
+
+Had to update the record rule `node_memory_used_percent` to use available memory
+
+<img width="482" height="63" alt="image" src="https://github.com/user-attachments/assets/ed4021ac-8289-4579-857b-19cfa1aec9c7" />
+
+Received a sharp graph drop as expected
+
+<img width="631" height="513" alt="image" src="https://github.com/user-attachments/assets/ead1e167-19b5-4011-b3f8-3a86d4fe34dc" />
+
+Verified Grafana displayed correct exported values from Node Exporter for the following metrics:
+- Total CPU Usage
+- RAM Usage
+- Swap Usage
+
+<img width="582" height="494" alt="image" src="https://github.com/user-attachments/assets/772c3bcf-ad60-45ae-85f9-0d9dc4a7cc17" />
+
+
+Raw values graphed on Prometheus UI:
+- Total CPU Usage
+<img width="633" height="478" alt="image" src="https://github.com/user-attachments/assets/af460b79-cd30-4d23-b498-968788a3d513" />
+
+- Total Memory Usage
+<img width="582" height="494" alt="image" src="https://github.com/user-attachments/assets/edcca069-f77b-4faa-a257-c5cf1514806a" />
+
+- Total Swap Usage
+<img width="582" height="494" alt="image" src="https://github.com/user-attachments/assets/3016ef82-8314-4835-b0f2-0fb982c5c1a0" />
+
+> **Note:** Swap usage is at 0% because it is actually at 0% used.
+
+## Deploying Prometheus and Node Exporter via Puppet
+
+Prometheus targets:
+- `backup-c`
+
+Node Exporter targets:
+- `mgmt-c`
+- `app-c`
+- `db-c`
+
+
+
+
+
+
+
 
 
 
