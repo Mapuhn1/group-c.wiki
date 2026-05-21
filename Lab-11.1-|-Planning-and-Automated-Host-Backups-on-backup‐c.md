@@ -274,6 +274,7 @@ Verified the backup of the database config was successful
 <img width="521" height="56" alt="image" src="https://github.com/user-attachments/assets/8de05202-dcd4-4902-9ca6-84236c793f00" />
 
 
+
 ## Task 8
 
 Wrote an exclude list
@@ -306,27 +307,47 @@ Created the module directory for the backups
 
 <img width="527" height="53" alt="image" src="https://github.com/user-attachments/assets/f0ce89e6-7de6-4f98-9cee-8f7827d92b8f" />
 
-Setup the `init.pp` 
-
-<img width="525" height="156" alt="image" src="https://github.com/user-attachments/assets/1992702a-977a-436c-8ad0-faf7e664304b" />
-
-Setup the `common.pp`
-
-<img width="525" height="474" alt="image" src="https://github.com/user-attachments/assets/b00ecb46-faf1-4cff-8d4c-ba4abd6e594c" />
-
 Copied the shared wrapper to the files folder on the `backup` module
 
 <img width="525" height="64" alt="image" src="https://github.com/user-attachments/assets/f3e1935d-dd38-4f85-9ce3-71a05a5bc7aa" />
 
+Initial draft of the `backup` module structure
 
+<img width="363" height="140" alt="image" src="https://github.com/user-attachments/assets/0bfced30-58ff-4454-9b77-1d3485a1474c" />
 
 ## Task 14
 
+Content for the `init.pp` manifest
+
+<img width="467" height="172" alt="image" src="https://github.com/user-attachments/assets/7b09023d-2cab-4ae2-8146-0c9d6ea5acaa" />
+
 ## Task 15
+
+Wrote the content for the `common.pp` manifest
+
+<img width="490" height="485" alt="image" src="https://github.com/user-attachments/assets/c55c7d0f-0009-4d95-a05a-eba1a0262193" />
 
 ## Task 16
 
+Wrote role-specific manifest for `mgmt-c`
+
+<img width="490" height="485" alt="image" src="https://github.com/user-attachments/assets/531d3d6b-aa78-47d7-ad97-a727e12ec60c" />
+
 ## Task 17
 
+<img width="365" height="155" alt="image" src="https://github.com/user-attachments/assets/f840ae0c-b47f-4bda-962a-edf6ac1c9307" />
+
 ## Task 18
+
+Verified the the crontab entry for the backup script was present
+
+<img width="539" height="89" alt="image" src="https://github.com/user-attachments/assets/ccfd07cc-f1b4-44a7-8b0a-beac97ccc5b2" />
+
+Performed a force run of the backup script, and verified the most recent Puppet backup appeared on the designated `mgmt-c` directory on the backup machine.
+
+<img width="889" height="789" alt="image" src="https://github.com/user-attachments/assets/69f25d11-6f26-4e4d-bedb-d302819f0103" />
+
+
+
+
 
