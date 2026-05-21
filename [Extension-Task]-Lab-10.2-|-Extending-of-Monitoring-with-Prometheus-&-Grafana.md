@@ -118,9 +118,7 @@ Created the Prometheus module directory
 
 <img width="444" height="53" alt="image" src="https://github.com/user-attachments/assets/580b2e39-c268-4dd1-a55e-f87fceac09e4" />
 
-Created the `init.pp` manifest
 
-<img width="434" height="158" alt="image" src="https://github.com/user-attachments/assets/423d4b23-0ae2-4920-ad3e-6cfb388f0be9" />
 
 
 
