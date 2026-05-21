@@ -291,7 +291,7 @@ Wrote the backup `mgmt` script with designated services listed in the inventory 
 
 ## Task 10
 
-Created the Database backup to management script
+Created the database backup script
 
 <img width="529" height="411" alt="image" src="https://github.com/user-attachments/assets/33b5a839-20ec-4e74-a951-597c53416777" />
 
