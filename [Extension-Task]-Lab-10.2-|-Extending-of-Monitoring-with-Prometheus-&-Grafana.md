@@ -119,6 +119,12 @@ Created the Prometheus module directory
 <img width="444" height="53" alt="image" src="https://github.com/user-attachments/assets/580b2e39-c268-4dd1-a55e-f87fceac09e4" />
 
 
+Created the Prometheus template file 
+
+<img width="662" height="504" alt="image" src="https://github.com/user-attachments/assets/13f2b51d-0def-49b0-8878-f7f7a35c5e27" />
+
+
+
 
 
 
