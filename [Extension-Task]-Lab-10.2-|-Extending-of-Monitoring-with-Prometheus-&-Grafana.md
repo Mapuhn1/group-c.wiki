@@ -133,6 +133,12 @@ Added `rule2.yml.erb` file in template directory
 
 <img width="619" height="339" alt="image" src="https://github.com/user-attachments/assets/b5b3db45-bc37-47a7-95d2-3c13757e34cf" />
 
+Updated `site.pp` to include Prometheus and Node Exporter deployment
+
+<img width="571" height="873" alt="image" src="https://github.com/user-attachments/assets/557db0a6-83c6-4495-90db-5130510a95a9" />
+
+
+
 
 
 
