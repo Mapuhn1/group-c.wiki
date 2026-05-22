@@ -137,6 +137,14 @@ Updated `site.pp` to include Prometheus and Node Exporter deployment
 
 <img width="471" height="673" alt="image" src="https://github.com/user-attachments/assets/557db0a6-83c6-4495-90db-5130510a95a9" />
 
+Tried running the agent on App machine but encountered an error 
+
+<img width="730" height="146" alt="image" src="https://github.com/user-attachments/assets/5b374162-8e52-40ec-9d38-148f4fae3a9f" />
+
+TBD
+
+
+
 
 
 
