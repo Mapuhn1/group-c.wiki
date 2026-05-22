@@ -119,12 +119,18 @@ Created the Prometheus module directory
 <img width="444" height="53" alt="image" src="https://github.com/user-attachments/assets/580b2e39-c268-4dd1-a55e-f87fceac09e4" />
 
 
-Created the Prometheus template file 
+Created the `prometheus.yml.erb` file in Prometheus template directory
 
 <img width="662" height="504" alt="image" src="https://github.com/user-attachments/assets/13f2b51d-0def-49b0-8878-f7f7a35c5e27" />
 
 
+Added `rule1.yml.erb` file in template directory
 
+<img width="716" height="504" alt="image" src="https://github.com/user-attachments/assets/7950d7af-0fbd-4a12-9873-2f07b1d17827" />
+
+Added `rule2.yml.erb` file in template directory
+
+<img width="819" height="439" alt="image" src="https://github.com/user-attachments/assets/b5b3db45-bc37-47a7-95d2-3c13757e34cf" />
 
 
 
