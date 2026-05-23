@@ -141,7 +141,13 @@ Tried running the agent on App machine but encountered an error
 
 <img width="730" height="146" alt="image" src="https://github.com/user-attachments/assets/5b374162-8e52-40ec-9d38-148f4fae3a9f" />
 
-TBD
+Updated the Prometheus class in `init.pp` to take parameters
+
+<img width="440" height="292" alt="image" src="https://github.com/user-attachments/assets/e0c97444-f105-4bc8-8ee9-e0b95dd0fd03" />
+
+Created a `server.pp` file within the manifests folder 
+
+<img width="666" height="316" alt="image" src="https://github.com/user-attachments/assets/be5cb494-7150-4614-a88a-ccc52b648afe" />
 
 
 
