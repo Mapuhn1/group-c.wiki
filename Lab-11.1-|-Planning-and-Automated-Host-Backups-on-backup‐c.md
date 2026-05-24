@@ -48,20 +48,21 @@
 | Host(s) | Service |  Data path | Why it matters? | Tag |
 |-------|-----|------------|------------|------------|
 | (all) | Puppet | `/etc/puppetlabs/` | Source of truth for config for all managed nodes | rsync-safe |
-| (all) | Rsyslog | `/etc/rsyslog.d/` | Central logging rules | config-only |
+| (all) | Rsyslog | `/etc/rsyslog.d/`, `/usr/lib/nagios/plugins/` | Central logging rules | config-only |
 | db-c,app-c,backup-c | NRPE | `/etc/nagios/nrpe.cfg` | Monitoring agent config | config-only |
-| (all) | Node Exporter | `/etc/node_exporter/` | Metrics exporter config | config-only |
+| (all) | Node Exporter | `/usr/local/bin/node_exporter` | Metrics exporter config | config-only |
 | (all) | UFW | `/etc/ufw/` | Firewall rules | config-only |
 | (all) | Cron | `/etc/cron.d/`, `/var/spool/cron/crontabs/` | Scheduled tasks for all services| config-only |
+| (all) | Systemd | `/etc/systemd/system` | Systemd config files | rsync-safe |
 | mgmt‑c | Nagios | `/etc/nagios4/` | Monitoring definitions, commands, contacts | rsync-safe |
 | mgmt‑c | Apache | `/etc/apache2/` | Required for Nagios UI and mgmt web services | config-only |
 | db‑c | MariaDB (config) | `/etc/mysql/` | DB tuning, auth, bind-address | rsync-safe |
 | db‑c | MariaDB (data) | `/var/lib/mysql/` | Actual database content | needs-special-handling |
-| backup‑c | Prometheus (config) | `/etc/prometheus/` | Scrape rules, alerting rules | config-only |
+| backup‑c | Prometheus (config) | `/usr/local/bin/prometheus/` | Scrape rules, alerting rules | config-only |
 | backup‑c | Prometheus (TSDB) | `/var/lib/prometheus/` | Metrics history | tsdb-safe |
 | backup‑c | Prometheus (Rule files) | `/usr/local/bin/prometheus/` | Config | tsdb-safe |
 | backup‑c | Grafana (config) | `/etc/grafana/` | Datasources, dashboards, auth | rsync-safe |
-| backup‑c | Grafana (data) | `/var/lib/grafana/` | Dashboard JSON, users, tokens | rsync-safe |
+| backup‑c | Grafana (data) | `/var/lib/grafana/` | Dashboard JSON, users, tokens | special-handling |
 
 
 ## Task 3
@@ -295,9 +296,22 @@ Created the database backup script
 
 <img width="529" height="411" alt="image" src="https://github.com/user-attachments/assets/33b5a839-20ec-4e74-a951-597c53416777" />
 
+Added the remaining `rsync-safe` backups to the database backup script ERB template 
+
+<img width="593" height="554" alt="image" src="https://github.com/user-attachments/assets/9ad21e34-2a4c-4c4f-a96c-41f32eb8c99b" />
+
+Created the app backup script ERB template for the app machine
+
+<img width="451" height="195" alt="image" src="https://github.com/user-attachments/assets/ff083c93-6022-4cb7-99b4-fc51e6c2e816" />
+
 
 
 ## Task 11
+
+Wrote the ERB template for the backup script for the backup machine.
+
+<img width="437" height="236" alt="image" src="https://github.com/user-attachments/assets/24eed1cb-ed0a-4bdb-a9a2-4ca8edd18e5e" />
+
 
 ## Task 12
 
@@ -333,7 +347,23 @@ Wrote role-specific manifest for `mgmt-c`
 
 <img width="490" height="485" alt="image" src="https://github.com/user-attachments/assets/531d3d6b-aa78-47d7-ad97-a727e12ec60c" />
 
+Created role-specific manifest for `app-c`
+
+<img width="407" height="287" alt="image" src="https://github.com/user-attachments/assets/edd07ea3-06df-4fef-bf8b-7c147ac556c8" />
+
+Created role-specific manifest for `db-c`
+
+<img width="407" height="287" alt="image" src="https://github.com/user-attachments/assets/60e77839-0ab3-4291-902e-6d398bdd3fdb" />
+
+Created role-specific manifest for `backup-c`
+
+<img width="407" height="287" alt="image" src="https://github.com/user-attachments/assets/9b69889f-4094-4c61-87b3-4a937fe00450" />
+
+
+
 ## Task 17
+
+Added a `backup` class for the management node
 
 <img width="365" height="155" alt="image" src="https://github.com/user-attachments/assets/f840ae0c-b47f-4bda-962a-edf6ac1c9307" />
 
@@ -347,7 +377,63 @@ Performed a force run of the backup script, and verified the most recent Puppet 
 
 <img width="889" height="789" alt="image" src="https://github.com/user-attachments/assets/69f25d11-6f26-4e4d-bedb-d302819f0103" />
 
+Listed the Backup Puppet module structure using the `tree` command
 
+<img width="368" height="219" alt="image" src="https://github.com/user-attachments/assets/c48dc7f1-5874-45ca-a887-44921425aadc" />
+
+Ran the Puppet agent, and got the previous Prometheus related error Hazel encountered
+
+<img width="590" height="328" alt="image" src="https://github.com/user-attachments/assets/436688a1-8486-4c17-b2e7-86609d1e95d1" />
+
+Local version of the backup management script not the same as the ERB template
+
+<img width="495" height="113" alt="image" src="https://github.com/user-attachments/assets/6d124015-e4da-448d-8371-6928f237d119" />
+
+Commented out Prometheus class declarations in the main `site.pp`
+
+<img width="554" height="464" alt="image" src="https://github.com/user-attachments/assets/0a8e8a7e-695b-4738-84fd-220d86352f83" />
+
+The Prometheus related error disappeared and the backup management script contents changed on Management machine
+
+<img width="676" height="324" alt="image" src="https://github.com/user-attachments/assets/aa88c565-583e-4543-9658-e59cc9340f67" />
+
+Verified local script contents actually changed.
+
+<img width="518" height="229" alt="image" src="https://github.com/user-attachments/assets/3084266b-1040-4930-957f-4db45ba8841f" />
+
+<img width="463" height="51" alt="image" src="https://github.com/user-attachments/assets/72866abc-1eb0-4f95-b246-6e8649b6d4ff" />
+
+Ran backup management script manually and successfully backed up to backup machine
+
+<img width="910" height="669" alt="image" src="https://github.com/user-attachments/assets/0117904b-f9ca-4798-835a-2b008c07521d" />
+
+Added the Backup class to the remaining nodes in the main `site.pp`
+
+<img width="520" height="614" alt="image" src="https://github.com/user-attachments/assets/1b35a3ca-1ad8-4350-b5d2-0528ba4ec0db" />
+
+Ran Puppet agent on the app machine, and verified the following files were created:
+- Exclude list
+- Rsync script for backing up to the backup machine
+- Backup script for the app machine
+
+<img width="577" height="160" alt="image" src="https://github.com/user-attachments/assets/4866fcb8-efd0-4d41-b646-dca3bda93865" />
+
+Manually ran the script on the app machine
+
+<img width="577" height="515" alt="image" src="https://github.com/user-attachments/assets/4d784572-dca2-4d1a-89b7-7863085f5145" />
+
+Verified the backup directories showed up on the backup machine
+
+<img width="298" height="40" alt="image" src="https://github.com/user-attachments/assets/af725556-0ae0-48ee-b633-581387d507f5" />
+
+Verified backup destinations per host showed up on the backup machine
+
+<img width="484" height="115" alt="image" src="https://github.com/user-attachments/assets/155e2f35-9b81-46d9-9dea-158ec6e97314" />
+
+Present Issues:
+- Some of the backed up directories, such as the `apache` directory on the database machine are empty as the Apache2 directory does not exist on the machine.
+
+- When backing up the backup machine, I get prompted for a password for the backup user each time as the specified private key in the `rsync` backup script doesn't exist.
 
 
 
