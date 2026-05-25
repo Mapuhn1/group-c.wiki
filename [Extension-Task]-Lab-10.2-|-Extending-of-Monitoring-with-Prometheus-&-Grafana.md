@@ -106,6 +106,8 @@ Raw values graphed on Prometheus UI:
 
 ## Deploying Prometheus and Node Exporter via Puppet
 
+### Deploying Prometheus
+
 Prometheus targets:
 - `backup-c`
 
@@ -161,9 +163,15 @@ Created a template file for the Prometheus `systemd` service file
 
 <img width="413" height="298" alt="image" src="https://github.com/user-attachments/assets/fc6efe82-edb8-4cc5-8b16-b74dffbc2ff9" />
 
+Linked the Puppet module to the backup node in the main `site.pp`
 
+<img width="224" height="116" alt="image" src="https://github.com/user-attachments/assets/6ca344fa-365b-480d-9b9e-8eb47ced49f9" />
 
+Manually tested agent on the management machine
 
+<img width="610" height="299" alt="image" src="https://github.com/user-attachments/assets/0facecdb-2774-45dc-84e7-20fd16118571" />
+
+### Deploying Node Exporter
 
 
 
