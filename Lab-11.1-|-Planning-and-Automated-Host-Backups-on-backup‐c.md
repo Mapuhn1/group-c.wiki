@@ -51,7 +51,7 @@
 | (all) | UFW | `/etc/ufw/` | Firewall rules | config-only |
 | (all) | Cron | `/etc/cron.d/`, `/var/spool/cron/crontabs/` | Scheduled tasks for all services| rsync-safe |
 | (all) | Systemd | `/etc/systemd/system` | Systemd config files | rsync-safe |
-| (all) | DNS | `/etc/resolv.conf` | DNS confiuration files | rsync-safe |
+| (all) | DNS | `/etc/resolv.conf` | DNS configuration files | rsync-safe |
 | db-c,app-c,backup-c | Backup machine SSH keys | `/etc/nagios/nrpe.cfg` | Using SSH keys for backing up to backup machine| rsync-safe |
 | mgmt‑c | Puppet | `/etc/puppetlabs/` | Source of truth for config for all managed nodes | rsync-safe |
 | mgmt‑c | Puppet | `/opt/puppetlabs` | Puppet binaries | rsync-safe |
