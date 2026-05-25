@@ -47,15 +47,15 @@
 
 | Host(s) | Service |  Data path | Why it matters? | Tag |
 |-------|-----|------------|------------|------------|
-| (all) | Puppet | `/etc/puppetlabs/` | Source of truth for config for all managed nodes | rsync-safe |
 | (all) | Rsyslog | `/etc/rsyslog.d/`, `/usr/lib/nagios/plugins/` | Central logging rules | rsync-safe |
-| (all) | Node Exporter | `/usr/local/bin/node_exporter` | Metrics exporter config | rsync-safe |
 | (all) | UFW | `/etc/ufw/` | Firewall rules | config-only |
 | (all) | Cron | `/etc/cron.d/`, `/var/spool/cron/crontabs/` | Scheduled tasks for all services| rsync-safe |
 | (all) | Systemd | `/etc/systemd/system` | Systemd config files | rsync-safe |
-| db-c,app-c,backup-c | NRPE | `/etc/nagios/nrpe.cfg` | Monitoring agent config | rsync-safe |
-| mgmt‑c | Nagios | `/etc/nagios4/` | Monitoring definitions, commands, contacts | rsync-safe |
-| mgmt‑c | Apache | `/etc/apache2/` | Required for Nagios UI and mgmt web services | rsync-safe |
+| (all) | DNS | `/etc/resolv.conf` | DNS confiuration files | rsync-safe |
+| db-c,app-c,backup-c | Backup machine SSH keys | `/etc/nagios/nrpe.cfg` | Using SSH keys for backing up to backup machine| rsync-safe |
+| mgmt‑c | Puppet | `/etc/puppetlabs/` | Source of truth for config for all managed nodes | rsync-safe |
+| mgmt‑c | Puppet | `/opt/puppetlabs` | Puppet binaries | rsync-safe |
+| mgmt‑c | Syslog | `/var/log/remote/` | Logs from remote machines | rsync-safe |
 | db‑c | MariaDB (config) | `/etc/mysql/` | DB tuning, auth, bind-address | rsync-safe |
 | db‑c | MariaDB (data) | `/var/lib/mysql/` | Actual database content | needs-special-handling |
 | backup‑c | Prometheus (config) | `/usr/local/bin/prometheus/` | Scrape rules, alerting rules | rsync-safe |
@@ -63,6 +63,7 @@
 | backup‑c | Prometheus (Rule files) | `/usr/local/bin/prometheus/` | Config | rsync-safe |
 | backup‑c | Grafana (config) | `/etc/grafana/` | Datasources, dashboards, auth | rsync-safe |
 | backup‑c | Grafana (data) | `/var/lib/grafana/` | Dashboard JSON, users, tokens | rsync-safe |
+| backup-c | Node Exporter | `/usr/local/bin/node_exporter` | Metrics exporter config | rsync-safe |
 
 
 ## Task 3
