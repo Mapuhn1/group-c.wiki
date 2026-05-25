@@ -29,7 +29,9 @@ Restarted MariaDB
 
 <img width="671" height="546" alt="image" src="https://github.com/user-attachments/assets/5a8ea2e3-c714-4994-bc7b-0b5a64595f06" />
 
+Recreated database user and the database again
 
+<img width="410" height="272" alt="image" src="https://github.com/user-attachments/assets/2705e020-06c1-4756-bbf4-0907e4660d7a" />
 
 ## Task 4: Install PHP 7.4 with all extensions OwnCloud requires
 
