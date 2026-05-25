@@ -211,6 +211,72 @@ The Node Exporter instance wasn't showing up for the management machine on the P
 
 <img width="954" height="415" alt="image" src="https://github.com/user-attachments/assets/5b5e8930-4a32-438d-b7bc-4443130b2d83" />
 
+Changed hostname to IP address for the management machine scrape target
+
+<img width="409" height="299" alt="image" src="https://github.com/user-attachments/assets/35bec914-3357-45ee-a2cc-97ef40514edc" />
+
+Had to change node exporter targets to an array
+
+<img width="445" height="267" alt="image" src="https://github.com/user-attachments/assets/a8526014-c813-492c-a034-c8cf96dcc880" />
+
+Verified the management machine appeared as a scrape config target
+
+<img width="757" height="323" alt="image" src="https://github.com/user-attachments/assets/244d426e-5a2a-4a2a-9e31-5902ab1a1db2" />
+
+<img width="916" height="421" alt="image" src="https://github.com/user-attachments/assets/e572ebaa-4efa-4b43-9013-5d40a0e5340a" />
+
+#### How to add a new node to Node Exporter
+
+- Login to the management machine
+- Go the main `site.pp` Puppet manifest and import the Node Exporter class into the node
+
+File location: `/etc/puppetlabs/code/environments/production/manifests/site.pp`
+
+<img width="268" height="178" alt="image" src="https://github.com/user-attachments/assets/a6743652-2ca9-449b-80ec-c2ec112a4311" />
+
+> **Note:** Add the `include node_exporter` directive within the node block to import the Node Exporter module
+
+<img width="268" height="178" alt="image" src="https://github.com/user-attachments/assets/ad01d4bb-5cab-4b1b-a6e8-6cbb9aa17409" />
+
+<img width="405" height="269" alt="image" src="https://github.com/user-attachments/assets/fe5d33fc-7c9d-4486-b502-7a580720e54e" />
+
+- Add the node as a scrape target within the main Prometheus `.yml` file
+File location: `/etc/puppetlabs/code/modules/prometheus/templates/prometheus.yml.erb`
+
+<img width="405" height="269" alt="image" src="https://github.com/user-attachments/assets/ee1d7cd6-0e01-4a27-bb4c-c3e9fc8e0853" />
+
+> **Note:** To add the host, specify the IP address and Node Exporter port: `9100`
+
+- Push the changes you have made to the Prometheus module by running the Puppet agent manually on the management machine by running: 
+
+```bash
+sudo puppet agent --no-daemonize --verbose --onetime
+```
+
+- Pull the changes on the new node you are setting up using the command:
+
+```bash
+sudo puppet agent -t
+```
+
+- Visit the Prometheus web UI on the backup machine to test if the new node has been added
+
+<img width="731" height="310" alt="image" src="https://github.com/user-attachments/assets/adaed8bd-c361-44e7-b439-1875c9211008" />
+
+- Check on Grafana as an extra check to see if the new node has appeared
+
+<img width="891" height="728" alt="image" src="https://github.com/user-attachments/assets/a564f998-9e92-432b-b839-2ddeacb6bae2" />
+
+
+
+
+
+
+
+
+
+
+
 
 
 
