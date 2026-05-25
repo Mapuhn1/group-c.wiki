@@ -1,5 +1,13 @@
 ## Task 1: Created a dedicated database and least-privilege user
 
+Logged into MYSQL database as root
+
+<img width="544" height="641" alt="image" src="https://github.com/user-attachments/assets/68489ccf-be75-4e0e-a534-b84eca1d4d12" />
+
+Created the database and the dedicated database user
+
+<img width="544" height="285" alt="image" src="https://github.com/user-attachments/assets/aba02ae0-086b-48e4-b0a9-acc1ed17f5a2" />
+
 ## Task 2: Make sure MariaDB listens for app-c, not just localhost
 
 ## Task 3: Prove app-c can reach the database before touching the web tier
