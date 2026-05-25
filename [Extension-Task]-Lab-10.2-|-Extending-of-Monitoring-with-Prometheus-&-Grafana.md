@@ -149,7 +149,17 @@ Created a `server.pp` file within the manifests folder
 
 <img width="666" height="316" alt="image" src="https://github.com/user-attachments/assets/be5cb494-7150-4614-a88a-ccc52b648afe" />
 
+Replaced the `server.pp` with a `server.pp` file to configure and start the Prometheus `systemd` service 
 
+<img width="413" height="298" alt="image" src="https://github.com/user-attachments/assets/9e82c894-9219-42b0-bd23-a7825f4ae0f0" />
+
+Changed the rule file paths in the Prometheus `.yml` ERB template
+
+<img width="413" height="298" alt="image" src="https://github.com/user-attachments/assets/aa6cb6e3-b922-40cc-b1cb-9ace039c549b" />
+
+Created a template file for the Prometheus `systemd` service file
+
+<img width="413" height="298" alt="image" src="https://github.com/user-attachments/assets/fc6efe82-edb8-4cc5-8b16-b74dffbc2ff9" />
 
 
 
