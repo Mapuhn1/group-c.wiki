@@ -26,9 +26,6 @@ backup@backup-c:/home/backup/$(hostname)/puppet/current/
 \ /etc/puppetlabs/code/
 ```
 
-
-
-
 ## mgmt-c
 
 ## app-c
