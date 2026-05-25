@@ -14,6 +14,8 @@ backup@backup-c:/home/backup/$(hostname)/<job>/<timestamp>/
 
 ## All machines
 
+## mgmt-c
+
 ### Puppet `/etc/puppetlabs`
 
 Puppet modules and environment config and Puppet `site.pp`
@@ -31,8 +33,6 @@ sudo rsync -avz --dry-run --numeric-ids
 backup@backup-c:/home/backup/$(hostname)/puppet/2026-05-20_23-01-07/
 \ /etc/puppetlabs/code/
 ```
-
-## mgmt-c
 
 ## app-c
 
