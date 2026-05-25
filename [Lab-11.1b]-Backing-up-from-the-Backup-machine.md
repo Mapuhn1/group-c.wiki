@@ -19,10 +19,16 @@ backup@backup-c:/home/backup/$(hostname)/<job>/<timestamp>/
 Puppet modules and environment config and Puppet `site.pp`
 
 ```bash
-## Run this on mgmt-c
+## Dry run the current backup
 sudo rsync -avz --dry-run --numeric-ids 
 -e "ssh -i /root/.ssh/id_ed25519_backup"     
 backup@backup-c:/home/backup/$(hostname)/puppet/current/
+\ /etc/puppetlabs/code/
+
+## Dry run from a specific timestamp
+sudo rsync -avz --dry-run --numeric-ids 
+-e "ssh -i /root/.ssh/id_ed25519_backup"     
+backup@backup-c:/home/backup/$(hostname)/puppet/2026-05-20_23-01-07/
 \ /etc/puppetlabs/code/
 ```
 
