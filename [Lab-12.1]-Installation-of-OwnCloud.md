@@ -10,6 +10,15 @@ Created the database and the dedicated database user
 
 ## Task 2: Make sure MariaDB listens for app-c, not just localhost
 
+Updated the bind address to db-c's private address
+
+<img width="393" height="31" alt="image" src="https://github.com/user-attachments/assets/c298fef4-ac97-4776-b4b2-fb4a021dfed6" />
+
+Restarted MariaDB
+
+<img width="551" height="21" alt="image" src="https://github.com/user-attachments/assets/725f1486-d5cd-4268-b73a-7033035a3da9" />
+
+
 ## Task 3: Prove app-c can reach the database before touching the web tier
 
 ## Task 4: Install PHP 7.4 with all extensions OwnCloud requires
