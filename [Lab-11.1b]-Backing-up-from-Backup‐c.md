@@ -1,0 +1,38 @@
+## Dry running backups
+
+Make sure to dry run host backups on per host before actually backing up. For example backing up `app-c` from `backup-c`. 
+
+```bash
+sudo rsync -avz --dry-run --numeric-ids 
+-e "ssh -i /root/.ssh/id_ed25519_backup"     
+backup@backup-c:/home/backup/$(hostname)/<job>/<timestamp>/
+\ <target_path>
+
+```
+> Replace <job> with specified job name for example `puppet`
+> Replace <timestamp> with `current` or timestamp such as `2026-05-20_23-01-07`
+
+## All machines
+
+### Puppet `/etc/puppetlabs`
+
+Puppet modules and environment config and Puppet `site.pp`
+
+```bash
+## Run this on mgmt-c
+sudo rsync -avz --dry-run --numeric-ids 
+-e "ssh -i /root/.ssh/id_ed25519_backup"     
+backup@backup-c:/home/backup/$(hostname)/puppet/current/
+\ /etc/puppetlabs/code/
+```
+
+
+
+
+## mgmt-c
+
+## app-c
+
+## db-c
+
+## backup-c
