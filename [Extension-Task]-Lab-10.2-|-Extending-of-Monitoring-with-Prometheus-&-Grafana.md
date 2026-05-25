@@ -193,6 +193,23 @@ Imported the Node Exporter module into the main `site.pp` to the backup node
 
 <img width="205" height="129" alt="image" src="https://github.com/user-attachments/assets/dd5b542f-fe47-404f-b85f-edeb7710ee35" />
 
+Deploying Node Exporter to the management machine
+
+Added the management node in the `prometheus.yml.erb` file
+
+<img width="460" height="304" alt="image" src="https://github.com/user-attachments/assets/41f75ec1-33f8-4fa1-9708-0dbf268ebba8" />
+
+Imported the Node Exporter module into the management node
+
+<img width="245" height="180" alt="image" src="https://github.com/user-attachments/assets/4e034e95-2b7c-4c88-8ae1-8e7639af1c69" />
+
+Manually tested the Puppet agent and verified the Node Exporter service was active on the management machine:
+
+<img width="469" height="501" alt="image" src="https://github.com/user-attachments/assets/df1ddfa9-8586-4df0-b09f-567df4d6fe4f" />
+
+The Node Exporter instance wasn't showing up for the management machine on the Prometheus web UI
+
+<img width="954" height="415" alt="image" src="https://github.com/user-attachments/assets/5b5e8930-4a32-438d-b7bc-4443130b2d83" />
 
 
 
