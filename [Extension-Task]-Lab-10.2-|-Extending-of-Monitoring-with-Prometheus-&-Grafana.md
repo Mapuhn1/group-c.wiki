@@ -173,6 +173,26 @@ Manually tested agent on the management machine
 
 ### Deploying Node Exporter
 
+Created the `init.pp`
+
+<img width="436" height="132" alt="image" src="https://github.com/user-attachments/assets/5f8ccb41-9340-45b4-b075-0e357c11d570" />
+
+Created the `install.pp`
+
+<img width="597" height="426" alt="image" src="https://github.com/user-attachments/assets/50a7f42e-78fe-46fd-9d9f-e2069e6a4458" />
+
+Created the `service.pp`
+
+<img width="597" height="426" alt="image" src="https://github.com/user-attachments/assets/2898709c-b732-4261-83fe-c2f8dcdc9d0a" />
+
+Created the ERB template for the Node Exporter `systemd` file
+
+<img width="498" height="210" alt="image" src="https://github.com/user-attachments/assets/87ccf582-8c2a-4ad0-9839-8f59ebf43852" />
+
+Imported the Node Exporter module into the main `site.pp` to the backup node
+
+<img width="205" height="129" alt="image" src="https://github.com/user-attachments/assets/dd5b542f-fe47-404f-b85f-edeb7710ee35" />
+
 
 
 
