@@ -21,6 +21,16 @@ Restarted MariaDB
 
 ## Task 3: Prove app-c can reach the database before touching the web tier
 
+- Installed MariaDB client on the app machine
+
+<img width="671" height="546" alt="image" src="https://github.com/user-attachments/assets/ed39d538-2a02-4268-9f69-b28bf90f57a1" />
+
+- Tested database connection from the app machine, connection was hanging
+
+<img width="671" height="546" alt="image" src="https://github.com/user-attachments/assets/5a8ea2e3-c714-4994-bc7b-0b5a64595f06" />
+
+
+
 ## Task 4: Install PHP 7.4 with all extensions OwnCloud requires
 
 ## Task 5: Adjust PHP memory, upload, and post limits for OwnCloud
