@@ -20,7 +20,14 @@ Checked the database directory on the backup machine
 
 <img width="844" height="288" alt="image" src="https://github.com/user-attachments/assets/d08baa8c-1cba-472e-90bd-c9ec35005a9e" />
 
+Applied the changes to the management machine and ran the puppet agent
 
+<img width="795" height="203" alt="image" src="https://github.com/user-attachments/assets/c98ae8c6-2853-4d6a-92b3-3957737690a9" />
+
+
+Ran the agent on the database machine and it received the changes 
+
+<img width="450" height="154" alt="image" src="https://github.com/user-attachments/assets/58961c2d-66d4-448c-8b34-2b69c51af1f3" />
 
 
 
