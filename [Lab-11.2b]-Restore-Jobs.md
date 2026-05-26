@@ -34,7 +34,7 @@ sudo rsync -avz --numeric-ids \
   -e "ssh -i /root/.ssh/id_ed25519_backup" \
   backup@backup-c:/home/backup/$(hostname)/<job>/<timestamp>/ \
   <target_path>/
-This will restore the backup snapshot into the target directory.
+## This will restore the backup snapshot into the target directory.
 ```
 
 # 🖥️ 3. Host‑Specific Examples
