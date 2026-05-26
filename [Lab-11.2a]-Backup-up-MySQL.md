@@ -12,7 +12,7 @@ Commented out the SQL things and put them in one line
 
 <img width="931" height="288" alt="image" src="https://github.com/user-attachments/assets/71237b85-45ae-477b-92ea-baff2156d385" />
 
-Tested it manually again and got some results and a wee error that --link-dest arg does not exist
+Tested it manually again and got some results and a wee error that --link-dest arg does not exist as expected on first run
 
 <img width="801" height="510" alt="image" src="https://github.com/user-attachments/assets/676c36d3-01d4-478c-b10b-76a29c416914" />
 
