@@ -125,12 +125,17 @@ sudo rsync -avz --numeric-ids \
 
 ## Restore drill: 27/05/2026
 
-- Performed a backup of the `/etc/hosts` file
-- Made a temporary directory `/tmp/hosts`
-- Verified the contents of the temp hosts file
-- Copied the contents of the temp hosts file to the actual hosts file
+- Performed a backup of the `/etc/hosts` file which created a temporary directory `/tmp/hosts`
 
-<img width="398" height="383" alt="image" src="https://github.com/user-attachments/assets/2b31c310-0c9a-4a1a-80e9-97c299f1d444" />
+<img width="383" height="99" alt="image" src="https://github.com/user-attachments/assets/bc355164-9b22-412d-9a37-5b0a1b505be0" />
+
+- Verified the contents of the temp hosts file
+
+<img width="373" height="189" alt="image" src="https://github.com/user-attachments/assets/5cbc5dc9-722b-4646-8721-5c9fd1ab5373" />
+
+- Copied the contents of the temp hosts file to the actual hosts file and printed its contents
+
+<img width="360" height="173" alt="image" src="https://github.com/user-attachments/assets/db4ba3c7-67b9-4bd4-af14-46318a7dd54b" />
 
 
 
