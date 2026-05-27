@@ -4,7 +4,7 @@ SSH'd into the app machine
 
 Before implementing SSL, OwnCloud is not secure (currently http)
 
-<img width="754" height="62" alt="image" src="https://github.com/user-attachments/assets/ce5e7c1b-6ea0-4904-b32d-dc5a4ea66c63" />
+<img width="654" height="62" alt="image" src="https://github.com/user-attachments/assets/ce5e7c1b-6ea0-4904-b32d-dc5a4ea66c63" />
 
 Installed Certbot (Let's Encrypt)
 - using this command `sudo apt install certbot python3-certbot-apache`
@@ -15,48 +15,48 @@ used the following command : `sudo apt install python3 python3-dev python3-venv 
 
 Got an error that puppet user did not exist 
 
-<img width="640" height="50" alt="image" src="https://github.com/user-attachments/assets/ea537101-2a70-4284-babe-79df6832a839" />
+<img width="540" height="50" alt="image" src="https://github.com/user-attachments/assets/ea537101-2a70-4284-babe-79df6832a839" />
 
 Added the missing puppet user using the following command :
 `sudo useradd -r -s /usr/sbin/nologin puppet`
 
 Had a missing directory error 
 
-<img width="928" height="61" alt="image" src="https://github.com/user-attachments/assets/06fb3647-cd6a-4a4d-9e51-121d6632d84c" /> 
+<img width="728" height="61" alt="image" src="https://github.com/user-attachments/assets/06fb3647-cd6a-4a4d-9e51-121d6632d84c" /> 
 
 So then created that missing directory using the following command: `sudo mkdir -p /usr/share/puppet/modules`
 
 Ran this and the alias was created 
 
-<img width="929" height="132" alt="image" src="https://github.com/user-attachments/assets/0c477e4c-1507-45c6-9256-7557f2896d4c" />
+<img width="629" height="132" alt="image" src="https://github.com/user-attachments/assets/0c477e4c-1507-45c6-9256-7557f2896d4c" />
 
 Ran CertBot
 
-<img width="741" height="95" alt="image" src="https://github.com/user-attachments/assets/5353766c-0d18-45a5-be79-bed974ce5058" />
+<img width="541" height="95" alt="image" src="https://github.com/user-attachments/assets/5353766c-0d18-45a5-be79-bed974ce5058" />
 
 Registered my email address and followed the prompts 
 
-<img width="701" height="192" alt="image" src="https://github.com/user-attachments/assets/db62f48b-bebc-4ed9-a2fd-254d049ed495" />
+<img width="501" height="192" alt="image" src="https://github.com/user-attachments/assets/db62f48b-bebc-4ed9-a2fd-254d049ed495" />
 
 Certificate was successfully deployed 
 
-<img width="933" height="92" alt="image" src="https://github.com/user-attachments/assets/3143d6c0-f8b4-4af3-a21b-948e0c68103e" />
+<img width="633" height="92" alt="image" src="https://github.com/user-attachments/assets/3143d6c0-f8b4-4af3-a21b-948e0c68103e" />
 
 Checked the web server and was successfully applied
 
-<img width="779" height="426" alt="image" src="https://github.com/user-attachments/assets/8d818e26-a2ec-4b5c-912b-61ccef92d625" />
+<img width="579" height="326" alt="image" src="https://github.com/user-attachments/assets/8d818e26-a2ec-4b5c-912b-61ccef92d625" />
 
 Viewed teh certificate
 
-<img width="684" height="608" alt="image" src="https://github.com/user-attachments/assets/05a686e8-feec-414b-b016-6f240d998c59" />
+<img width="484" height="408" alt="image" src="https://github.com/user-attachments/assets/05a686e8-feec-414b-b016-6f240d998c59" />
 
 Tested browser compatablity
 
-<img width="570" height="397" alt="image" src="https://github.com/user-attachments/assets/dfd4d97b-741d-401d-a80d-ef70e476c63b" />
+<img width="370" height="197" alt="image" src="https://github.com/user-attachments/assets/dfd4d97b-741d-401d-a80d-ef70e476c63b" />
 
 On IOS
 
-<img width="570" height="397" alt="image" src="https://github.com/user-attachments/assets/a1d8a221-0be9-45cf-8b89-909f5b9a463a" />
+<img width="890" height="1896" alt="Image (16)" src="https://github.com/user-attachments/assets/96ec88f2-641d-436b-a854-4ef3f587f75d" />
 
 
 
