@@ -58,7 +58,7 @@ Tested browser compatablity
 
 On IOS
 
-<img width="890" height="1896" alt="Image (16)" src="https://github.com/user-attachments/assets/96ec88f2-641d-436b-a854-4ef3f587f75d" />
+<img width="690" height="696" alt="Image (16)" src="https://github.com/user-attachments/assets/96ec88f2-641d-436b-a854-4ef3f587f75d" />
 
 
 
