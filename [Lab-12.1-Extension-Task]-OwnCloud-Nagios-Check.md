@@ -38,6 +38,9 @@ Still get a 400 bad request error
 
 <img width="1414" height="247" alt="image" src="https://github.com/user-attachments/assets/61cd5bf2-4887-4c4f-a13f-ed26fab57662" />
 
+Restarted Nagios and got an HTTP 200 OK response.
+
+<img width="1414" height="247" alt="image" src="https://github.com/user-attachments/assets/9513ebbd-87cb-4bbd-9936-9dac57fd01e5" />
 
 
 
