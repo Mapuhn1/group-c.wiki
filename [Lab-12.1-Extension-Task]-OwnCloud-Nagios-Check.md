@@ -42,7 +42,16 @@ Restarted Nagios and got an HTTP 200 OK response.
 
 <img width="1414" height="247" alt="image" src="https://github.com/user-attachments/assets/9513ebbd-87cb-4bbd-9936-9dac57fd01e5" />
 
+Noticed I had an OwnCloud error on the management machine, which wasn't meant to happen. This was because I added the OwnCloud check to the `web-servers` group which consists of both `mgmt-c` and `app-c`
 
+<img width="1414" height="233" alt="image" src="https://github.com/user-attachments/assets/922c6ff5-5802-4809-8cd1-eda3e54afe83" />
 
+Added an app server hostgroup
+
+<img width="327" height="84" alt="image" src="https://github.com/user-attachments/assets/f8e3a606-49bd-4b4d-b19a-37dae6fa1b9a" />
+
+Verified OwnCloud management check disappeared
+
+<img width="408" height="214" alt="image" src="https://github.com/user-attachments/assets/d1d66655-e1b4-4bf7-92ef-0c53dbdc0f15" />
 
 
