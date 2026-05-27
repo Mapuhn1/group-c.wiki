@@ -1,3 +1,5 @@
+Timestamp : 10:16 - 11:50
+
 SSH'd into the app machine 
 
 <img width="396" height="123" alt="image" src="https://github.com/user-attachments/assets/62f833f8-6960-4712-b658-43fbe11e9204" />
