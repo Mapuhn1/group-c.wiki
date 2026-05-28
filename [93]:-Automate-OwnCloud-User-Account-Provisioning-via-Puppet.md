@@ -130,6 +130,33 @@ Had to update the logic flow of the user getting created, and then password rese
 
 <img width="449" height="339" alt="image" src="https://github.com/user-attachments/assets/8b114d34-79fe-405d-8d5d-30ede57b85b9" />
 
+ChatGPT suggested I use `settings force_password_change` instead
+
+<img width="411" height="160" alt="image" src="https://github.com/user-attachments/assets/15e0ba50-b00c-4f30-8eef-e438d949d69e" />
+
+Still got problems with the script and still couldn't get the password reset upon first login
+
+<img width="645" height="562" alt="image" src="https://github.com/user-attachments/assets/d1ecfc93-97bb-4003-862f-9fb6e02c9c8d" />
+
+Used `user:expire-password` instead
+
+<img width="491" height="166" alt="image" src="https://github.com/user-attachments/assets/2e973108-59e6-4760-b015-b39d91416a6b" />
+
+After a bit of research, it looks like the version of OwnCloud doesn't support resetting passwords upon first user login.
+
+<img width="512" height="455" alt="image" src="https://github.com/user-attachments/assets/a50e433b-0b54-4085-a270-183487aba941" />
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
