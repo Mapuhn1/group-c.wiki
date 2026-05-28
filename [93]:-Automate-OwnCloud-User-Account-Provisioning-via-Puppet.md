@@ -1,4 +1,5 @@
-Time Stamp: 28th May 2026 09:39AM - 1:00PM
+Time Stamp: 28th May 2026 09:39AM - 1:00PM, 8:10PM - 9:08PM
+
 
 State of Owncloud before creating the users:
 
