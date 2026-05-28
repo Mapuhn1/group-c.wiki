@@ -1,3 +1,5 @@
+Time Stamp: 28th May 2026 09:39AM - 1:00PM
+
 State of Owncloud before creating the users:
 
 <img width="946" height="142" alt="image" src="https://github.com/user-attachments/assets/491e5faf-f9bb-469c-9360-2993dcaaee89" />
