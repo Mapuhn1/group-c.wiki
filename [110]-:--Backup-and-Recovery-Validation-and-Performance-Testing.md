@@ -161,6 +161,16 @@ T_done = Tue Jun  2 12:10:26 UTC 2026
 
 RTO = T_done - T_start
 
+## Metrics Table
+
+> Update Drills 2 & 3 and MTTR once complete. Adjust target RPO/RTO to match your lab 11.1 plan if different.
+
+| Service | Target RPO | Measured RPO | RPO Pass/Fail | Target RTO| D1 RTO | D2 RTO | D3 RTO | MTTR | RTO Pass/Fail|
+|---|---|---|---|---|---|---|--- |---|---|
+| Host config (mgmt-c) | 7 days | ~6 d 16 h 25 min | ✅ PASS | 15 min | 5 min 1 sec | | | pending | pending |
+| MariaDB (db-c) | 24 hrs | 5 hrs 39 min | ✅ PASS | 15 min | 3 min 31 sec | | | pending | pending |
+
+---
 
 ## Expected vs Actual
 
@@ -179,3 +189,14 @@ The snapshot was ~6 d 16 h old at drill time — only ~7.5 hours inside the 7-da
 `mariadb-server` was not pre-installed on `backup-c`, requiring an `apt install` during the incident window. In a real outage this adds unplanned time and requires internet access. Mitigation: provision recovery dependencies via Puppet and add a runbook pre-flight step to verify packages before starting.
 
 ---
+
+## Recommendations
+
+| # | Recommendation | Effort |
+|---|---|---|
+| 1 | Move host config rsync to daily via Puppet cron | Low |
+| 2 | Add Nagios staleness alert for backup `current/` symlink age | Medium |
+| 3 | Pre-install `mariadb-client` on `backup-c` via Puppet | Low |
+| 4 | Add pre-flight dependency check to MariaDB restore runbook | Low |
+| 5 | Recalculate MTTR and update metrics table after Drills 2 & 3 | Low |
+
