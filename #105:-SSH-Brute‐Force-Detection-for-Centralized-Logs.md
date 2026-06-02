@@ -157,4 +157,6 @@ Hostname | Used to determine how many unique hosts were targeted by a single sou
 
 <img width="596" height="85" alt="image" src="https://github.com/user-attachments/assets/b50d38ff-dbf7-4d7f-8923-60ec4fd6e954" />
 
+Link to plugin script:
 
+https://github.com/Mapuhn1/group-c/blob/main/Puppet/modules/nagios/files/check_ssh_bruteforce.sh
