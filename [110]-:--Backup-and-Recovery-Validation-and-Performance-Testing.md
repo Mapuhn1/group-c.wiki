@@ -163,7 +163,7 @@ RTO = T_done - T_start
 
 ## Metrics Table
 
-> Update Drills 2 & 3 and MTTR once complete. Adjust target RPO/RTO to match your lab 11.1 plan if different.
+> Update Drills 2 & 3 and MTTR once complete TBD
 
 | Service | Target RPO | Measured RPO | RPO Pass/Fail | Target RTO| D1 RTO | D2 RTO | D3 RTO | MTTR | RTO Pass/Fail|
 |---|---|---|---|---|---|---|--- |---|---|
