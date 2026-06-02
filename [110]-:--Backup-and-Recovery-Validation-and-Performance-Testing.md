@@ -162,3 +162,20 @@ T_done = Tue Jun  2 12:10:26 UTC 2026
 RTO = T_done - T_start
 
 
+## Expected vs Actual
+
+**Host config:** RPO target was met — the ~6 d 16 h snapshot age fell within the 7-day window, though only just. Recovery was straightforward: rsync over SSH, stage to `/var/tmp/restore-test/`, copy into place, Nagios green in 5 minutes. The main gap was that the backup hadn't refreshed since May 26, putting it close to the RPO ceiling. A few hours later it may have breached.
+
+**MariaDB:** The 06:00 daily dump gave a measured RPO of 5 h 39 min — well within 24 hours. The 2.5 MB dump imported cleanly, all user databases and OwnCloud data were confirmed restored. RTO of 3 min 31 sec was faster than expected. The only unplanned step was installing `mariadb-server` on `backup-c` mid-drill — the runbook should include a pre-flight dependency check.
+
+---
+
+## Risks and Weaknesses
+
+**1. Host config cadence is close to the RPO limit**
+The snapshot was ~6 d 16 h old at drill time — only ~7.5 hours inside the 7-day target. A failure shortly before the next run would breach RPO. Mitigation: move to daily rsync and add a Nagios check alerting if `current/` is older than 25 hours.
+
+**2. Recovery host had missing dependencies**
+`mariadb-server` was not pre-installed on `backup-c`, requiring an `apt install` during the incident window. In a real outage this adds unplanned time and requires internet access. Mitigation: provision recovery dependencies via Puppet and add a runbook pre-flight step to verify packages before starting.
+
+---
