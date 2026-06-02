@@ -23,3 +23,36 @@ Gives administrators time to investigate before escalation.
 
 ### Critical Threshold: 15 Failed Attempts
 
+I have chosen this threshold as it meets the requirements for this ticket
+
+## Aggregation method across hosts
+
+All SSH login failures will be aggregated via the source IP address of each host, this essentially means each failure is treated as a single incident.
+
+## Log parsing approach and assumptions
+
+The remote logs will be parsed from the `/var/log/remote/<hostname>/sshd.log` log file on the management server by the custom plugin.
+
+The plugin script will scan for log entries that indicate failed password attempts from certain users.
+
+Field | Purpose
+-- | --
+Timestamp | Used to determine whether the event occurred within the configured monitoring window.
+Source IP Address | Used to identify the origin of the failed login attempts and aggregate activity across hosts.
+Hostname | Used to determine how many unique hosts were targeted by a single source IP.
+
+
+
+## Deliverables
+
+- check_ssh_bruteforce.sh
+- Nagios config snippets (commands.cfg, services.cfg)
+- 1-page design note (logic + thresholds + assumptions)
+
+Evidence:
+CLI execution output
+Nagios WARNING/CRITICAL screenshots
+
+Slack alert (triggered via Nagios)
+
+Proof of cooldown / no false positive
