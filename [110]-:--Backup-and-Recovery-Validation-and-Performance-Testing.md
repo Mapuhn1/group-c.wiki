@@ -71,6 +71,8 @@ T_done: Tue Jun 2 11:29:40 UTC 2026 — cleanup:
 
 <img width="792" height="62" alt="image" src="https://github.com/user-attachments/assets/db5a4cb4-57fc-441f-97d8-cce8f828ecdf" />
 
+**Drill 1 Summary**
+
 | Field | Value |
 |---|---|
 | T0 | Tue Jun 2 11:02:27 UTC 2026 |
@@ -111,6 +113,8 @@ Agent healthy:
 
 <img width="660" height="112" alt="image" src="https://github.com/user-attachments/assets/b1108d1b-c7e9-4958-b5b0-f08214579761" />
 
+**Drill 2 Summary**
+
 | Field | Value |
 |---|---|
 | Operator | |
@@ -124,7 +128,7 @@ Agent healthy:
 | RPO | 1 hr 32 min 13 sec |
 | Post-flight | Nagios agent healthy ✅ |
 
-**Drill 3**
+**Drill 3 Summary**
 
 | Field | Value |
 |---|---|
