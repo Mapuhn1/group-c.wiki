@@ -91,7 +91,7 @@ T_done: Tue Jun 2 11:29:40 UTC 2026 — cleanup:
 | T_done | Tue Jun 2 11:29:40 UTC 2026 |
 | RTO | 5 min 1 sec |
 | RPO | ~6 d 16 h 25 min |
-| Post-flight | Nagios agent healthy ✅ |
+| Post-flight | Nagios agent healthy  |
 
 ---
 
@@ -134,7 +134,7 @@ Agent healthy:
 | T_done | Wed Jun 3 03:07:14 UTC 2026 |
 | RTO | 3 min 12 sec |
 | RPO | 2 hrs 54 min 57 sec |
-| Post-flight | Nagios agent healthy ✅ |
+| Post-flight | Nagios agent healthy  |
 
 ---
 
@@ -151,7 +151,7 @@ Agent healthy:
 | T_done | Wed Jun 3 08:26:22 UTC 2026 |
 | RTO | 3 min 17 sec |
 | RPO | 2 hrs 13 min |
-| Post-flight | Nagios agent healthy ✅ |
+| Post-flight | Nagios agent healthy  |
 
 ---
 
@@ -228,7 +228,7 @@ T_done: Tue Jun 2 12:10:26 UTC 2026
 | T_done | Tue Jun 2 12:10:26 UTC 2026 |
 | RTO | 3 min 31 sec |
 | RPO | 5 hrs 39 min |
-| Post-flight | SHOW DATABASES confirmed, OwnCloud data verified ✅ |
+| Post-flight | SHOW DATABASES confirmed, OwnCloud data verified  |
 
 ---
 
@@ -249,7 +249,7 @@ Drills 2 and 3 follow the same procedure as Drill 1 — confirm clean instance, 
 | T_done | Wed Jun 3 03:41:18 UTC 2026 |
 | RTO | 3 min 23 sec |
 | RPO | 3 hrs 30 min |
-| Post-flight | SHOW DATABASES confirmed, OwnCloud data verified ✅ |
+| Post-flight | SHOW DATABASES confirmed, OwnCloud data verified  |
 
 **Drill 3 Summary**
 
@@ -264,7 +264,7 @@ Drills 2 and 3 follow the same procedure as Drill 1 — confirm clean instance, 
 | T_done | Wed Jun 3 09:15:51 UTC 2026 |
 | RTO | 3 min 21 sec |
 | RPO | 3 hrs 5 min |
-| Post-flight | SHOW DATABASES confirmed, OwnCloud data verified ✅ |
+| Post-flight | SHOW DATABASES confirmed, OwnCloud data verified  |
 
 ---
 
@@ -272,8 +272,8 @@ Drills 2 and 3 follow the same procedure as Drill 1 — confirm clean instance, 
 
 | Service | Target RPO | Worst Measured RPO | RPO Pass/Fail | Target RTO | D1 RTO | D2 RTO | D3 RTO | MTTR | RTO Pass/Fail |
 |---|---|---|---|---|---|---|---|---|---|
-| Host config (mgmt-c) | 7 days | ~6 d 16 h 25 min | ✅ PASS | 15 min | 5 min 1 sec | 3 min 12 sec | 3 min 17 sec | 3 min 50 sec | ✅ PASS |
-| MariaDB (db-c) | 24 hrs | 5 hrs 39 min | ✅ PASS | 15 min | 3 min 31 sec | 3 min 23 sec | 3 min 21 sec | 3 min 25 sec | ✅ PASS |
+| Host config (mgmt-c) | 7 days | ~6 d 16 h 25 min |  PASS | 15 min | 5 min 1 sec | 3 min 12 sec | 3 min 17 sec | 3 min 50 sec | ✅ PASS |
+| MariaDB (db-c) | 24 hrs | 5 hrs 39 min |  PASS | 15 min | 3 min 31 sec | 3 min 23 sec | 3 min 21 sec | 3 min 25 sec | ✅ PASS |
 
 *MTTR = (D1 RTO + D2 RTO + D3 RTO) / 3*
 
