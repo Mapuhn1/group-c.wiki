@@ -7,7 +7,7 @@
 - **Drills:** Minimum 3 per service, spaced across at least 6 hours
 - **Recovery target:** Host config staged to `/var/tmp/restore-test/` on mgmt-c; MariaDB restored on `backup-c` against a clean instance — never over live data
 - **Success criteria:** Post-flight check passes and restored data matches backup timestamp
-- **Operators:** Both team members must operate at least one drill each
+- **Operators:** One team me
 
 ---
 
@@ -278,6 +278,9 @@ Drills 2 and 3 follow the same procedure as Drill 1 — confirm clean instance, 
 *MTTR = (D1 RTO + D2 RTO + D3 RTO) / 3*
 
 ---
+
+> [!NOTE]
+OwnCloud recovery is covered by the MariaDB drills. The all-databases dump includes the OwnCloud database and was confirmed restored. No separate file-data backup was set up in lab 11.2 as no user file uploads were in scope.
 
 ## Expected vs Actual
 
