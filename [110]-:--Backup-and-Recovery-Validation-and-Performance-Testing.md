@@ -71,6 +71,8 @@ T_done: Tue Jun 2 11:29:40 UTC 2026 — cleanup:
 
 <img width="792" height="62" alt="image" src="https://github.com/user-attachments/assets/db5a4cb4-57fc-441f-97d8-cce8f828ecdf" />
 
+---
+
 **Drill 1 Summary**
 
 | Field | Value |
@@ -128,6 +130,7 @@ Agent healthy:
 | RPO | 1 hr 32 min 13 sec |
 | Post-flight | Nagios agent healthy ✅ |
 
+---
 **Drill 3 Summary**
 
 | Field | Value |
