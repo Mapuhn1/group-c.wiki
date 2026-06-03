@@ -7,7 +7,7 @@
 - **Drills:** Minimum 3 per service, spaced across at least 6 hours
 - **Recovery target:** Host config staged to `/var/tmp/restore-test/` on mgmt-c; MariaDB restored on `backup-c` against a clean instance — never over live data
 - **Success criteria:** Post-flight check passes and restored data matches backup timestamp
-- **Operators:** One team me
+- **Operators:** One team operator due to team availability constraints
 
 ---
 
