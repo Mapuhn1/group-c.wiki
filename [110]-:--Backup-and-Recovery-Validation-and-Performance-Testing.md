@@ -1,13 +1,3 @@
-## Backup and Recovery Summary
-
-**Host configuration (mgmt-c)**
-Host configuration is backed up via a daily rsync snapshot of `/etc` on `mgmt-c`. The rsync wrapper script runs as the `backup` user over SSH (key-authenticated), writing to `backup-c:/home/backup/mgmt-c/hosts/current/`. Hard-link snapshots preserve point-in-time copies without duplicating unchanged files. To restore, an operator rsyncs the desired snapshot back to a staging directory on `mgmt-c` (e.g. `/var/tmp/restore-test/`), inspects the file, then copies it into place with `sudo cp`.
-
-**MariaDB (db-c)**
-MariaDB is backed up via a nightly `mysqldump --all-databases` logical dump running at 06:00 on `db-c`. The resulting `.sql` file is transferred to `backup-c:/home/backup/db-c/mariadb-data/current/` and retained with a datestamped filename. To restore, the dump is copied locally to `/tmp/` on the recovery host and replayed with `mysql < dump.sql` against a clean MariaDB instance. The dump includes the OwnCloud database — OwnCloud data recovery is covered by these drills.
-
----
-
 ## Test Methodology
 
 - **Services:** Host config (mgmt-c), MariaDB (db-c) including OwnCloud DB
