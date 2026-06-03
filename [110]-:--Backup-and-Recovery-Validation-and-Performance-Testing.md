@@ -1,7 +1,7 @@
 ## Test Methodology
 
 - **Services:** Host config (mgmt-c), MariaDB (db-c) including OwnCloud DB
-- **Drills:** Minimum 3 per service, spaced across at least 4 hours
+- **Drills:** Minimum 3 per service, spaced across at least 6 hours
 - **Recovery target:** Host config staged to `/var/tmp/restore-test/` on mgmt-c; MariaDB restored on `backup-c` against a clean instance — never over live data
 - **Success criteria:** Post-flight check passes and restored data matches backup timestamp
 - **Operators:** Both team members must operate at least one drill each
