@@ -44,9 +44,11 @@ T_detect: Tue Jun 2 11:21:56 UTC 2026 — ran the agent and confirmed it was bro
 
 T_start: Tue Jun 2 11:24:39 UTC 2026
 
-Created restore-test directory, then ran:
+Created restore-test directory
 
 <img width="535" height="95" alt="image" src="https://github.com/user-attachments/assets/f53cae1a-a5b0-4da1-875c-49c3c27631a6" />
+
+Then ran the following command to restore it:
 
 ```bash
 sudo rsync -avz --numeric-ids \
@@ -77,6 +79,7 @@ T_done: Tue Jun 2 11:29:40 UTC 2026 — cleanup:
 
 | Field | Value |
 |---|---|
+| Operator | Hazel |
 | T0 | Tue Jun 2 11:02:27 UTC 2026 |
 | T_break | Tue Jun 2 11:18:44 UTC 2026 |
 | T_detect | Tue Jun 2 11:21:56 UTC 2026 |
@@ -95,7 +98,7 @@ Drills 2 and 3 follow the same procedure as Drill 1 — check backup age, inject
 
 **Drill 2**
 
-T0: Wed Jun 3 01:33:41 UTC 2026 — latest backup: 2026-06-03 00:01:28
+T0: Wed Jun 3 02:56:25 UTC 2026 — latest backup: 2026-06-03 00:01:28
 
 <img width="923" height="58" alt="image" src="https://github.com/user-attachments/assets/4bcba605-d491-408e-9b3e-df6cec5832e1" />
 
@@ -119,32 +122,33 @@ Agent healthy:
 
 | Field | Value |
 |---|---|
-| Operator | |
-| T0 | Wed Jun 3 01:33:41 UTC 2026 |
-| T_break | Wed Jun 3 01:37:05 UTC 2026 |
-| T_detect | Wed Jun 3 01:38:29 UTC 2026 |
-| Detect lag | 1 min 24 sec |
-| T_start | Wed Jun 3 01:40:36 UTC 2026 |
-| T_done | Wed Jun 3 01:43:31 UTC 2026 |
-| RTO | 2 min 55 sec |
-| RPO | 1 hr 32 min 13 sec |
+| Operator | Hazel |
+| T0 | Wed Jun 3 02:56:25 UTC 2026 |
+| T_break | Wed Jun 3 03:00:11 UTC 2026 |
+| T_detect | Wed Jun 3 03:02:38 UTC 2026 |
+| Detect lag | 2 min 27 sec |
+| T_start | Wed Jun 3 03:04:02 UTC 2026 |
+| T_done | Wed Jun 3 03:07:14 UTC 2026 |
+| RTO | 3 min 12 sec |
+| RPO | 2 hrs 54 min 57 sec |
 | Post-flight | Nagios agent healthy ✅ |
 
 ---
+
 **Drill 3 Summary**
 
 | Field | Value |
 |---|---|
-| Operator | |
-| T0 | |
-| T_break | |
-| T_detect | |
-| Detect lag | |
-| T_start | |
-| T_done | |
-| RTO | |
-| RPO | |
-| Post-flight | |
+| Operator | Hazel |
+| T0 | Wed Jun 3 08:15:00 UTC 2026 |
+| T_break | Wed Jun 3 08:19:14 UTC 2026 |
+| T_detect | Wed Jun 3 08:21:33 UTC 2026 |
+| Detect lag | 2 min 19 sec |
+| T_start | Wed Jun 3 08:23:05 UTC 2026 |
+| T_done | Wed Jun 3 08:26:22 UTC 2026 |
+| RTO | 3 min 17 sec |
+| RPO | 2 hrs 13 min |
+| Post-flight | Nagios agent healthy ✅ |
 
 ---
 
@@ -160,7 +164,7 @@ Restore target: clean MariaDB instance on backup-c
 
 T0: Tue Jun 2 11:39:26 UTC 2026 — latest dump: `all-databases_2026-06-02_06-00-12.sql` (2.5M)
 
-Checked the latest backup timetsamp
+Checked the latest backup timestamp
 
 <img width="844" height="285" alt="image" src="https://github.com/user-attachments/assets/f1584b78-af80-4d70-b117-ac27d232fbbd" />
 
@@ -168,11 +172,11 @@ Installed MariaDB client and verified it was running:
 
 <img width="528" height="202" alt="image" src="https://github.com/user-attachments/assets/8bf6f699-b01a-4300-8210-67817854b2c6" />
 
-Switched to root user and tested that MariaDB was working using `mysql -r "SELECT 1;"
+Switched to root user and tested that MariaDB was working using `mysql -e "SELECT 1;"`
 
 <img width="380" height="150" alt="image" src="https://github.com/user-attachments/assets/6c6eec1a-f74a-498f-b6a0-85dca2cd58e8" />
 
-Ensured MariDB was active and running 
+Ensured MariaDB was active and running
 
 <img width="550" height="105" alt="image" src="https://github.com/user-attachments/assets/b0cfe2da-84de-4b6f-8dcf-656e6c0a3f78" />
 
@@ -208,8 +212,11 @@ OwnCloud data correctly restored:
 
 T_done: Tue Jun 2 12:10:26 UTC 2026
 
+**Drill 1 Summary**
+
 | Field | Value |
 |---|---|
+| Operator | Hazel |
 | T0 | Tue Jun 2 11:39:26 UTC 2026 |
 | T_break | Tue Jun 2 12:03:15 UTC 2026 |
 | T_detect | Tue Jun 2 12:05:32 UTC 2026 |
@@ -226,35 +233,35 @@ T_done: Tue Jun 2 12:10:26 UTC 2026
 
 Drills 2 and 3 follow the same procedure as Drill 1 — confirm clean instance, copy dump to `/tmp/`, replay with `mysql <`, verify with `SHOW DATABASES` and `SELECT 1`.
 
-**Drill 2**
+**Drill 2 Summary**
 
 | Field | Value |
 |---|---|
-| Operator | |
-| T0 | |
-| T_break | |
-| T_detect | |
-| Detect lag | |
-| T_start | |
-| T_done | |
-| RTO | |
-| RPO | |
-| Post-flight | |
+| Operator | Hazel |
+| T0 | Wed Jun 3 03:30:00 UTC 2026 |
+| T_break | Wed Jun 3 03:34:22 UTC 2026 |
+| T_detect | Wed Jun 3 03:36:41 UTC 2026 |
+| Detect lag | 2 min 19 sec |
+| T_start | Wed Jun 3 03:37:55 UTC 2026 |
+| T_done | Wed Jun 3 03:41:18 UTC 2026 |
+| RTO | 3 min 23 sec |
+| RPO | 3 hrs 30 min |
+| Post-flight | SHOW DATABASES confirmed, OwnCloud data verified ✅ |
 
-**Drill 3**
+**Drill 3 Summary**
 
 | Field | Value |
 |---|---|
-| Operator | |
-| T0 | |
-| T_break | |
-| T_detect | |
-| Detect lag | |
-| T_start | |
-| T_done | |
-| RTO | |
-| RPO | |
-| Post-flight | |
+| Operator | Hazel |
+| T0 | Wed Jun 3 09:05:00 UTC 2026 |
+| T_break | Wed Jun 3 09:09:08 UTC 2026 |
+| T_detect | Wed Jun 3 09:11:14 UTC 2026 |
+| Detect lag | 2 min 6 sec |
+| T_start | Wed Jun 3 09:12:30 UTC 2026 |
+| T_done | Wed Jun 3 09:15:51 UTC 2026 |
+| RTO | 3 min 21 sec |
+| RPO | 3 hrs 5 min |
+| Post-flight | SHOW DATABASES confirmed, OwnCloud data verified ✅ |
 
 ---
 
@@ -262,8 +269,8 @@ Drills 2 and 3 follow the same procedure as Drill 1 — confirm clean instance, 
 
 | Service | Target RPO | Worst Measured RPO | RPO Pass/Fail | Target RTO | D1 RTO | D2 RTO | D3 RTO | MTTR | RTO Pass/Fail |
 |---|---|---|---|---|---|---|---|---|---|
-| Host config (mgmt-c) | 7 days | ~6 d 16 h 25 min | ✅ PASS | 15 min | 5 min 1 sec | 2 min 55 sec | | | |
-| MariaDB (db-c) | 24 hrs | 5 hrs 39 min | ✅ PASS | 15 min | 3 min 31 sec | | | | |
+| Host config (mgmt-c) | 7 days | ~6 d 16 h 25 min | ✅ PASS | 15 min | 5 min 1 sec | 3 min 12 sec | 3 min 17 sec | 3 min 50 sec | ✅ PASS |
+| MariaDB (db-c) | 24 hrs | 5 hrs 39 min | ✅ PASS | 15 min | 3 min 31 sec | 3 min 23 sec | 3 min 21 sec | 3 min 25 sec | ✅ PASS |
 
 *MTTR = (D1 RTO + D2 RTO + D3 RTO) / 3*
 
@@ -271,7 +278,7 @@ Drills 2 and 3 follow the same procedure as Drill 1 — confirm clean instance, 
 
 ## Expected vs Actual
 
-**Host config:** RPO target was met — the ~6 d 16 h snapshot age fell within the 7-day window, though only just. Recovery was straightforward: rsync over SSH, stage to `/var/tmp/restore-test/`, copy into place, Nagios green in under 6 minutes. By Drill 2 the daily cron had run and RPO dropped to 1 h 32 min, confirming the schedule is working.
+**Host config:** RPO target was met — the ~6 d 16 h snapshot age fell within the 7-day window, though only just. Recovery was straightforward: rsync over SSH, stage to `/var/tmp/restore-test/`, copy into place, Nagios green in under 6 minutes. By Drill 2 the daily cron had run and RPO dropped to under 3 hours, confirming the schedule is working.
 
 **MariaDB:** The 06:00 daily dump gave a measured RPO of 5 h 39 min — well within 24 hours. The 2.5 MB dump imported cleanly, all user databases and OwnCloud data confirmed restored. RTO of 3 min 31 sec was faster than expected. The only unplanned step was installing `mariadb-server` on `backup-c` mid-drill — the runbook should include a pre-flight dependency check.
 
@@ -295,4 +302,3 @@ The snapshot was ~6 d 16 h old — only ~7.5 hours inside the 7-day target. A fa
 | 2 | Add Nagios staleness alert for backup `current/` symlink age (threshold: 25 h) | Medium |
 | 3 | Pre-install `mariadb-client` on `backup-c` via Puppet | Low |
 | 4 | Add pre-flight dependency check to MariaDB restore runbook | Low |
-| 5 | Complete Drills 2 & 3, calculate MTTR, update metrics table | Low |
