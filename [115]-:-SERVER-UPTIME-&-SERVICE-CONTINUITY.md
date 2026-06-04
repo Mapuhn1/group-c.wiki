@@ -14,7 +14,10 @@ This document logs all investigated security incidents, breaches and system fail
 | **Status** | Resolved |
 | **Impact** | Nagios monitoring unavailable; no host/service status visible to operators. Apache web server intermittently down. |
 | **Detection** | Manual inspection of Nagios log file revealed unknown variable error. Follow-up checks identified config and permission issues. |
-| **Root Causes** | 1) Invalid lines in `nagios.cfg` causing daemon failure. 2) Empty host definitions in `remote_hosts.cfg` (missing required fields). 3) Nagios CGI files lacked execute permissions, causing Internal Server Error. 4) Invalid directives in Apache config file. |
+| **Root Causes** | 1) Invalid lines in `nagios.cfg` causing daemon failure. 
+||2) Empty host definitions in `remote_hosts.cfg` (missing required fields). 
+||3) Nagios CGI files lacked execute permissions, causing Internal Server Error. 
+||4) Invalid directives in Apache config file. |
 | **Trigger** | Nagios daemon and Apache services were both found to be down during routine operational check. |
 
 ---
