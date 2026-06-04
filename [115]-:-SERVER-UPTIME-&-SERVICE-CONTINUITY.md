@@ -137,5 +137,3 @@ This document logs all investigated security incidents, breaches and system fail
 - Configuration validation should be performed after any change to Nagios or Apache config files to catch errors before restarting services.
 - Host definition templates must be fully populated — empty shells using `use linux-server` without required fields cause silent failures.
 - CGI file execute permissions should be verified as part of any Nagios installation or restore procedure.
-
-|
