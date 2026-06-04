@@ -1,4 +1,4 @@
-# Security Breach / System Failure
+# System Failure
 
 This section documents each security incident, breach, or system failure investigated by the team. Each sub-section corresponds to one incident.
 
