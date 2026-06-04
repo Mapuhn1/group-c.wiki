@@ -8,7 +8,7 @@ This document logs all investigated security incidents, breaches and system fail
 
 | Field | Details |
 |---|---|
-| ** Event Summary** | Nagios monitoring service failure due to invalid configuration and incorrect CGI file permissions, resulting in an Internal Server Error on the Nagios web interface. Apache was also found to be misconfigured. |
+| **Event Summary** | Nagios monitoring service failure due to invalid configuration and incorrect CGI file permissions, resulting in an Internal Server Error on the Nagios web interface. Apache was also found to be misconfigured. |
 | **Date Discovered** | Thu Jun 4  10:38:18 NZST 2026 |
 | **Date Resolved** | Thu Jun 4 12:16:34 NZST 2026 |
 | **Status** | Resolved |
