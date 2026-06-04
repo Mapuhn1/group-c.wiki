@@ -1,6 +1,6 @@
 # System Failure
 
-This section documents each security incident, breach, or system failure investigated by the team. Each sub-section corresponds to one incident.
+This document logs all investigated security incidents, breaches and system failures as of 04/06/2026
 
 ---
 
@@ -9,8 +9,8 @@ This section documents each security incident, breach, or system failure investi
 | Field | Details |
 |---|---|
 | ** Event Summary** | Nagios monitoring service failure due to invalid configuration and incorrect CGI file permissions, resulting in an Internal Server Error on the Nagios web interface. Apache was also found to be misconfigured. |
-| **Date Discovered** | Wed Jun 3 10:38:18 NZST 2026 |
-| **Date Resolved** | Wed Jun 3 12:16:34 NZST 2026 |
+| **Date Discovered** | Thu Jun 4  10:38:18 NZST 2026 |
+| **Date Resolved** | Thu Jun 4 12:16:34 NZST 2026 |
 | **Status** | Resolved |
 | **Impact** | Nagios monitoring unavailable; no host/service status visible to operators. Apache web server intermittently down. |
 | **Detection** | Manual inspection of Nagios log file revealed unknown variable error. Follow-up checks identified config and permission issues. |
@@ -136,7 +136,7 @@ This section documents each security incident, breach, or system failure investi
 
 | Time | Action / Observation | Outcome |
 |---|---|---|
-| 10:38 NZST, 3 Jun 2026 | Checked `nagios` and `apache2` service status — both down | Services confirmed down |
+| 10:38 NZST, 4 Jun 2026 | Checked `nagios` and `apache2` service status — both down | Services confirmed down |
 | | Checked Apache logs — Apache intentionally stopped | Root cause of Apache outage noted |
 | | Checked Nagios log file — unknown variable error found | Error identified in `nagios.cfg` |
 | | Identified and removed invalid lines from `nagios.cfg` | Config file cleaned |
@@ -152,7 +152,7 @@ This section documents each security incident, breach, or system failure investi
 | | Checked Nagios error log | Root cause investigated |
 | | Checked all Nagios CGI files — none were executable | Root cause identified: missing execute permissions |
 | | Updated execute permissions on all Nagios CGI files | Permissions corrected |
-| 12:16 NZST, 3 Jun 2026 | Verified Nagios web service | Service fully operational |
+| 12:16 NZST, 4 Jun 2026 | Verified Nagios web service | Service fully operational |
 
 ---
 
