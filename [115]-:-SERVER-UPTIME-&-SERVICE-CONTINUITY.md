@@ -132,30 +132,6 @@ This document logs all investigated security incidents, breaches and system fail
 
 ---
 
-## Timeline
-
-| Time | Action / Observation | Outcome |
-|---|---|---|
-| 10:38 NZST, 4 Jun 2026 | Checked `nagios` and `apache2` service status — both down | Services confirmed down |
-| | Checked Apache logs — Apache intentionally stopped | Root cause of Apache outage noted |
-| | Checked Nagios log file — unknown variable error found | Error identified in `nagios.cfg` |
-| | Identified and removed invalid lines from `nagios.cfg` | Config file cleaned |
-| | Restored hosts configuration | Hosts restored |
-| | Checked `remote_hosts.cfg` — all three host definitions were empty shells | Missing required host fields identified |
-| | Updated `remote_hosts.cfg` with required host definitions | Host definitions completed |
-| | Restarted Nagios web service | Nagios service up and running |
-| | Checked Apache service status | Status reviewed |
-| | Ran `apache2ctl configtest` | Config test executed |
-| | Found and removed invalid code from Apache config file | Invalid config removed |
-| | Restarted Apache service | Apache running |
-| | Checked Nagios web interface — Internal Server Error on services page | Error observed |
-| | Checked Nagios error log | Root cause investigated |
-| | Checked all Nagios CGI files — none were executable | Root cause identified: missing execute permissions |
-| | Updated execute permissions on all Nagios CGI files | Permissions corrected |
-| 12:16 NZST, 4 Jun 2026 | Verified Nagios web service | Service fully operational |
-
----
-
 ## Lessons Learned
 
 - Configuration validation should be performed after any change to Nagios or Apache config files to catch errors before restarting services.
