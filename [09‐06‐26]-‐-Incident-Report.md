@@ -205,3 +205,8 @@ sudo systemctl restart apache2
 - Disk exhaustion can cause cascading failures in dependent services — monitoring thresholds should alert well before 100% capacity is reached.
 - Planted or sabotaged files may include immutable flags (`chattr +i`) to resist removal — always check with `lsattr` when `Operation not permitted` errors occur despite having root access.
 - Core application files such as `.htaccess` and `version.php` should be included in integrity checks or backups so corruption can be quickly detected and reversed.
+
+---
+
+## Database Incident Report
+
