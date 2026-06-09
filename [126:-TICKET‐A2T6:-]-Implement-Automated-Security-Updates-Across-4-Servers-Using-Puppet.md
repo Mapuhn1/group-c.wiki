@@ -55,8 +55,6 @@ class auto_updates {
 
 **3. Added `include auto_updates` to all four node blocks in `site.pp`.**
 
-`site.pp` is located at `/etc/puppetlabs/code/environments/production/manifests/site.pp`. The `include auto_updates` line was added to the `mgmt-c`, `app-c`, `db-c`, and `backup-c` node blocks.
-
 <img width="481" height="441" alt="image" src="https://github.com/user-attachments/assets/e338df6b-32ed-43df-aec7-f68542a8a0a5" />
 
 **4. Validated the manifest syntax — no errors returned.**
