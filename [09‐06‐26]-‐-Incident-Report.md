@@ -210,3 +210,48 @@ sudo systemctl restart apache2
 
 ## Database Incident Report
 
+**Checked disk usage on `db-c` — root filesystem was at 100% **
+
+```bash
+df -h
+```
+<img width="709" height="264" alt="image" src="https://github.com/user-attachments/assets/4f08052d-58c9-4b64-ad19-7da555de719f" />
+
+**Identified `/var` as the largest directory consuming 24G.**
+
+
+```bash
+du -sh /* 2>/dev/null | sort -rh | head -20
+```
+
+<img width="651" height="284" alt="image" src="https://github.com/user-attachments/assets/0c1f1f23-5772-489d-b66b-929ca2daff0c" />
+
+**Drilled into `/var` — found `/var/tmp` consuming 23G.**
+
+
+```bash
+du -sh /var/* 2>/dev/null | sort -rh | head -10
+```
+
+<img width="703" height="240" alt="image" src="https://github.com/user-attachments/assets/d02056f2-f2c0-4907-b376-09a134582e68" />
+
+**Drilled into `/var/tmp` — found a planted file `diskbomb` of 23G.**
+
+
+```bash
+du -sh /var/tmp/* 2>/dev/null | sort -rh | head -10
+```
+
+<img width="750" height="55" alt="image" src="https://github.com/user-attachments/assets/96044f2a-fd97-4b19-baa2-3472f377ccb4" />
+
+**Removed the `diskbomb` file — disk space was restored.**
+
+
+```bash
+sudo rm -rf /var/tmp/diskbomb
+df -h /
+```
+
+<img width="530" height="130" alt="image" src="https://github.com/user-attachments/assets/7070b065-ab4a-4f22-ade3-c07cad2c6aff" />
+
+**Verified disk space was OK on nagios**
