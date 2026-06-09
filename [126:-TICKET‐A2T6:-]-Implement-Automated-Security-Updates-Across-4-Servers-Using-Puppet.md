@@ -1,3 +1,7 @@
+> [!NOTE]
+> [Ticket 126](https://request.op-bit.nz/Ticket/Display.html?id=126)
+
+
 ## Event Information
 
 | Field | Details |
