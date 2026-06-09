@@ -66,7 +66,7 @@ puppet parser validate /etc/puppetlabs/code/environments/production/manifests/si
 **5. Ran the Puppet agent on `mgmt-c` — log directory and cron job successfully created.**
 
 ```bash
-sudo puppet agent -t --server=mgmt-c.oe2.org.nz
+sudo puppet agent --no-daemonize --verbose --onetime  
 ```
 
 <img width="999" height="145" alt="image" src="https://github.com/user-attachments/assets/a088196a-40a9-40a6-8efa-8a5ebb4bc662" />
@@ -74,7 +74,7 @@ sudo puppet agent -t --server=mgmt-c.oe2.org.nz
 **6. Ran the Puppet agent on `backup-c` — changes successfully applied.**
 
 ```bash
-sudo puppet agent -t --server=mgmt-c.oe2.org.nz
+sudo puppet agent --no-daemonize --verbose --onetime  
 ```
 
 <img width="1003" height="162" alt="image" src="https://github.com/user-attachments/assets/c19813c0-24d5-4a8c-b879-e420ba8b2180" />
@@ -82,7 +82,7 @@ sudo puppet agent -t --server=mgmt-c.oe2.org.nz
 **7. Ran the Puppet agent on `db-c` — changes successfully applied.**
 
 ```bash
-sudo puppet agent -t --server=mgmt-c.oe2.org.nz
+sudo puppet agent --no-daemonize --verbose --onetime  
 ```
 
 <img width="877" height="153" alt="image" src="https://github.com/user-attachments/assets/d437865d-3e22-4700-a578-3c10b6e3f357" />
@@ -90,7 +90,7 @@ sudo puppet agent -t --server=mgmt-c.oe2.org.nz
 **8. Ran the Puppet agent on `app-c` — changes successfully applied.**
 
 ```bash
-sudo puppet agent -t --server=mgmt-c.oe2.org.nz
+sudo puppet agent --no-daemonize --verbose --onetime  
 ```
 
 <img width="887" height="104" alt="image" src="https://github.com/user-attachments/assets/1b09d945-e71e-41ab-85b7-ce55bb1bc369" />
@@ -113,7 +113,7 @@ ls -la /var/log/system_updates/
 The Puppet agent was run a second time on `mgmt-c`. No `auto_updates` notices appeared, confirming the module is idempotent — Puppet recognised the resources were already in the correct state and made no changes.
 
 ```bash
-sudo puppet agent -t --server=mgmt-c.oe2.org.nz
+sudo puppet agent --no-daemonize --verbose --onetime  
 ```
 
 <img width="1022" height="378" alt="image" src="https://github.com/user-attachments/assets/2eeb6698-6113-4db0-9603-f1b021bd87c0" />
