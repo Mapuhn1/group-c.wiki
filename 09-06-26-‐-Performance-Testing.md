@@ -81,7 +81,7 @@ sudo systemctl restart apache2
 **8. OwnCloud was still returning a 403 Forbidden error — Nagios confirmed CRITICAL status.**
 
 
-<img width="1507" height="374" alt="image" src="https://github.com/user-attachments/assets/95d8b924-c623-40bb-8413-0ceae69b95b7" />
+<img width="607" height="374" alt="image" src="https://github.com/user-attachments/assets/95d8b924-c623-40bb-8413-0ceae69b95b7" />
 
 **OwnCloud web service confirmed Forbidden error**
 
@@ -93,7 +93,7 @@ sudo systemctl restart apache2
 sudo cat /var/www/owncloud/.htaccess
 ```
 
-<img width="1019" height="343" alt="image" src="https://github.com/user-attachments/assets/532e5bf7-1628-453c-9b7d-97d19e76397e" />
+<img width="719" height="343" alt="image" src="https://github.com/user-attachments/assets/532e5bf7-1628-453c-9b7d-97d19e76397e" />
 
 **10. Checked file attributes — the `.htaccess` file had the immutable flag (`i`) set, preventing modification.**
 
@@ -141,7 +141,7 @@ sudo systemctl restart apache2
 sudo cat /var/www/owncloud/version.php
 ```
 
-<img width="852" height="103" alt="image" src="https://github.com/user-attachments/assets/de70cc84-042e-4c4d-a941-6af42a917d11" />
+<img width="652" height="103" alt="image" src="https://github.com/user-attachments/assets/de70cc84-042e-4c4d-a941-6af42a917d11" />
 
 **15. Restored `version.php` with the correct version matching the installed OwnCloud instance (10.15.2.0). This file tells OwnCloud what version it is — without it, OwnCloud cannot start as it believes it is being downgraded.**
 
@@ -166,7 +166,7 @@ sudo systemctl restart apache2
 
 **17. OwnCloud was fully restored and accessible — Nagios checks returned to OK.**
 
-<img width="503" height="692" alt="image" src="https://github.com/user-attachments/assets/813406c5-fa26-4258-8ea6-b8f657bca506" />
+<img width="403" height="592" alt="image" src="https://github.com/user-attachments/assets/813406c5-fa26-4258-8ea6-b8f657bca506" />
 
 ---
 
