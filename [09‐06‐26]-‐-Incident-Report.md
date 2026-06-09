@@ -210,7 +210,7 @@ sudo systemctl restart apache2
 
 ## Database Incident Report
 
-**Checked disk usage on `db-c` — root filesystem was at 100% **
+**Checked disk usage on `db-c` — root filesystem was at 100%**
 
 ```bash
 df -h
