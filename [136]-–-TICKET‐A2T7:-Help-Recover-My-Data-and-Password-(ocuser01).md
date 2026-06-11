@@ -1,3 +1,6 @@
+> [!NOTE]
+> [Ticket 136](https://request.op-bit.nz/Ticket/Display.html?id=136)
+
 ## Summary
 
 ocuser01 reported inability to access their OwnCloud account on 2026-06-10, along with loss of uploaded files including a confidential data folder, data schema and SSH keys.
