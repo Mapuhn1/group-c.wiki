@@ -166,14 +166,3 @@ Repeated failed logins for `backup` user from `127.0.0.1`. This is consistent wi
 <img width="470" height="254" alt="image" src="https://github.com/user-attachments/assets/d52396de-34fd-4c1f-a536-facf3d39acba" />
 
 **Status: Findings — repeated failed SSH from localhost, likely backup script misconfiguration**
-
----
-
-## Summary
-
-| Server   | Anomalies Found                                      | Status |
-|----------|------------------------------------------------------|--------|
-| mgmt-c   | Legitimate config backups in /tmp (Ticket #115)      | Clear  |
-| app-c    | simdiskattack.service active | Findings |
-| db-c     | simdiskattack.service active | Findings |
-| backup-c | Repeated failed SSH from localhost — backup script misconfiguration | Findings | 
